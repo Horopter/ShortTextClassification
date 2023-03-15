@@ -1,0 +1,927 @@
+{
+  "threshold": 0.8,
+  "cooldown_documents": 100,
+  "max_delay_documents": 200,
+  "results": [
+    {
+      "alignment": "aligned",
+      "scenario": "stable",
+      "classification_chunk_size": 25,
+      "input_sha256": "3e33ba8a0e3e4c1f7f83174a2583b8c6b3ab4b4380dd6fa6181831dfd6404e7a",
+      "baseline": {
+        "predictions": 1475,
+        "correct": 1475,
+        "incremental_accuracy": 1.0,
+        "alerts": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 59,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": null,
+          "matched": [],
+          "mean_delay_documents": null
+        }
+      },
+      "combined": {
+        "predictions": 1475,
+        "correct": 1475,
+        "incremental_accuracy": 1.0,
+        "alerts": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1451,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": null,
+          "matched": [],
+          "mean_delay_documents": null
+        }
+      },
+      "resets": 0,
+      "suppressed_alerts": 0
+    },
+    {
+      "alignment": "aligned",
+      "scenario": "stable",
+      "classification_chunk_size": 100,
+      "input_sha256": "3e33ba8a0e3e4c1f7f83174a2583b8c6b3ab4b4380dd6fa6181831dfd6404e7a",
+      "baseline": {
+        "predictions": 1400,
+        "correct": 1400,
+        "incremental_accuracy": 1.0,
+        "alerts": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 14,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": null,
+          "matched": [],
+          "mean_delay_documents": null
+        }
+      },
+      "combined": {
+        "predictions": 1400,
+        "correct": 1400,
+        "incremental_accuracy": 1.0,
+        "alerts": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1451,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": null,
+          "matched": [],
+          "mean_delay_documents": null
+        }
+      },
+      "resets": 0,
+      "suppressed_alerts": 0
+    },
+    {
+      "alignment": "aligned",
+      "scenario": "abrupt",
+      "classification_chunk_size": 25,
+      "input_sha256": "f0162deacccacaff0f89b143ced5a704ae57b04da1f811534328ea3c0978f005",
+      "baseline": {
+        "predictions": 975,
+        "correct": 850,
+        "incremental_accuracy": 0.8717948717948718,
+        "alerts": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 31,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 1,
+          "miss_rate": 1.0,
+          "matched": [],
+          "mean_delay_documents": null
+        }
+      },
+      "combined": {
+        "predictions": 975,
+        "correct": 876,
+        "incremental_accuracy": 0.8984615384615384,
+        "alerts": 1,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 750,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 98
+            }
+          ],
+          "mean_delay_documents": 98
+        }
+      },
+      "resets": 1,
+      "suppressed_alerts": 1
+    },
+    {
+      "alignment": "aligned",
+      "scenario": "abrupt",
+      "classification_chunk_size": 100,
+      "input_sha256": "f0162deacccacaff0f89b143ced5a704ae57b04da1f811534328ea3c0978f005",
+      "baseline": {
+        "predictions": 900,
+        "correct": 800,
+        "incremental_accuracy": 0.8888888888888888,
+        "alerts": 1,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 7,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 99
+            }
+          ],
+          "mean_delay_documents": 99
+        }
+      },
+      "combined": {
+        "predictions": 900,
+        "correct": 801,
+        "incremental_accuracy": 0.89,
+        "alerts": 1,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 750,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 98
+            }
+          ],
+          "mean_delay_documents": 98
+        }
+      },
+      "resets": 1,
+      "suppressed_alerts": 1
+    },
+    {
+      "alignment": "aligned",
+      "scenario": "recurring",
+      "classification_chunk_size": 25,
+      "input_sha256": "6c1e93bed61c8ecd328981bc1c81560b7f9f8236aa7ddda5a9fe17dca263a98c",
+      "baseline": {
+        "predictions": 1475,
+        "correct": 1325,
+        "incremental_accuracy": 0.8983050847457628,
+        "alerts": 1,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500,
+            1000
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 43,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 1,
+          "miss_rate": 0.5,
+          "matched": [
+            {
+              "boundary": 1000,
+              "delay_documents": 24
+            }
+          ],
+          "mean_delay_documents": 24
+        }
+      },
+      "combined": {
+        "predictions": 1475,
+        "correct": 1351,
+        "incremental_accuracy": 0.9159322033898305,
+        "alerts": 2,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500,
+            1000
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1049,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 98
+            },
+            {
+              "boundary": 1000,
+              "delay_documents": 22
+            }
+          ],
+          "mean_delay_documents": 60
+        }
+      },
+      "resets": 2,
+      "suppressed_alerts": 10
+    },
+    {
+      "alignment": "aligned",
+      "scenario": "recurring",
+      "classification_chunk_size": 100,
+      "input_sha256": "6c1e93bed61c8ecd328981bc1c81560b7f9f8236aa7ddda5a9fe17dca263a98c",
+      "baseline": {
+        "predictions": 1400,
+        "correct": 1200,
+        "incremental_accuracy": 0.8571428571428571,
+        "alerts": 2,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500,
+            1000
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 10,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 99
+            },
+            {
+              "boundary": 1000,
+              "delay_documents": 99
+            }
+          ],
+          "mean_delay_documents": 99
+        }
+      },
+      "combined": {
+        "predictions": 1400,
+        "correct": 1201,
+        "incremental_accuracy": 0.8578571428571429,
+        "alerts": 2,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500,
+            1000
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1049,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 98
+            },
+            {
+              "boundary": 1000,
+              "delay_documents": 22
+            }
+          ],
+          "mean_delay_documents": 60
+        }
+      },
+      "resets": 2,
+      "suppressed_alerts": 10
+    },
+    {
+      "alignment": "aligned",
+      "scenario": "noisy",
+      "classification_chunk_size": 25,
+      "input_sha256": "703fbd8da7f04d4058bd098279514b3940f0e58cb8e7eef24813b7587f0521fa",
+      "baseline": {
+        "predictions": 1475,
+        "correct": 1289,
+        "incremental_accuracy": 0.8738983050847458,
+        "alerts": 2,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500,
+            1000
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 43,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 24
+            },
+            {
+              "boundary": 1000,
+              "delay_documents": 24
+            }
+          ],
+          "mean_delay_documents": 24
+        }
+      },
+      "combined": {
+        "predictions": 1475,
+        "correct": 1289,
+        "incremental_accuracy": 0.8738983050847458,
+        "alerts": 2,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500,
+            1000
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1049,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 24
+            },
+            {
+              "boundary": 1000,
+              "delay_documents": 24
+            }
+          ],
+          "mean_delay_documents": 24
+        }
+      },
+      "resets": 2,
+      "suppressed_alerts": 1
+    },
+    {
+      "alignment": "aligned",
+      "scenario": "noisy",
+      "classification_chunk_size": 100,
+      "input_sha256": "703fbd8da7f04d4058bd098279514b3940f0e58cb8e7eef24813b7587f0521fa",
+      "baseline": {
+        "predictions": 1400,
+        "correct": 516,
+        "incremental_accuracy": 0.36857142857142855,
+        "alerts": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500,
+            1000
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 10,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 2,
+          "miss_rate": 1.0,
+          "matched": [],
+          "mean_delay_documents": null
+        }
+      },
+      "combined": {
+        "predictions": 1400,
+        "correct": 941,
+        "incremental_accuracy": 0.6721428571428572,
+        "alerts": 2,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500,
+            1000
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1049,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 24
+            },
+            {
+              "boundary": 1000,
+              "delay_documents": 24
+            }
+          ],
+          "mean_delay_documents": 24
+        }
+      },
+      "resets": 2,
+      "suppressed_alerts": 1
+    },
+    {
+      "alignment": "offset",
+      "scenario": "stable",
+      "classification_chunk_size": 25,
+      "input_sha256": "df789fb3d1c36c28b81bc166823bab0cdd389898ef334ebb254fc728f4892948",
+      "baseline": {
+        "predictions": 1488,
+        "correct": 1488,
+        "incremental_accuracy": 1.0,
+        "alerts": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 60,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": null,
+          "matched": [],
+          "mean_delay_documents": null
+        }
+      },
+      "combined": {
+        "predictions": 1488,
+        "correct": 1488,
+        "incremental_accuracy": 1.0,
+        "alerts": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1464,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": null,
+          "matched": [],
+          "mean_delay_documents": null
+        }
+      },
+      "resets": 0,
+      "suppressed_alerts": 0
+    },
+    {
+      "alignment": "offset",
+      "scenario": "stable",
+      "classification_chunk_size": 100,
+      "input_sha256": "df789fb3d1c36c28b81bc166823bab0cdd389898ef334ebb254fc728f4892948",
+      "baseline": {
+        "predictions": 1413,
+        "correct": 1413,
+        "incremental_accuracy": 1.0,
+        "alerts": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 15,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": null,
+          "matched": [],
+          "mean_delay_documents": null
+        }
+      },
+      "combined": {
+        "predictions": 1413,
+        "correct": 1413,
+        "incremental_accuracy": 1.0,
+        "alerts": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1464,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": null,
+          "matched": [],
+          "mean_delay_documents": null
+        }
+      },
+      "resets": 0,
+      "suppressed_alerts": 0
+    },
+    {
+      "alignment": "offset",
+      "scenario": "abrupt",
+      "classification_chunk_size": 25,
+      "input_sha256": "7d4dcfc13ba161a7b6c06685900f78d8d93f7910dc453d73db419743c3cef97a",
+      "baseline": {
+        "predictions": 988,
+        "correct": 851,
+        "incremental_accuracy": 0.861336032388664,
+        "alerts": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 32,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 1,
+          "miss_rate": 1.0,
+          "matched": [],
+          "mean_delay_documents": null
+        }
+      },
+      "combined": {
+        "predictions": 988,
+        "correct": 889,
+        "incremental_accuracy": 0.8997975708502024,
+        "alerts": 1,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 763,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 98
+            }
+          ],
+          "mean_delay_documents": 98
+        }
+      },
+      "resets": 1,
+      "suppressed_alerts": 1
+    },
+    {
+      "alignment": "offset",
+      "scenario": "abrupt",
+      "classification_chunk_size": 100,
+      "input_sha256": "7d4dcfc13ba161a7b6c06685900f78d8d93f7910dc453d73db419743c3cef97a",
+      "baseline": {
+        "predictions": 913,
+        "correct": 413,
+        "incremental_accuracy": 0.452354874041621,
+        "alerts": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 8,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 1,
+          "miss_rate": 1.0,
+          "matched": [],
+          "mean_delay_documents": null
+        }
+      },
+      "combined": {
+        "predictions": 913,
+        "correct": 814,
+        "incremental_accuracy": 0.891566265060241,
+        "alerts": 1,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 763,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 98
+            }
+          ],
+          "mean_delay_documents": 98
+        }
+      },
+      "resets": 1,
+      "suppressed_alerts": 1
+    },
+    {
+      "alignment": "offset",
+      "scenario": "recurring",
+      "classification_chunk_size": 25,
+      "input_sha256": "f3c6cf3adc45d116eeb75b77656c5920a03c127c001f7730728871fe3b784c46",
+      "baseline": {
+        "predictions": 1488,
+        "correct": 1214,
+        "incremental_accuracy": 0.8158602150537635,
+        "alerts": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 44,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 2,
+          "miss_rate": 1.0,
+          "matched": [],
+          "mean_delay_documents": null
+        }
+      },
+      "combined": {
+        "predictions": 1488,
+        "correct": 1352,
+        "incremental_accuracy": 0.9086021505376344,
+        "alerts": 2,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1062,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 98
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 22
+            }
+          ],
+          "mean_delay_documents": 60
+        }
+      },
+      "resets": 2,
+      "suppressed_alerts": 10
+    },
+    {
+      "alignment": "offset",
+      "scenario": "recurring",
+      "classification_chunk_size": 100,
+      "input_sha256": "f3c6cf3adc45d116eeb75b77656c5920a03c127c001f7730728871fe3b784c46",
+      "baseline": {
+        "predictions": 1413,
+        "correct": 500,
+        "incremental_accuracy": 0.35385704175513094,
+        "alerts": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 11,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 2,
+          "miss_rate": 1.0,
+          "matched": [],
+          "mean_delay_documents": null
+        }
+      },
+      "combined": {
+        "predictions": 1413,
+        "correct": 1227,
+        "incremental_accuracy": 0.8683651804670913,
+        "alerts": 2,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1062,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 98
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 22
+            }
+          ],
+          "mean_delay_documents": 60
+        }
+      },
+      "resets": 2,
+      "suppressed_alerts": 10
+    },
+    {
+      "alignment": "offset",
+      "scenario": "noisy",
+      "classification_chunk_size": 25,
+      "input_sha256": "a02d1f2d7d62f00e7345da81c46978e099ded886160b91bb188b1ad9a68a5ad4",
+      "baseline": {
+        "predictions": 1488,
+        "correct": 1073,
+        "incremental_accuracy": 0.7211021505376344,
+        "alerts": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 44,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 2,
+          "miss_rate": 1.0,
+          "matched": [],
+          "mean_delay_documents": null
+        }
+      },
+      "combined": {
+        "predictions": 1488,
+        "correct": 1363,
+        "incremental_accuracy": 0.915994623655914,
+        "alerts": 2,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1062,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 24
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 24
+            }
+          ],
+          "mean_delay_documents": 24
+        }
+      },
+      "resets": 2,
+      "suppressed_alerts": 1
+    },
+    {
+      "alignment": "offset",
+      "scenario": "noisy",
+      "classification_chunk_size": 100,
+      "input_sha256": "a02d1f2d7d62f00e7345da81c46978e099ded886160b91bb188b1ad9a68a5ad4",
+      "baseline": {
+        "predictions": 1413,
+        "correct": 516,
+        "incremental_accuracy": 0.3651804670912951,
+        "alerts": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 11,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 2,
+          "miss_rate": 1.0,
+          "matched": [],
+          "mean_delay_documents": null
+        }
+      },
+      "combined": {
+        "predictions": 1413,
+        "correct": 941,
+        "incremental_accuracy": 0.6659589525831564,
+        "alerts": 2,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1062,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 24
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 24
+            }
+          ],
+          "mean_delay_documents": 24
+        }
+      },
+      "resets": 2,
+      "suppressed_alerts": 1
+    }
+  ]
+}

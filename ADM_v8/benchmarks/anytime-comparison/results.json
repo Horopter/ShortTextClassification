@@ -1,0 +1,1798 @@
+{
+  "classification_chunk_size": 25,
+  "results": [
+    {
+      "alignment": "aligned",
+      "scenario": "stable",
+      "arrival_ms": 4.0,
+      "mode": "synchronous",
+      "metrics": {
+        "records": 1500,
+        "warmup_records": 25,
+        "represented": 1500,
+        "feature_coverage": 1.0,
+        "predictions": 1475,
+        "correct": 1475,
+        "incremental_accuracy": 1.0,
+        "checks": 1451,
+        "unavailable_checks": 0,
+        "alerts": 0,
+        "suppressed_alerts": 0,
+        "resets": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1451,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": null,
+          "matched": [],
+          "mean_delay_documents": null
+        },
+        "prediction_latency_ms": {
+          "p50": 1.8658329936442897,
+          "p95": 93.23786228924291,
+          "p99": 96.25695800466927
+        },
+        "undelivered_alerts": 0,
+        "extra_reset_delay_documents": [],
+        "completion_to_reset_ms": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1451,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": null,
+          "matched": [],
+          "mean_delay_documents": null
+        },
+        "reset_delay": {
+          "matched": [],
+          "mean_documents": null,
+          "mean_ms": null
+        }
+      },
+      "max_outstanding_checks": 0,
+      "input_sha256": "3e33ba8a0e3e4c1f7f83174a2583b8c6b3ab4b4380dd6fa6181831dfd6404e7a"
+    },
+    {
+      "alignment": "aligned",
+      "scenario": "stable",
+      "arrival_ms": 4.0,
+      "mode": "anytime",
+      "metrics": {
+        "records": 1500,
+        "warmup_records": 25,
+        "represented": 1500,
+        "feature_coverage": 1.0,
+        "predictions": 1475,
+        "correct": 1475,
+        "incremental_accuracy": 1.0,
+        "checks": 1451,
+        "unavailable_checks": 0,
+        "alerts": 0,
+        "suppressed_alerts": 0,
+        "resets": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1451,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": null,
+          "matched": [],
+          "mean_delay_documents": null
+        },
+        "prediction_latency_ms": {
+          "p50": 1.4983750006649643,
+          "p95": 2.6255329968989827,
+          "p99": 4.949081078812013
+        },
+        "undelivered_alerts": 0,
+        "extra_reset_delay_documents": [],
+        "completion_to_reset_ms": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1435,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": null,
+          "matched": [],
+          "mean_delay_documents": null
+        },
+        "reset_delay": {
+          "matched": [],
+          "mean_documents": null,
+          "mean_ms": null
+        }
+      },
+      "max_outstanding_checks": 19,
+      "input_sha256": "3e33ba8a0e3e4c1f7f83174a2583b8c6b3ab4b4380dd6fa6181831dfd6404e7a"
+    },
+    {
+      "alignment": "aligned",
+      "scenario": "abrupt",
+      "arrival_ms": 4.0,
+      "mode": "anytime",
+      "metrics": {
+        "records": 1000,
+        "warmup_records": 25,
+        "represented": 1000,
+        "feature_coverage": 1.0,
+        "predictions": 975,
+        "correct": 850,
+        "incremental_accuracy": 0.8717948717948718,
+        "checks": 951,
+        "unavailable_checks": 0,
+        "alerts": 1,
+        "suppressed_alerts": 1,
+        "resets": 1,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 750,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 98
+            }
+          ],
+          "mean_delay_documents": 98
+        },
+        "prediction_latency_ms": {
+          "p50": 2.02433300728444,
+          "p95": 533.6346623080316,
+          "p99": 644.2195704983897
+        },
+        "undelivered_alerts": 0,
+        "extra_reset_delay_documents": [
+          280
+        ],
+        "completion_to_reset_ms": {
+          "p50": 1.554083006340079,
+          "p95": 1.554083006340079,
+          "p99": 1.554083006340079
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 562,
+          "false_alarms": 1,
+          "false_alarm_rate": 0.0017793594306049821,
+          "duplicate_alerts": 0,
+          "misses": 1,
+          "miss_rate": 1.0,
+          "matched": [],
+          "mean_delay_documents": null
+        },
+        "reset_delay": {
+          "matched": [],
+          "mean_documents": null,
+          "mean_ms": null
+        }
+      },
+      "max_outstanding_checks": 335,
+      "input_sha256": "f0162deacccacaff0f89b143ced5a704ae57b04da1f811534328ea3c0978f005"
+    },
+    {
+      "alignment": "aligned",
+      "scenario": "abrupt",
+      "arrival_ms": 4.0,
+      "mode": "synchronous",
+      "metrics": {
+        "records": 1000,
+        "warmup_records": 25,
+        "represented": 1000,
+        "feature_coverage": 1.0,
+        "predictions": 975,
+        "correct": 876,
+        "incremental_accuracy": 0.8984615384615384,
+        "checks": 951,
+        "unavailable_checks": 0,
+        "alerts": 1,
+        "suppressed_alerts": 1,
+        "resets": 1,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 750,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 98
+            }
+          ],
+          "mean_delay_documents": 98
+        },
+        "prediction_latency_ms": {
+          "p50": 115.80858299566898,
+          "p95": 962.047695487854,
+          "p99": 1022.342662482406
+        },
+        "undelivered_alerts": 0,
+        "extra_reset_delay_documents": [
+          0
+        ],
+        "completion_to_reset_ms": {
+          "p50": 0.08345799869857728,
+          "p95": 0.08345799869857728,
+          "p99": 0.08345799869857728
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 750,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 98
+            }
+          ],
+          "mean_delay_documents": 98
+        },
+        "reset_delay": {
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 98,
+              "delay_ms": 832.5083749950863
+            }
+          ],
+          "mean_documents": 98,
+          "mean_ms": 832.5083749950863
+        }
+      },
+      "max_outstanding_checks": 0,
+      "input_sha256": "f0162deacccacaff0f89b143ced5a704ae57b04da1f811534328ea3c0978f005"
+    },
+    {
+      "alignment": "aligned",
+      "scenario": "recurring",
+      "arrival_ms": 4.0,
+      "mode": "synchronous",
+      "metrics": {
+        "records": 1500,
+        "warmup_records": 25,
+        "represented": 1500,
+        "feature_coverage": 1.0,
+        "predictions": 1475,
+        "correct": 1351,
+        "incremental_accuracy": 0.9159322033898305,
+        "checks": 1451,
+        "unavailable_checks": 0,
+        "alerts": 2,
+        "suppressed_alerts": 10,
+        "resets": 2,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500,
+            1000
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1049,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 98
+            },
+            {
+              "boundary": 1000,
+              "delay_documents": 22
+            }
+          ],
+          "mean_delay_documents": 60
+        },
+        "prediction_latency_ms": {
+          "p50": 701.9084170169663,
+          "p95": 1363.9948795127566,
+          "p99": 1367.8837873527664
+        },
+        "undelivered_alerts": 0,
+        "extra_reset_delay_documents": [
+          0,
+          0
+        ],
+        "completion_to_reset_ms": {
+          "p50": 0.1358540030196309,
+          "p95": 0.17288540839217603,
+          "p99": 0.1761770888697356
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500,
+            1000
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1049,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 98
+            },
+            {
+              "boundary": 1000,
+              "delay_documents": 22
+            }
+          ],
+          "mean_delay_documents": 60
+        },
+        "reset_delay": {
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 98,
+              "delay_ms": 853.4726250072708
+            },
+            {
+              "boundary": 1000,
+              "delay_documents": 22,
+              "delay_ms": 1260.2700420102337
+            }
+          ],
+          "mean_documents": 60,
+          "mean_ms": 1056.8713335087523
+        }
+      },
+      "max_outstanding_checks": 0,
+      "input_sha256": "6c1e93bed61c8ecd328981bc1c81560b7f9f8236aa7ddda5a9fe17dca263a98c"
+    },
+    {
+      "alignment": "aligned",
+      "scenario": "recurring",
+      "arrival_ms": 4.0,
+      "mode": "anytime",
+      "metrics": {
+        "records": 1500,
+        "warmup_records": 25,
+        "represented": 1500,
+        "feature_coverage": 1.0,
+        "predictions": 1475,
+        "correct": 1200,
+        "incremental_accuracy": 0.8135593220338984,
+        "checks": 1451,
+        "unavailable_checks": 0,
+        "alerts": 2,
+        "suppressed_alerts": 10,
+        "resets": 1,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500,
+            1000
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1049,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 98
+            },
+            {
+              "boundary": 1000,
+              "delay_documents": 22
+            }
+          ],
+          "mean_delay_documents": 60
+        },
+        "prediction_latency_ms": {
+          "p50": 2.419750002445653,
+          "p95": 257.43626250332454,
+          "p99": 380.76344216446154
+        },
+        "undelivered_alerts": 1,
+        "extra_reset_delay_documents": [
+          190
+        ],
+        "completion_to_reset_ms": {
+          "p50": 5.792165989987552,
+          "p95": 5.792165989987552,
+          "p99": 5.792165989987552
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500,
+            1000
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 860,
+          "false_alarms": 1,
+          "false_alarm_rate": 0.0011627906976744186,
+          "duplicate_alerts": 0,
+          "misses": 2,
+          "miss_rate": 1.0,
+          "matched": [],
+          "mean_delay_documents": null
+        },
+        "reset_delay": {
+          "matched": [],
+          "mean_documents": null,
+          "mean_ms": null
+        }
+      },
+      "max_outstanding_checks": 534,
+      "input_sha256": "6c1e93bed61c8ecd328981bc1c81560b7f9f8236aa7ddda5a9fe17dca263a98c"
+    },
+    {
+      "alignment": "aligned",
+      "scenario": "noisy",
+      "arrival_ms": 4.0,
+      "mode": "anytime",
+      "metrics": {
+        "records": 1500,
+        "warmup_records": 25,
+        "represented": 1500,
+        "feature_coverage": 1.0,
+        "predictions": 1475,
+        "correct": 1114,
+        "incremental_accuracy": 0.7552542372881356,
+        "checks": 1451,
+        "unavailable_checks": 0,
+        "alerts": 2,
+        "suppressed_alerts": 1,
+        "resets": 1,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500,
+            1000
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1049,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 24
+            },
+            {
+              "boundary": 1000,
+              "delay_documents": 24
+            }
+          ],
+          "mean_delay_documents": 24
+        },
+        "prediction_latency_ms": {
+          "p50": 2.105124993249774,
+          "p95": 138.13896619831203,
+          "p99": 266.25065457570594
+        },
+        "undelivered_alerts": 1,
+        "extra_reset_delay_documents": [
+          22
+        ],
+        "completion_to_reset_ms": {
+          "p50": 201.50983300118241,
+          "p95": 201.50983300118241,
+          "p99": 201.50983300118241
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500,
+            1000
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 826,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 1,
+          "miss_rate": 0.5,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 46
+            }
+          ],
+          "mean_delay_documents": 46
+        },
+        "reset_delay": {
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 46,
+              "delay_ms": 499.97445799817797
+            }
+          ],
+          "mean_documents": 46,
+          "mean_ms": 499.97445799817797
+        }
+      },
+      "max_outstanding_checks": 544,
+      "input_sha256": "703fbd8da7f04d4058bd098279514b3940f0e58cb8e7eef24813b7587f0521fa"
+    },
+    {
+      "alignment": "aligned",
+      "scenario": "noisy",
+      "arrival_ms": 4.0,
+      "mode": "synchronous",
+      "metrics": {
+        "records": 1500,
+        "warmup_records": 25,
+        "represented": 1500,
+        "feature_coverage": 1.0,
+        "predictions": 1475,
+        "correct": 1289,
+        "incremental_accuracy": 0.8738983050847458,
+        "checks": 1451,
+        "unavailable_checks": 0,
+        "alerts": 2,
+        "suppressed_alerts": 1,
+        "resets": 2,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500,
+            1000
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1049,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 24
+            },
+            {
+              "boundary": 1000,
+              "delay_documents": 24
+            }
+          ],
+          "mean_delay_documents": 24
+        },
+        "prediction_latency_ms": {
+          "p50": 1384.2562500067288,
+          "p95": 2570.341624804132,
+          "p99": 2616.302814409428
+        },
+        "undelivered_alerts": 0,
+        "extra_reset_delay_documents": [
+          0,
+          0
+        ],
+        "completion_to_reset_ms": {
+          "p50": 0.17572900105733424,
+          "p95": 0.20409789285622537,
+          "p99": 0.20661957212723792
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            500,
+            1000
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1049,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 24
+            },
+            {
+              "boundary": 1000,
+              "delay_documents": 24
+            }
+          ],
+          "mean_delay_documents": 24
+        },
+        "reset_delay": {
+          "matched": [
+            {
+              "boundary": 500,
+              "delay_documents": 24,
+              "delay_ms": 652.8477079991717
+            },
+            {
+              "boundary": 1000,
+              "delay_documents": 24,
+              "delay_ms": 2360.522332994151
+            }
+          ],
+          "mean_documents": 24,
+          "mean_ms": 1506.6850204966613
+        }
+      },
+      "max_outstanding_checks": 0,
+      "input_sha256": "703fbd8da7f04d4058bd098279514b3940f0e58cb8e7eef24813b7587f0521fa"
+    },
+    {
+      "alignment": "offset",
+      "scenario": "stable",
+      "arrival_ms": 4.0,
+      "mode": "synchronous",
+      "metrics": {
+        "records": 1513,
+        "warmup_records": 25,
+        "represented": 1513,
+        "feature_coverage": 1.0,
+        "predictions": 1488,
+        "correct": 1488,
+        "incremental_accuracy": 1.0,
+        "checks": 1464,
+        "unavailable_checks": 0,
+        "alerts": 0,
+        "suppressed_alerts": 0,
+        "resets": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1464,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": null,
+          "matched": [],
+          "mean_delay_documents": null
+        },
+        "prediction_latency_ms": {
+          "p50": 156.1375204983051,
+          "p95": 763.6667294980725,
+          "p99": 816.1189265370194
+        },
+        "undelivered_alerts": 0,
+        "extra_reset_delay_documents": [],
+        "completion_to_reset_ms": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1464,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": null,
+          "matched": [],
+          "mean_delay_documents": null
+        },
+        "reset_delay": {
+          "matched": [],
+          "mean_documents": null,
+          "mean_ms": null
+        }
+      },
+      "max_outstanding_checks": 0,
+      "input_sha256": "df789fb3d1c36c28b81bc166823bab0cdd389898ef334ebb254fc728f4892948"
+    },
+    {
+      "alignment": "offset",
+      "scenario": "stable",
+      "arrival_ms": 4.0,
+      "mode": "anytime",
+      "metrics": {
+        "records": 1513,
+        "warmup_records": 25,
+        "represented": 1513,
+        "feature_coverage": 1.0,
+        "predictions": 1488,
+        "correct": 1488,
+        "incremental_accuracy": 1.0,
+        "checks": 1464,
+        "unavailable_checks": 0,
+        "alerts": 0,
+        "suppressed_alerts": 0,
+        "resets": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1464,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": null,
+          "matched": [],
+          "mean_delay_documents": null
+        },
+        "prediction_latency_ms": {
+          "p50": 1.9786659977398813,
+          "p95": 4.956339242198742,
+          "p99": 30.316207996366078
+        },
+        "undelivered_alerts": 0,
+        "extra_reset_delay_documents": [],
+        "completion_to_reset_ms": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1166,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": null,
+          "matched": [],
+          "mean_delay_documents": null
+        },
+        "reset_delay": {
+          "matched": [],
+          "mean_documents": null,
+          "mean_ms": null
+        }
+      },
+      "max_outstanding_checks": 298,
+      "input_sha256": "df789fb3d1c36c28b81bc166823bab0cdd389898ef334ebb254fc728f4892948"
+    },
+    {
+      "alignment": "offset",
+      "scenario": "abrupt",
+      "arrival_ms": 4.0,
+      "mode": "anytime",
+      "metrics": {
+        "records": 1013,
+        "warmup_records": 25,
+        "represented": 1013,
+        "feature_coverage": 1.0,
+        "predictions": 988,
+        "correct": 851,
+        "incremental_accuracy": 0.861336032388664,
+        "checks": 964,
+        "unavailable_checks": 0,
+        "alerts": 1,
+        "suppressed_alerts": 1,
+        "resets": 1,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 763,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 98
+            }
+          ],
+          "mean_delay_documents": 98
+        },
+        "prediction_latency_ms": {
+          "p50": 2.1043335073045455,
+          "p95": 377.28093565528974,
+          "p99": 488.578659959021
+        },
+        "undelivered_alerts": 0,
+        "extra_reset_delay_documents": [
+          222
+        ],
+        "completion_to_reset_ms": {
+          "p50": 5.284874991048127,
+          "p95": 5.284874991048127,
+          "p99": 5.284874991048127
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 599,
+          "false_alarms": 1,
+          "false_alarm_rate": 0.001669449081803005,
+          "duplicate_alerts": 0,
+          "misses": 1,
+          "miss_rate": 1.0,
+          "matched": [],
+          "mean_delay_documents": null
+        },
+        "reset_delay": {
+          "matched": [],
+          "mean_documents": null,
+          "mean_ms": null
+        }
+      },
+      "max_outstanding_checks": 310,
+      "input_sha256": "7d4dcfc13ba161a7b6c06685900f78d8d93f7910dc453d73db419743c3cef97a"
+    },
+    {
+      "alignment": "offset",
+      "scenario": "abrupt",
+      "arrival_ms": 4.0,
+      "mode": "synchronous",
+      "metrics": {
+        "records": 1013,
+        "warmup_records": 25,
+        "represented": 1013,
+        "feature_coverage": 1.0,
+        "predictions": 988,
+        "correct": 889,
+        "incremental_accuracy": 0.8997975708502024,
+        "checks": 964,
+        "unavailable_checks": 0,
+        "alerts": 1,
+        "suppressed_alerts": 1,
+        "resets": 1,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 763,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 98
+            }
+          ],
+          "mean_delay_documents": 98
+        },
+        "prediction_latency_ms": {
+          "p50": 204.02472899877466,
+          "p95": 1504.5650398016733,
+          "p99": 1647.5269067508634
+        },
+        "undelivered_alerts": 0,
+        "extra_reset_delay_documents": [
+          0
+        ],
+        "completion_to_reset_ms": {
+          "p50": 0.10241600102744997,
+          "p95": 0.10241600102744997,
+          "p99": 0.10241600102744997
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 763,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 98
+            }
+          ],
+          "mean_delay_documents": 98
+        },
+        "reset_delay": {
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 98,
+              "delay_ms": 1062.2318329988047
+            }
+          ],
+          "mean_documents": 98,
+          "mean_ms": 1062.2318329988047
+        }
+      },
+      "max_outstanding_checks": 0,
+      "input_sha256": "7d4dcfc13ba161a7b6c06685900f78d8d93f7910dc453d73db419743c3cef97a"
+    },
+    {
+      "alignment": "offset",
+      "scenario": "recurring",
+      "arrival_ms": 4.0,
+      "mode": "synchronous",
+      "metrics": {
+        "records": 1513,
+        "warmup_records": 25,
+        "represented": 1513,
+        "feature_coverage": 1.0,
+        "predictions": 1488,
+        "correct": 1352,
+        "incremental_accuracy": 0.9086021505376344,
+        "checks": 1464,
+        "unavailable_checks": 0,
+        "alerts": 2,
+        "suppressed_alerts": 10,
+        "resets": 2,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1062,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 98
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 22
+            }
+          ],
+          "mean_delay_documents": 60
+        },
+        "prediction_latency_ms": {
+          "p50": 1063.4941869939212,
+          "p95": 2219.9393562470505,
+          "p99": 2245.051342248771
+        },
+        "undelivered_alerts": 0,
+        "extra_reset_delay_documents": [
+          0,
+          0
+        ],
+        "completion_to_reset_ms": {
+          "p50": 0.13995799963595346,
+          "p95": 0.15968330917530693,
+          "p99": 0.16143667002324946
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1062,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 98
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 22
+            }
+          ],
+          "mean_delay_documents": 60
+        },
+        "reset_delay": {
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 98,
+              "delay_ms": 1080.4972909973003
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 22,
+              "delay_ms": 1990.6417910096934
+            }
+          ],
+          "mean_documents": 60,
+          "mean_ms": 1535.5695410034969
+        }
+      },
+      "max_outstanding_checks": 0,
+      "input_sha256": "f3c6cf3adc45d116eeb75b77656c5920a03c127c001f7730728871fe3b784c46"
+    },
+    {
+      "alignment": "offset",
+      "scenario": "recurring",
+      "arrival_ms": 4.0,
+      "mode": "anytime",
+      "metrics": {
+        "records": 1513,
+        "warmup_records": 25,
+        "represented": 1513,
+        "feature_coverage": 1.0,
+        "predictions": 1488,
+        "correct": 1214,
+        "incremental_accuracy": 0.8158602150537635,
+        "checks": 1464,
+        "unavailable_checks": 0,
+        "alerts": 2,
+        "suppressed_alerts": 10,
+        "resets": 1,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1062,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 98
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 22
+            }
+          ],
+          "mean_delay_documents": 60
+        },
+        "prediction_latency_ms": {
+          "p50": 3.519457997754216,
+          "p95": 853.2149647966438,
+          "p99": 998.7961214083774
+        },
+        "undelivered_alerts": 1,
+        "extra_reset_delay_documents": [
+          495
+        ],
+        "completion_to_reset_ms": {
+          "p50": 5.83675000234507,
+          "p95": 5.83675000234507,
+          "p99": 5.83675000234507
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 615,
+          "false_alarms": 1,
+          "false_alarm_rate": 0.0016260162601626016,
+          "duplicate_alerts": 0,
+          "misses": 2,
+          "miss_rate": 1.0,
+          "matched": [],
+          "mean_delay_documents": null
+        },
+        "reset_delay": {
+          "matched": [],
+          "mean_documents": null,
+          "mean_ms": null
+        }
+      },
+      "max_outstanding_checks": 794,
+      "input_sha256": "f3c6cf3adc45d116eeb75b77656c5920a03c127c001f7730728871fe3b784c46"
+    },
+    {
+      "alignment": "offset",
+      "scenario": "noisy",
+      "arrival_ms": 4.0,
+      "mode": "anytime",
+      "metrics": {
+        "records": 1513,
+        "warmup_records": 25,
+        "represented": 1513,
+        "feature_coverage": 1.0,
+        "predictions": 1488,
+        "correct": 1151,
+        "incremental_accuracy": 0.7735215053763441,
+        "checks": 1464,
+        "unavailable_checks": 0,
+        "alerts": 2,
+        "suppressed_alerts": 1,
+        "resets": 1,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1062,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 24
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 24
+            }
+          ],
+          "mean_delay_documents": 24
+        },
+        "prediction_latency_ms": {
+          "p50": 2.890770985686686,
+          "p95": 574.3420918974156,
+          "p99": 732.4971237016146
+        },
+        "undelivered_alerts": 1,
+        "extra_reset_delay_documents": [
+          22
+        ],
+        "completion_to_reset_ms": {
+          "p50": 263.16400000359863,
+          "p95": 263.16400000359863,
+          "p99": 263.16400000359863
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 712,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 1,
+          "miss_rate": 0.5,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 46
+            }
+          ],
+          "mean_delay_documents": 46
+        },
+        "reset_delay": {
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 46,
+              "delay_ms": 962.4389999953564
+            }
+          ],
+          "mean_documents": 46,
+          "mean_ms": 962.4389999953564
+        }
+      },
+      "max_outstanding_checks": 700,
+      "input_sha256": "a02d1f2d7d62f00e7345da81c46978e099ded886160b91bb188b1ad9a68a5ad4"
+    },
+    {
+      "alignment": "offset",
+      "scenario": "noisy",
+      "arrival_ms": 4.0,
+      "mode": "synchronous",
+      "metrics": {
+        "records": 1513,
+        "warmup_records": 25,
+        "represented": 1513,
+        "feature_coverage": 1.0,
+        "predictions": 1488,
+        "correct": 1363,
+        "incremental_accuracy": 0.915994623655914,
+        "checks": 1464,
+        "unavailable_checks": 0,
+        "alerts": 2,
+        "suppressed_alerts": 1,
+        "resets": 2,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1062,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 24
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 24
+            }
+          ],
+          "mean_delay_documents": 24
+        },
+        "prediction_latency_ms": {
+          "p50": 1746.0529374948237,
+          "p95": 3747.817466995184,
+          "p99": 3809.450253249088
+        },
+        "undelivered_alerts": 0,
+        "extra_reset_delay_documents": [
+          0,
+          0
+        ],
+        "completion_to_reset_ms": {
+          "p50": 0.19541649817256257,
+          "p95": 0.20415414110175334,
+          "p99": 0.20493082047323696
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1062,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 24
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 24
+            }
+          ],
+          "mean_delay_documents": 24
+        },
+        "reset_delay": {
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 24,
+              "delay_ms": 762.2870829945896
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 24,
+              "delay_ms": 3280.5689579981845
+            }
+          ],
+          "mean_documents": 24,
+          "mean_ms": 2021.428020496387
+        }
+      },
+      "max_outstanding_checks": 0,
+      "input_sha256": "a02d1f2d7d62f00e7345da81c46978e099ded886160b91bb188b1ad9a68a5ad4"
+    },
+    {
+      "alignment": "offset",
+      "scenario": "noisy",
+      "arrival_ms": 1.0,
+      "mode": "synchronous",
+      "metrics": {
+        "records": 1513,
+        "warmup_records": 25,
+        "represented": 1513,
+        "feature_coverage": 1.0,
+        "predictions": 1488,
+        "correct": 1363,
+        "incremental_accuracy": 0.915994623655914,
+        "checks": 1464,
+        "unavailable_checks": 0,
+        "alerts": 2,
+        "suppressed_alerts": 1,
+        "resets": 2,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1062,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 24
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 24
+            }
+          ],
+          "mean_delay_documents": 24
+        },
+        "prediction_latency_ms": {
+          "p50": 3898.989249501028,
+          "p95": 7902.2805995555245,
+          "p99": 8184.787308454544
+        },
+        "undelivered_alerts": 0,
+        "extra_reset_delay_documents": [
+          0,
+          0
+        ],
+        "completion_to_reset_ms": {
+          "p50": 0.14256249414756894,
+          "p95": 0.18195594602730125,
+          "p99": 0.18545758619438857
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1062,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 24
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 24
+            }
+          ],
+          "mean_delay_documents": 24
+        },
+        "reset_delay": {
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 24,
+              "delay_ms": 2181.6675829904852
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 24,
+              "delay_ms": 5967.4603329913225
+            }
+          ],
+          "mean_documents": 24,
+          "mean_ms": 4074.563957990904
+        }
+      },
+      "max_outstanding_checks": 0,
+      "input_sha256": "a02d1f2d7d62f00e7345da81c46978e099ded886160b91bb188b1ad9a68a5ad4"
+    },
+    {
+      "alignment": "offset",
+      "scenario": "noisy",
+      "arrival_ms": 1.0,
+      "mode": "anytime",
+      "metrics": {
+        "records": 1513,
+        "warmup_records": 25,
+        "represented": 1513,
+        "feature_coverage": 1.0,
+        "predictions": 1488,
+        "correct": 1073,
+        "incremental_accuracy": 0.7211021505376344,
+        "checks": 1464,
+        "unavailable_checks": 0,
+        "alerts": 2,
+        "suppressed_alerts": 1,
+        "resets": 0,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1062,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 24
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 24
+            }
+          ],
+          "mean_delay_documents": 24
+        },
+        "prediction_latency_ms": {
+          "p50": 2050.7174794984167,
+          "p95": 2603.235127752123,
+          "p99": 2661.9786032498814
+        },
+        "undelivered_alerts": 2,
+        "extra_reset_delay_documents": [],
+        "completion_to_reset_ms": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 467,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 2,
+          "miss_rate": 1.0,
+          "matched": [],
+          "mean_delay_documents": null
+        },
+        "reset_delay": {
+          "matched": [],
+          "mean_documents": null,
+          "mean_ms": null
+        }
+      },
+      "max_outstanding_checks": 997,
+      "input_sha256": "a02d1f2d7d62f00e7345da81c46978e099ded886160b91bb188b1ad9a68a5ad4"
+    },
+    {
+      "arrival_ms": 10.0,
+      "alignment": "offset",
+      "scenario": "noisy",
+      "mode": "synchronous",
+      "max_outstanding_checks": 0,
+      "metrics": {
+        "records": 1513,
+        "warmup_records": 25,
+        "represented": 1513,
+        "feature_coverage": 1.0,
+        "predictions": 1488,
+        "correct": 1363,
+        "incremental_accuracy": 0.915994623655914,
+        "checks": 1464,
+        "unavailable_checks": 0,
+        "alerts": 2,
+        "suppressed_alerts": 1,
+        "resets": 2,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1062,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 24
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 24
+            }
+          ],
+          "mean_delay_documents": 24
+        },
+        "prediction_latency_ms": {
+          "p50": 2.0571249988279305,
+          "p95": 69.43347270062083,
+          "p99": 159.72267653778547
+        },
+        "undelivered_alerts": 0,
+        "extra_reset_delay_documents": [
+          0,
+          0
+        ],
+        "completion_to_reset_ms": {
+          "p50": 0.14093749632593244,
+          "p95": 0.18138125305995345,
+          "p99": 0.1849762536585331
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1062,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 24
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 24
+            }
+          ],
+          "mean_delay_documents": 24
+        },
+        "reset_delay": {
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 24,
+              "delay_ms": 383.24274998740293
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 24,
+              "delay_ms": 246.35808299353812
+            }
+          ],
+          "mean_documents": 24,
+          "mean_ms": 314.8004164904705
+        }
+      },
+      "input_sha256": "a02d1f2d7d62f00e7345da81c46978e099ded886160b91bb188b1ad9a68a5ad4"
+    },
+    {
+      "arrival_ms": 10.0,
+      "alignment": "offset",
+      "scenario": "noisy",
+      "mode": "anytime",
+      "max_outstanding_checks": 50,
+      "metrics": {
+        "records": 1513,
+        "warmup_records": 25,
+        "represented": 1513,
+        "feature_coverage": 1.0,
+        "predictions": 1488,
+        "correct": 1346,
+        "incremental_accuracy": 0.9045698924731183,
+        "checks": 1464,
+        "unavailable_checks": 0,
+        "alerts": 2,
+        "suppressed_alerts": 1,
+        "resets": 2,
+        "drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1062,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 24
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 24
+            }
+          ],
+          "mean_delay_documents": 24
+        },
+        "prediction_latency_ms": {
+          "p50": 2.9738539960817434,
+          "p95": 80.75153114041328,
+          "p99": 259.4162584419246
+        },
+        "undelivered_alerts": 0,
+        "extra_reset_delay_documents": [
+          22,
+          1
+        ],
+        "completion_to_reset_ms": {
+          "p50": 155.04439600044861,
+          "p95": 293.1822271013516,
+          "p99": 305.46114542143187
+        },
+        "delivered_drift_truth": {
+          "max_delay_documents": 200,
+          "eligible_boundaries": [
+            513,
+            1013
+          ],
+          "warmup_boundaries": 0,
+          "non_drift_checks": 1079,
+          "false_alarms": 0,
+          "false_alarm_rate": 0.0,
+          "duplicate_alerts": 0,
+          "misses": 0,
+          "miss_rate": 0.0,
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 46
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 25
+            }
+          ],
+          "mean_delay_documents": 35.5
+        },
+        "reset_delay": {
+          "matched": [
+            {
+              "boundary": 513,
+              "delay_documents": 46,
+              "delay_ms": 847.3562079889234
+            },
+            {
+              "boundary": 1013,
+              "delay_documents": 25,
+              "delay_ms": 261.29799998307135
+            }
+          ],
+          "mean_documents": 35.5,
+          "mean_ms": 554.3271039859974
+        }
+      },
+      "input_sha256": "a02d1f2d7d62f00e7345da81c46978e099ded886160b91bb188b1ad9a68a5ad4"
+    }
+  ],
+  "pooled_latency": [
+    {
+      "arrival_ms": 4.0,
+      "mode": "synchronous",
+      "latency_ms": {
+        "p50": 355.9596039922326,
+        "p95": 2871.013477043746,
+        "p99": 3708.3100166592335
+      }
+    },
+    {
+      "arrival_ms": 4.0,
+      "mode": "anytime",
+      "latency_ms": {
+        "p50": 2.1528540091821924,
+        "p95": 448.7097043478584,
+        "p99": 771.5925489172514
+      }
+    },
+    {
+      "arrival_ms": 1.0,
+      "mode": "synchronous",
+      "latency_ms": {
+        "p50": 3898.989249501028,
+        "p95": 7902.2805995555245,
+        "p99": 8184.787308454544
+      }
+    },
+    {
+      "arrival_ms": 1.0,
+      "mode": "anytime",
+      "latency_ms": {
+        "p50": 2050.7174794984167,
+        "p95": 2603.235127752123,
+        "p99": 2661.9786032498814
+      }
+    },
+    {
+      "arrival_ms": 10.0,
+      "mode": "synchronous",
+      "latency_ms": {
+        "p50": 2.0571249988279305,
+        "p95": 69.43347270062083,
+        "p99": 159.72267653778547
+      }
+    },
+    {
+      "arrival_ms": 10.0,
+      "mode": "anytime",
+      "latency_ms": {
+        "p50": 2.9738539960817434,
+        "p95": 80.75153114041328,
+        "p99": 259.4162584419246
+      }
+    }
+  ]
+}

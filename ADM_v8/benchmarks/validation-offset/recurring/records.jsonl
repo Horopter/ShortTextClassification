@@ -1,0 +1,1513 @@
+{"id": "recurring-prelude-000000", "text": "review pear and mango", "label": "produce"}
+{"id": "recurring-prelude-000001", "text": "peach pear", "label": "produce"}
+{"id": "recurring-prelude-000002", "text": "compare peach with orchard", "label": "produce"}
+{"id": "recurring-prelude-000003", "text": "compare orchard with pear", "label": "produce"}
+{"id": "recurring-prelude-000004", "text": "apple banana", "label": "produce"}
+{"id": "recurring-prelude-000005", "text": "review peach and apple", "label": "produce"}
+{"id": "recurring-prelude-000006", "text": "compare apple with peach", "label": "produce"}
+{"id": "recurring-prelude-000007", "text": "compare orchard with pear", "label": "produce"}
+{"id": "recurring-prelude-000008", "text": "review orchard and mango", "label": "produce"}
+{"id": "recurring-prelude-000009", "text": "mango banana", "label": "produce"}
+{"id": "recurring-prelude-000010", "text": "orchard mango", "label": "produce"}
+{"id": "recurring-prelude-000011", "text": "peach: mango", "label": "produce"}
+{"id": "recurring-prelude-000012", "text": "apple peach", "label": "produce"}
+{"id": "recurring-000000", "text": "review orchard and mango", "label": "produce"}
+{"id": "recurring-000001", "text": "banana orchard", "label": "produce"}
+{"id": "recurring-000002", "text": "apple peach", "label": "produce"}
+{"id": "recurring-000003", "text": "banana orchard", "label": "produce"}
+{"id": "recurring-000004", "text": "compare orchard with banana", "label": "produce"}
+{"id": "recurring-000005", "text": "banana peach", "label": "produce"}
+{"id": "recurring-000006", "text": "review peach and banana", "label": "produce"}
+{"id": "recurring-000007", "text": "compare apple with pear", "label": "produce"}
+{"id": "recurring-000008", "text": "pear: mango", "label": "produce"}
+{"id": "recurring-000009", "text": "compare mango with peach", "label": "produce"}
+{"id": "recurring-000010", "text": "pear: mango", "label": "produce"}
+{"id": "recurring-000011", "text": "orchard banana", "label": "produce"}
+{"id": "recurring-000012", "text": "review pear and banana", "label": "produce"}
+{"id": "recurring-000013", "text": "peach: mango", "label": "produce"}
+{"id": "recurring-000014", "text": "pear: banana", "label": "produce"}
+{"id": "recurring-000015", "text": "review banana and mango", "label": "produce"}
+{"id": "recurring-000016", "text": "review peach and banana", "label": "produce"}
+{"id": "recurring-000017", "text": "pear mango", "label": "produce"}
+{"id": "recurring-000018", "text": "review peach and pear", "label": "produce"}
+{"id": "recurring-000019", "text": "compare orchard with pear", "label": "produce"}
+{"id": "recurring-000020", "text": "review orchard and apple", "label": "produce"}
+{"id": "recurring-000021", "text": "compare banana with pear", "label": "produce"}
+{"id": "recurring-000022", "text": "review peach and orchard", "label": "produce"}
+{"id": "recurring-000023", "text": "apple peach", "label": "produce"}
+{"id": "recurring-000024", "text": "compare mango with banana", "label": "produce"}
+{"id": "recurring-000025", "text": "compare orchard with mango", "label": "produce"}
+{"id": "recurring-000026", "text": "orchard pear", "label": "produce"}
+{"id": "recurring-000027", "text": "pear: mango", "label": "produce"}
+{"id": "recurring-000028", "text": "compare mango with pear", "label": "produce"}
+{"id": "recurring-000029", "text": "review pear and mango", "label": "produce"}
+{"id": "recurring-000030", "text": "mango: orchard", "label": "produce"}
+{"id": "recurring-000031", "text": "review banana and apple", "label": "produce"}
+{"id": "recurring-000032", "text": "compare orchard with mango", "label": "produce"}
+{"id": "recurring-000033", "text": "orchard: mango", "label": "produce"}
+{"id": "recurring-000034", "text": "banana mango", "label": "produce"}
+{"id": "recurring-000035", "text": "review peach and mango", "label": "produce"}
+{"id": "recurring-000036", "text": "review peach and banana", "label": "produce"}
+{"id": "recurring-000037", "text": "review peach and pear", "label": "produce"}
+{"id": "recurring-000038", "text": "peach: pear", "label": "produce"}
+{"id": "recurring-000039", "text": "review orchard and apple", "label": "produce"}
+{"id": "recurring-000040", "text": "review pear and apple", "label": "produce"}
+{"id": "recurring-000041", "text": "apple banana", "label": "produce"}
+{"id": "recurring-000042", "text": "mango: banana", "label": "produce"}
+{"id": "recurring-000043", "text": "compare mango with banana", "label": "produce"}
+{"id": "recurring-000044", "text": "compare banana with orchard", "label": "produce"}
+{"id": "recurring-000045", "text": "review peach and banana", "label": "produce"}
+{"id": "recurring-000046", "text": "orchard: mango", "label": "produce"}
+{"id": "recurring-000047", "text": "peach orchard", "label": "produce"}
+{"id": "recurring-000048", "text": "orchard: mango", "label": "produce"}
+{"id": "recurring-000049", "text": "compare apple with banana", "label": "produce"}
+{"id": "recurring-000050", "text": "compare apple with peach", "label": "produce"}
+{"id": "recurring-000051", "text": "banana mango", "label": "produce"}
+{"id": "recurring-000052", "text": "review orchard and mango", "label": "produce"}
+{"id": "recurring-000053", "text": "review peach and banana", "label": "produce"}
+{"id": "recurring-000054", "text": "apple mango", "label": "produce"}
+{"id": "recurring-000055", "text": "compare peach with pear", "label": "produce"}
+{"id": "recurring-000056", "text": "compare pear with peach", "label": "produce"}
+{"id": "recurring-000057", "text": "banana orchard", "label": "produce"}
+{"id": "recurring-000058", "text": "orchard mango", "label": "produce"}
+{"id": "recurring-000059", "text": "review peach and mango", "label": "produce"}
+{"id": "recurring-000060", "text": "mango orchard", "label": "produce"}
+{"id": "recurring-000061", "text": "review mango and orchard", "label": "produce"}
+{"id": "recurring-000062", "text": "review mango and peach", "label": "produce"}
+{"id": "recurring-000063", "text": "compare orchard with mango", "label": "produce"}
+{"id": "recurring-000064", "text": "review pear and orchard", "label": "produce"}
+{"id": "recurring-000065", "text": "review banana and pear", "label": "produce"}
+{"id": "recurring-000066", "text": "pear peach", "label": "produce"}
+{"id": "recurring-000067", "text": "mango peach", "label": "produce"}
+{"id": "recurring-000068", "text": "review banana and mango", "label": "produce"}
+{"id": "recurring-000069", "text": "mango: pear", "label": "produce"}
+{"id": "recurring-000070", "text": "banana: pear", "label": "produce"}
+{"id": "recurring-000071", "text": "mango: orchard", "label": "produce"}
+{"id": "recurring-000072", "text": "mango banana", "label": "produce"}
+{"id": "recurring-000073", "text": "review banana and orchard", "label": "produce"}
+{"id": "recurring-000074", "text": "banana: pear", "label": "produce"}
+{"id": "recurring-000075", "text": "orchard peach", "label": "produce"}
+{"id": "recurring-000076", "text": "mango peach", "label": "produce"}
+{"id": "recurring-000077", "text": "pear: mango", "label": "produce"}
+{"id": "recurring-000078", "text": "compare banana with peach", "label": "produce"}
+{"id": "recurring-000079", "text": "review mango and apple", "label": "produce"}
+{"id": "recurring-000080", "text": "review mango and orchard", "label": "produce"}
+{"id": "recurring-000081", "text": "banana: apple", "label": "produce"}
+{"id": "recurring-000082", "text": "review pear and mango", "label": "produce"}
+{"id": "recurring-000083", "text": "compare mango with pear", "label": "produce"}
+{"id": "recurring-000084", "text": "review banana and orchard", "label": "produce"}
+{"id": "recurring-000085", "text": "banana orchard", "label": "produce"}
+{"id": "recurring-000086", "text": "compare banana with pear", "label": "produce"}
+{"id": "recurring-000087", "text": "apple pear", "label": "produce"}
+{"id": "recurring-000088", "text": "review mango and peach", "label": "produce"}
+{"id": "recurring-000089", "text": "review peach and banana", "label": "produce"}
+{"id": "recurring-000090", "text": "compare banana with mango", "label": "produce"}
+{"id": "recurring-000091", "text": "orchard: pear", "label": "produce"}
+{"id": "recurring-000092", "text": "peach: pear", "label": "produce"}
+{"id": "recurring-000093", "text": "orchard: mango", "label": "produce"}
+{"id": "recurring-000094", "text": "compare apple with pear", "label": "produce"}
+{"id": "recurring-000095", "text": "pear orchard", "label": "produce"}
+{"id": "recurring-000096", "text": "compare peach with banana", "label": "produce"}
+{"id": "recurring-000097", "text": "mango banana", "label": "produce"}
+{"id": "recurring-000098", "text": "pear orchard", "label": "produce"}
+{"id": "recurring-000099", "text": "orchard: pear", "label": "produce"}
+{"id": "recurring-000100", "text": "review pear and peach", "label": "produce"}
+{"id": "recurring-000101", "text": "review orchard and peach", "label": "produce"}
+{"id": "recurring-000102", "text": "orchard pear", "label": "produce"}
+{"id": "recurring-000103", "text": "orchard: pear", "label": "produce"}
+{"id": "recurring-000104", "text": "review orchard and peach", "label": "produce"}
+{"id": "recurring-000105", "text": "review peach and orchard", "label": "produce"}
+{"id": "recurring-000106", "text": "pear: mango", "label": "produce"}
+{"id": "recurring-000107", "text": "review banana and mango", "label": "produce"}
+{"id": "recurring-000108", "text": "review orchard and apple", "label": "produce"}
+{"id": "recurring-000109", "text": "review mango and peach", "label": "produce"}
+{"id": "recurring-000110", "text": "review orchard and peach", "label": "produce"}
+{"id": "recurring-000111", "text": "review orchard and mango", "label": "produce"}
+{"id": "recurring-000112", "text": "review peach and apple", "label": "produce"}
+{"id": "recurring-000113", "text": "compare apple with peach", "label": "produce"}
+{"id": "recurring-000114", "text": "compare orchard with pear", "label": "produce"}
+{"id": "recurring-000115", "text": "compare orchard with peach", "label": "produce"}
+{"id": "recurring-000116", "text": "review peach and banana", "label": "produce"}
+{"id": "recurring-000117", "text": "peach: pear", "label": "produce"}
+{"id": "recurring-000118", "text": "review mango and peach", "label": "produce"}
+{"id": "recurring-000119", "text": "pear orchard", "label": "produce"}
+{"id": "recurring-000120", "text": "review orchard and banana", "label": "produce"}
+{"id": "recurring-000121", "text": "mango: banana", "label": "produce"}
+{"id": "recurring-000122", "text": "review peach and orchard", "label": "produce"}
+{"id": "recurring-000123", "text": "peach orchard", "label": "produce"}
+{"id": "recurring-000124", "text": "peach: orchard", "label": "produce"}
+{"id": "recurring-000125", "text": "compare pear with peach", "label": "produce"}
+{"id": "recurring-000126", "text": "banana: orchard", "label": "produce"}
+{"id": "recurring-000127", "text": "orchard: apple", "label": "produce"}
+{"id": "recurring-000128", "text": "review banana and peach", "label": "produce"}
+{"id": "recurring-000129", "text": "orchard mango", "label": "produce"}
+{"id": "recurring-000130", "text": "compare apple with peach", "label": "produce"}
+{"id": "recurring-000131", "text": "mango: banana", "label": "produce"}
+{"id": "recurring-000132", "text": "compare banana with peach", "label": "produce"}
+{"id": "recurring-000133", "text": "pear peach", "label": "produce"}
+{"id": "recurring-000134", "text": "peach mango", "label": "produce"}
+{"id": "recurring-000135", "text": "pear banana", "label": "produce"}
+{"id": "recurring-000136", "text": "apple banana", "label": "produce"}
+{"id": "recurring-000137", "text": "compare orchard with banana", "label": "produce"}
+{"id": "recurring-000138", "text": "banana: mango", "label": "produce"}
+{"id": "recurring-000139", "text": "pear banana", "label": "produce"}
+{"id": "recurring-000140", "text": "apple pear", "label": "produce"}
+{"id": "recurring-000141", "text": "review peach and pear", "label": "produce"}
+{"id": "recurring-000142", "text": "banana: apple", "label": "produce"}
+{"id": "recurring-000143", "text": "orchard mango", "label": "produce"}
+{"id": "recurring-000144", "text": "pear peach", "label": "produce"}
+{"id": "recurring-000145", "text": "compare apple with pear", "label": "produce"}
+{"id": "recurring-000146", "text": "mango: peach", "label": "produce"}
+{"id": "recurring-000147", "text": "banana: peach", "label": "produce"}
+{"id": "recurring-000148", "text": "peach: orchard", "label": "produce"}
+{"id": "recurring-000149", "text": "pear banana", "label": "produce"}
+{"id": "recurring-000150", "text": "compare pear with peach", "label": "produce"}
+{"id": "recurring-000151", "text": "compare orchard with peach", "label": "produce"}
+{"id": "recurring-000152", "text": "banana: pear", "label": "produce"}
+{"id": "recurring-000153", "text": "orchard: pear", "label": "produce"}
+{"id": "recurring-000154", "text": "review mango and orchard", "label": "produce"}
+{"id": "recurring-000155", "text": "compare mango with banana", "label": "produce"}
+{"id": "recurring-000156", "text": "compare orchard with banana", "label": "produce"}
+{"id": "recurring-000157", "text": "review mango and apple", "label": "produce"}
+{"id": "recurring-000158", "text": "banana: peach", "label": "produce"}
+{"id": "recurring-000159", "text": "pear: peach", "label": "produce"}
+{"id": "recurring-000160", "text": "peach: pear", "label": "produce"}
+{"id": "recurring-000161", "text": "mango: banana", "label": "produce"}
+{"id": "recurring-000162", "text": "compare apple with banana", "label": "produce"}
+{"id": "recurring-000163", "text": "review orchard and pear", "label": "produce"}
+{"id": "recurring-000164", "text": "banana: pear", "label": "produce"}
+{"id": "recurring-000165", "text": "mango banana", "label": "produce"}
+{"id": "recurring-000166", "text": "review pear and orchard", "label": "produce"}
+{"id": "recurring-000167", "text": "mango: peach", "label": "produce"}
+{"id": "recurring-000168", "text": "review orchard and peach", "label": "produce"}
+{"id": "recurring-000169", "text": "compare mango with pear", "label": "produce"}
+{"id": "recurring-000170", "text": "mango orchard", "label": "produce"}
+{"id": "recurring-000171", "text": "mango: apple", "label": "produce"}
+{"id": "recurring-000172", "text": "compare apple with banana", "label": "produce"}
+{"id": "recurring-000173", "text": "compare orchard with banana", "label": "produce"}
+{"id": "recurring-000174", "text": "compare peach with orchard", "label": "produce"}
+{"id": "recurring-000175", "text": "pear mango", "label": "produce"}
+{"id": "recurring-000176", "text": "banana orchard", "label": "produce"}
+{"id": "recurring-000177", "text": "apple orchard", "label": "produce"}
+{"id": "recurring-000178", "text": "compare banana with mango", "label": "produce"}
+{"id": "recurring-000179", "text": "mango: pear", "label": "produce"}
+{"id": "recurring-000180", "text": "mango: peach", "label": "produce"}
+{"id": "recurring-000181", "text": "review banana and orchard", "label": "produce"}
+{"id": "recurring-000182", "text": "banana pear", "label": "produce"}
+{"id": "recurring-000183", "text": "banana: mango", "label": "produce"}
+{"id": "recurring-000184", "text": "mango: peach", "label": "produce"}
+{"id": "recurring-000185", "text": "compare peach with pear", "label": "produce"}
+{"id": "recurring-000186", "text": "compare peach with mango", "label": "produce"}
+{"id": "recurring-000187", "text": "review orchard and apple", "label": "produce"}
+{"id": "recurring-000188", "text": "mango: orchard", "label": "produce"}
+{"id": "recurring-000189", "text": "review mango and orchard", "label": "produce"}
+{"id": "recurring-000190", "text": "review orchard and peach", "label": "produce"}
+{"id": "recurring-000191", "text": "compare orchard with peach", "label": "produce"}
+{"id": "recurring-000192", "text": "peach: mango", "label": "produce"}
+{"id": "recurring-000193", "text": "mango: pear", "label": "produce"}
+{"id": "recurring-000194", "text": "compare peach with orchard", "label": "produce"}
+{"id": "recurring-000195", "text": "mango: orchard", "label": "produce"}
+{"id": "recurring-000196", "text": "compare apple with orchard", "label": "produce"}
+{"id": "recurring-000197", "text": "compare orchard with mango", "label": "produce"}
+{"id": "recurring-000198", "text": "mango: apple", "label": "produce"}
+{"id": "recurring-000199", "text": "orchard peach", "label": "produce"}
+{"id": "recurring-000200", "text": "pear: banana", "label": "produce"}
+{"id": "recurring-000201", "text": "review orchard and apple", "label": "produce"}
+{"id": "recurring-000202", "text": "compare banana with pear", "label": "produce"}
+{"id": "recurring-000203", "text": "mango banana", "label": "produce"}
+{"id": "recurring-000204", "text": "review mango and peach", "label": "produce"}
+{"id": "recurring-000205", "text": "pear: peach", "label": "produce"}
+{"id": "recurring-000206", "text": "review orchard and peach", "label": "produce"}
+{"id": "recurring-000207", "text": "review banana and peach", "label": "produce"}
+{"id": "recurring-000208", "text": "compare mango with pear", "label": "produce"}
+{"id": "recurring-000209", "text": "orchard: pear", "label": "produce"}
+{"id": "recurring-000210", "text": "compare pear with peach", "label": "produce"}
+{"id": "recurring-000211", "text": "compare orchard with peach", "label": "produce"}
+{"id": "recurring-000212", "text": "review pear and peach", "label": "produce"}
+{"id": "recurring-000213", "text": "compare orchard with peach", "label": "produce"}
+{"id": "recurring-000214", "text": "compare mango with pear", "label": "produce"}
+{"id": "recurring-000215", "text": "peach banana", "label": "produce"}
+{"id": "recurring-000216", "text": "compare banana with pear", "label": "produce"}
+{"id": "recurring-000217", "text": "review peach and apple", "label": "produce"}
+{"id": "recurring-000218", "text": "banana: apple", "label": "produce"}
+{"id": "recurring-000219", "text": "peach: pear", "label": "produce"}
+{"id": "recurring-000220", "text": "compare orchard with peach", "label": "produce"}
+{"id": "recurring-000221", "text": "review mango and orchard", "label": "produce"}
+{"id": "recurring-000222", "text": "compare pear with banana", "label": "produce"}
+{"id": "recurring-000223", "text": "orchard: mango", "label": "produce"}
+{"id": "recurring-000224", "text": "mango orchard", "label": "produce"}
+{"id": "recurring-000225", "text": "review orchard and pear", "label": "produce"}
+{"id": "recurring-000226", "text": "review peach and banana", "label": "produce"}
+{"id": "recurring-000227", "text": "compare apple with orchard", "label": "produce"}
+{"id": "recurring-000228", "text": "review banana and orchard", "label": "produce"}
+{"id": "recurring-000229", "text": "compare banana with peach", "label": "produce"}
+{"id": "recurring-000230", "text": "compare pear with mango", "label": "produce"}
+{"id": "recurring-000231", "text": "banana: apple", "label": "produce"}
+{"id": "recurring-000232", "text": "compare orchard with pear", "label": "produce"}
+{"id": "recurring-000233", "text": "review peach and pear", "label": "produce"}
+{"id": "recurring-000234", "text": "compare apple with orchard", "label": "produce"}
+{"id": "recurring-000235", "text": "pear: orchard", "label": "produce"}
+{"id": "recurring-000236", "text": "mango peach", "label": "produce"}
+{"id": "recurring-000237", "text": "peach: orchard", "label": "produce"}
+{"id": "recurring-000238", "text": "review pear and banana", "label": "produce"}
+{"id": "recurring-000239", "text": "review pear and orchard", "label": "produce"}
+{"id": "recurring-000240", "text": "compare mango with orchard", "label": "produce"}
+{"id": "recurring-000241", "text": "mango pear", "label": "produce"}
+{"id": "recurring-000242", "text": "review orchard and pear", "label": "produce"}
+{"id": "recurring-000243", "text": "orchard: banana", "label": "produce"}
+{"id": "recurring-000244", "text": "pear: orchard", "label": "produce"}
+{"id": "recurring-000245", "text": "pear: peach", "label": "produce"}
+{"id": "recurring-000246", "text": "review peach and mango", "label": "produce"}
+{"id": "recurring-000247", "text": "peach: banana", "label": "produce"}
+{"id": "recurring-000248", "text": "apple peach", "label": "produce"}
+{"id": "recurring-000249", "text": "pear: peach", "label": "produce"}
+{"id": "recurring-000250", "text": "peach: orchard", "label": "produce"}
+{"id": "recurring-000251", "text": "banana: mango", "label": "produce"}
+{"id": "recurring-000252", "text": "compare orchard with banana", "label": "produce"}
+{"id": "recurring-000253", "text": "apple peach", "label": "produce"}
+{"id": "recurring-000254", "text": "mango pear", "label": "produce"}
+{"id": "recurring-000255", "text": "review banana and mango", "label": "produce"}
+{"id": "recurring-000256", "text": "compare peach with orchard", "label": "produce"}
+{"id": "recurring-000257", "text": "orchard banana", "label": "produce"}
+{"id": "recurring-000258", "text": "orchard: peach", "label": "produce"}
+{"id": "recurring-000259", "text": "compare mango with pear", "label": "produce"}
+{"id": "recurring-000260", "text": "pear: apple", "label": "produce"}
+{"id": "recurring-000261", "text": "pear: apple", "label": "produce"}
+{"id": "recurring-000262", "text": "compare banana with mango", "label": "produce"}
+{"id": "recurring-000263", "text": "mango banana", "label": "produce"}
+{"id": "recurring-000264", "text": "review pear and mango", "label": "produce"}
+{"id": "recurring-000265", "text": "review banana and apple", "label": "produce"}
+{"id": "recurring-000266", "text": "review banana and orchard", "label": "produce"}
+{"id": "recurring-000267", "text": "pear banana", "label": "produce"}
+{"id": "recurring-000268", "text": "banana: pear", "label": "produce"}
+{"id": "recurring-000269", "text": "banana mango", "label": "produce"}
+{"id": "recurring-000270", "text": "review mango and banana", "label": "produce"}
+{"id": "recurring-000271", "text": "pear: apple", "label": "produce"}
+{"id": "recurring-000272", "text": "mango banana", "label": "produce"}
+{"id": "recurring-000273", "text": "peach: mango", "label": "produce"}
+{"id": "recurring-000274", "text": "review mango and orchard", "label": "produce"}
+{"id": "recurring-000275", "text": "mango: orchard", "label": "produce"}
+{"id": "recurring-000276", "text": "compare apple with mango", "label": "produce"}
+{"id": "recurring-000277", "text": "compare peach with orchard", "label": "produce"}
+{"id": "recurring-000278", "text": "mango: peach", "label": "produce"}
+{"id": "recurring-000279", "text": "banana: apple", "label": "produce"}
+{"id": "recurring-000280", "text": "pear: orchard", "label": "produce"}
+{"id": "recurring-000281", "text": "apple orchard", "label": "produce"}
+{"id": "recurring-000282", "text": "review banana and orchard", "label": "produce"}
+{"id": "recurring-000283", "text": "compare peach with pear", "label": "produce"}
+{"id": "recurring-000284", "text": "mango: peach", "label": "produce"}
+{"id": "recurring-000285", "text": "compare pear with orchard", "label": "produce"}
+{"id": "recurring-000286", "text": "mango orchard", "label": "produce"}
+{"id": "recurring-000287", "text": "mango: peach", "label": "produce"}
+{"id": "recurring-000288", "text": "mango: banana", "label": "produce"}
+{"id": "recurring-000289", "text": "compare mango with peach", "label": "produce"}
+{"id": "recurring-000290", "text": "pear: mango", "label": "produce"}
+{"id": "recurring-000291", "text": "compare apple with banana", "label": "produce"}
+{"id": "recurring-000292", "text": "mango: banana", "label": "produce"}
+{"id": "recurring-000293", "text": "compare mango with pear", "label": "produce"}
+{"id": "recurring-000294", "text": "mango: orchard", "label": "produce"}
+{"id": "recurring-000295", "text": "banana: mango", "label": "produce"}
+{"id": "recurring-000296", "text": "review orchard and apple", "label": "produce"}
+{"id": "recurring-000297", "text": "apple peach", "label": "produce"}
+{"id": "recurring-000298", "text": "compare mango with banana", "label": "produce"}
+{"id": "recurring-000299", "text": "banana: pear", "label": "produce"}
+{"id": "recurring-000300", "text": "review mango and orchard", "label": "produce"}
+{"id": "recurring-000301", "text": "mango: banana", "label": "produce"}
+{"id": "recurring-000302", "text": "compare peach with orchard", "label": "produce"}
+{"id": "recurring-000303", "text": "peach pear", "label": "produce"}
+{"id": "recurring-000304", "text": "compare apple with peach", "label": "produce"}
+{"id": "recurring-000305", "text": "compare apple with pear", "label": "produce"}
+{"id": "recurring-000306", "text": "mango: apple", "label": "produce"}
+{"id": "recurring-000307", "text": "orchard: banana", "label": "produce"}
+{"id": "recurring-000308", "text": "compare apple with mango", "label": "produce"}
+{"id": "recurring-000309", "text": "review orchard and banana", "label": "produce"}
+{"id": "recurring-000310", "text": "apple pear", "label": "produce"}
+{"id": "recurring-000311", "text": "peach mango", "label": "produce"}
+{"id": "recurring-000312", "text": "compare pear with peach", "label": "produce"}
+{"id": "recurring-000313", "text": "mango: pear", "label": "produce"}
+{"id": "recurring-000314", "text": "peach: banana", "label": "produce"}
+{"id": "recurring-000315", "text": "review peach and mango", "label": "produce"}
+{"id": "recurring-000316", "text": "compare peach with orchard", "label": "produce"}
+{"id": "recurring-000317", "text": "review orchard and pear", "label": "produce"}
+{"id": "recurring-000318", "text": "review orchard and mango", "label": "produce"}
+{"id": "recurring-000319", "text": "review orchard and pear", "label": "produce"}
+{"id": "recurring-000320", "text": "review mango and apple", "label": "produce"}
+{"id": "recurring-000321", "text": "banana orchard", "label": "produce"}
+{"id": "recurring-000322", "text": "compare banana with peach", "label": "produce"}
+{"id": "recurring-000323", "text": "pear: orchard", "label": "produce"}
+{"id": "recurring-000324", "text": "compare apple with peach", "label": "produce"}
+{"id": "recurring-000325", "text": "orchard: pear", "label": "produce"}
+{"id": "recurring-000326", "text": "compare orchard with mango", "label": "produce"}
+{"id": "recurring-000327", "text": "orchard: mango", "label": "produce"}
+{"id": "recurring-000328", "text": "compare mango with orchard", "label": "produce"}
+{"id": "recurring-000329", "text": "review mango and peach", "label": "produce"}
+{"id": "recurring-000330", "text": "pear peach", "label": "produce"}
+{"id": "recurring-000331", "text": "mango: peach", "label": "produce"}
+{"id": "recurring-000332", "text": "compare apple with banana", "label": "produce"}
+{"id": "recurring-000333", "text": "banana: peach", "label": "produce"}
+{"id": "recurring-000334", "text": "peach orchard", "label": "produce"}
+{"id": "recurring-000335", "text": "compare pear with mango", "label": "produce"}
+{"id": "recurring-000336", "text": "review orchard and pear", "label": "produce"}
+{"id": "recurring-000337", "text": "review mango and pear", "label": "produce"}
+{"id": "recurring-000338", "text": "compare pear with orchard", "label": "produce"}
+{"id": "recurring-000339", "text": "compare banana with mango", "label": "produce"}
+{"id": "recurring-000340", "text": "pear banana", "label": "produce"}
+{"id": "recurring-000341", "text": "pear: apple", "label": "produce"}
+{"id": "recurring-000342", "text": "compare banana with orchard", "label": "produce"}
+{"id": "recurring-000343", "text": "review orchard and banana", "label": "produce"}
+{"id": "recurring-000344", "text": "mango pear", "label": "produce"}
+{"id": "recurring-000345", "text": "review mango and orchard", "label": "produce"}
+{"id": "recurring-000346", "text": "review peach and apple", "label": "produce"}
+{"id": "recurring-000347", "text": "orchard banana", "label": "produce"}
+{"id": "recurring-000348", "text": "review pear and peach", "label": "produce"}
+{"id": "recurring-000349", "text": "compare peach with pear", "label": "produce"}
+{"id": "recurring-000350", "text": "compare banana with orchard", "label": "produce"}
+{"id": "recurring-000351", "text": "compare banana with pear", "label": "produce"}
+{"id": "recurring-000352", "text": "compare peach with pear", "label": "produce"}
+{"id": "recurring-000353", "text": "review orchard and banana", "label": "produce"}
+{"id": "recurring-000354", "text": "mango: pear", "label": "produce"}
+{"id": "recurring-000355", "text": "orchard mango", "label": "produce"}
+{"id": "recurring-000356", "text": "mango: pear", "label": "produce"}
+{"id": "recurring-000357", "text": "peach banana", "label": "produce"}
+{"id": "recurring-000358", "text": "banana peach", "label": "produce"}
+{"id": "recurring-000359", "text": "mango: peach", "label": "produce"}
+{"id": "recurring-000360", "text": "peach: banana", "label": "produce"}
+{"id": "recurring-000361", "text": "banana mango", "label": "produce"}
+{"id": "recurring-000362", "text": "banana: apple", "label": "produce"}
+{"id": "recurring-000363", "text": "compare peach with banana", "label": "produce"}
+{"id": "recurring-000364", "text": "peach mango", "label": "produce"}
+{"id": "recurring-000365", "text": "compare pear with banana", "label": "produce"}
+{"id": "recurring-000366", "text": "mango pear", "label": "produce"}
+{"id": "recurring-000367", "text": "compare mango with banana", "label": "produce"}
+{"id": "recurring-000368", "text": "compare mango with orchard", "label": "produce"}
+{"id": "recurring-000369", "text": "review mango and orchard", "label": "produce"}
+{"id": "recurring-000370", "text": "pear: banana", "label": "produce"}
+{"id": "recurring-000371", "text": "apple peach", "label": "produce"}
+{"id": "recurring-000372", "text": "apple pear", "label": "produce"}
+{"id": "recurring-000373", "text": "compare apple with orchard", "label": "produce"}
+{"id": "recurring-000374", "text": "orchard: pear", "label": "produce"}
+{"id": "recurring-000375", "text": "mango pear", "label": "produce"}
+{"id": "recurring-000376", "text": "pear: apple", "label": "produce"}
+{"id": "recurring-000377", "text": "review pear and orchard", "label": "produce"}
+{"id": "recurring-000378", "text": "review orchard and peach", "label": "produce"}
+{"id": "recurring-000379", "text": "review peach and apple", "label": "produce"}
+{"id": "recurring-000380", "text": "banana: mango", "label": "produce"}
+{"id": "recurring-000381", "text": "compare pear with peach", "label": "produce"}
+{"id": "recurring-000382", "text": "review mango and pear", "label": "produce"}
+{"id": "recurring-000383", "text": "pear orchard", "label": "produce"}
+{"id": "recurring-000384", "text": "orchard: apple", "label": "produce"}
+{"id": "recurring-000385", "text": "compare peach with orchard", "label": "produce"}
+{"id": "recurring-000386", "text": "compare pear with banana", "label": "produce"}
+{"id": "recurring-000387", "text": "compare pear with orchard", "label": "produce"}
+{"id": "recurring-000388", "text": "review peach and mango", "label": "produce"}
+{"id": "recurring-000389", "text": "orchard pear", "label": "produce"}
+{"id": "recurring-000390", "text": "compare pear with orchard", "label": "produce"}
+{"id": "recurring-000391", "text": "banana peach", "label": "produce"}
+{"id": "recurring-000392", "text": "pear peach", "label": "produce"}
+{"id": "recurring-000393", "text": "review peach and mango", "label": "produce"}
+{"id": "recurring-000394", "text": "compare mango with banana", "label": "produce"}
+{"id": "recurring-000395", "text": "banana: apple", "label": "produce"}
+{"id": "recurring-000396", "text": "pear peach", "label": "produce"}
+{"id": "recurring-000397", "text": "banana: orchard", "label": "produce"}
+{"id": "recurring-000398", "text": "review peach and pear", "label": "produce"}
+{"id": "recurring-000399", "text": "pear: orchard", "label": "produce"}
+{"id": "recurring-000400", "text": "review mango and apple", "label": "produce"}
+{"id": "recurring-000401", "text": "peach orchard", "label": "produce"}
+{"id": "recurring-000402", "text": "review orchard and pear", "label": "produce"}
+{"id": "recurring-000403", "text": "compare orchard with pear", "label": "produce"}
+{"id": "recurring-000404", "text": "apple mango", "label": "produce"}
+{"id": "recurring-000405", "text": "compare peach with banana", "label": "produce"}
+{"id": "recurring-000406", "text": "mango pear", "label": "produce"}
+{"id": "recurring-000407", "text": "review pear and orchard", "label": "produce"}
+{"id": "recurring-000408", "text": "banana pear", "label": "produce"}
+{"id": "recurring-000409", "text": "compare banana with orchard", "label": "produce"}
+{"id": "recurring-000410", "text": "pear: mango", "label": "produce"}
+{"id": "recurring-000411", "text": "peach banana", "label": "produce"}
+{"id": "recurring-000412", "text": "compare mango with pear", "label": "produce"}
+{"id": "recurring-000413", "text": "orchard peach", "label": "produce"}
+{"id": "recurring-000414", "text": "compare banana with pear", "label": "produce"}
+{"id": "recurring-000415", "text": "review pear and apple", "label": "produce"}
+{"id": "recurring-000416", "text": "banana peach", "label": "produce"}
+{"id": "recurring-000417", "text": "review banana and mango", "label": "produce"}
+{"id": "recurring-000418", "text": "banana: pear", "label": "produce"}
+{"id": "recurring-000419", "text": "pear: apple", "label": "produce"}
+{"id": "recurring-000420", "text": "banana pear", "label": "produce"}
+{"id": "recurring-000421", "text": "review banana and orchard", "label": "produce"}
+{"id": "recurring-000422", "text": "banana pear", "label": "produce"}
+{"id": "recurring-000423", "text": "orchard: apple", "label": "produce"}
+{"id": "recurring-000424", "text": "banana peach", "label": "produce"}
+{"id": "recurring-000425", "text": "pear: peach", "label": "produce"}
+{"id": "recurring-000426", "text": "compare peach with banana", "label": "produce"}
+{"id": "recurring-000427", "text": "apple peach", "label": "produce"}
+{"id": "recurring-000428", "text": "compare banana with peach", "label": "produce"}
+{"id": "recurring-000429", "text": "pear: banana", "label": "produce"}
+{"id": "recurring-000430", "text": "review orchard and pear", "label": "produce"}
+{"id": "recurring-000431", "text": "compare pear with mango", "label": "produce"}
+{"id": "recurring-000432", "text": "review pear and mango", "label": "produce"}
+{"id": "recurring-000433", "text": "compare mango with orchard", "label": "produce"}
+{"id": "recurring-000434", "text": "review peach and orchard", "label": "produce"}
+{"id": "recurring-000435", "text": "review orchard and apple", "label": "produce"}
+{"id": "recurring-000436", "text": "orchard: peach", "label": "produce"}
+{"id": "recurring-000437", "text": "compare apple with mango", "label": "produce"}
+{"id": "recurring-000438", "text": "review peach and orchard", "label": "produce"}
+{"id": "recurring-000439", "text": "pear: apple", "label": "produce"}
+{"id": "recurring-000440", "text": "peach orchard", "label": "produce"}
+{"id": "recurring-000441", "text": "peach: apple", "label": "produce"}
+{"id": "recurring-000442", "text": "compare pear with peach", "label": "produce"}
+{"id": "recurring-000443", "text": "banana: mango", "label": "produce"}
+{"id": "recurring-000444", "text": "peach: mango", "label": "produce"}
+{"id": "recurring-000445", "text": "apple mango", "label": "produce"}
+{"id": "recurring-000446", "text": "pear: peach", "label": "produce"}
+{"id": "recurring-000447", "text": "review pear and orchard", "label": "produce"}
+{"id": "recurring-000448", "text": "orchard peach", "label": "produce"}
+{"id": "recurring-000449", "text": "compare mango with banana", "label": "produce"}
+{"id": "recurring-000450", "text": "review peach and apple", "label": "produce"}
+{"id": "recurring-000451", "text": "orchard: apple", "label": "produce"}
+{"id": "recurring-000452", "text": "compare orchard with pear", "label": "produce"}
+{"id": "recurring-000453", "text": "orchard pear", "label": "produce"}
+{"id": "recurring-000454", "text": "compare pear with orchard", "label": "produce"}
+{"id": "recurring-000455", "text": "orchard pear", "label": "produce"}
+{"id": "recurring-000456", "text": "review peach and orchard", "label": "produce"}
+{"id": "recurring-000457", "text": "compare apple with peach", "label": "produce"}
+{"id": "recurring-000458", "text": "apple orchard", "label": "produce"}
+{"id": "recurring-000459", "text": "compare banana with mango", "label": "produce"}
+{"id": "recurring-000460", "text": "compare banana with peach", "label": "produce"}
+{"id": "recurring-000461", "text": "orchard peach", "label": "produce"}
+{"id": "recurring-000462", "text": "compare banana with orchard", "label": "produce"}
+{"id": "recurring-000463", "text": "review peach and orchard", "label": "produce"}
+{"id": "recurring-000464", "text": "pear: peach", "label": "produce"}
+{"id": "recurring-000465", "text": "review peach and apple", "label": "produce"}
+{"id": "recurring-000466", "text": "orchard: pear", "label": "produce"}
+{"id": "recurring-000467", "text": "compare pear with banana", "label": "produce"}
+{"id": "recurring-000468", "text": "peach: pear", "label": "produce"}
+{"id": "recurring-000469", "text": "compare pear with mango", "label": "produce"}
+{"id": "recurring-000470", "text": "review pear and peach", "label": "produce"}
+{"id": "recurring-000471", "text": "pear mango", "label": "produce"}
+{"id": "recurring-000472", "text": "compare pear with peach", "label": "produce"}
+{"id": "recurring-000473", "text": "orchard: banana", "label": "produce"}
+{"id": "recurring-000474", "text": "review pear and apple", "label": "produce"}
+{"id": "recurring-000475", "text": "review mango and banana", "label": "produce"}
+{"id": "recurring-000476", "text": "mango: apple", "label": "produce"}
+{"id": "recurring-000477", "text": "review mango and peach", "label": "produce"}
+{"id": "recurring-000478", "text": "compare mango with banana", "label": "produce"}
+{"id": "recurring-000479", "text": "banana: peach", "label": "produce"}
+{"id": "recurring-000480", "text": "pear orchard", "label": "produce"}
+{"id": "recurring-000481", "text": "orchard banana", "label": "produce"}
+{"id": "recurring-000482", "text": "review peach and banana", "label": "produce"}
+{"id": "recurring-000483", "text": "review peach and mango", "label": "produce"}
+{"id": "recurring-000484", "text": "apple mango", "label": "produce"}
+{"id": "recurring-000485", "text": "compare pear with orchard", "label": "produce"}
+{"id": "recurring-000486", "text": "banana peach", "label": "produce"}
+{"id": "recurring-000487", "text": "banana: pear", "label": "produce"}
+{"id": "recurring-000488", "text": "mango: banana", "label": "produce"}
+{"id": "recurring-000489", "text": "compare apple with banana", "label": "produce"}
+{"id": "recurring-000490", "text": "apple pear", "label": "produce"}
+{"id": "recurring-000491", "text": "review orchard and banana", "label": "produce"}
+{"id": "recurring-000492", "text": "compare mango with pear", "label": "produce"}
+{"id": "recurring-000493", "text": "pear orchard", "label": "produce"}
+{"id": "recurring-000494", "text": "pear orchard", "label": "produce"}
+{"id": "recurring-000495", "text": "compare mango with peach", "label": "produce"}
+{"id": "recurring-000496", "text": "pear: orchard", "label": "produce"}
+{"id": "recurring-000497", "text": "review banana and pear", "label": "produce"}
+{"id": "recurring-000498", "text": "banana: peach", "label": "produce"}
+{"id": "recurring-000499", "text": "review orchard and peach", "label": "produce"}
+{"id": "recurring-000500", "text": "smartphone nokia", "label": "devices"}
+{"id": "recurring-000501", "text": "tablet: nokia", "label": "devices"}
+{"id": "recurring-000502", "text": "review nokia and apple", "label": "devices"}
+{"id": "recurring-000503", "text": "samsung: apple", "label": "devices"}
+{"id": "recurring-000504", "text": "review tablet and apple", "label": "devices"}
+{"id": "recurring-000505", "text": "compare samsung with nokia", "label": "devices"}
+{"id": "recurring-000506", "text": "compare apple with tablet", "label": "devices"}
+{"id": "recurring-000507", "text": "compare apple with nokia", "label": "devices"}
+{"id": "recurring-000508", "text": "compare samsung with android", "label": "devices"}
+{"id": "recurring-000509", "text": "android iphone", "label": "devices"}
+{"id": "recurring-000510", "text": "iphone tablet", "label": "devices"}
+{"id": "recurring-000511", "text": "nokia iphone", "label": "devices"}
+{"id": "recurring-000512", "text": "review iphone and tablet", "label": "devices"}
+{"id": "recurring-000513", "text": "compare smartphone with tablet", "label": "devices"}
+{"id": "recurring-000514", "text": "review samsung and tablet", "label": "devices"}
+{"id": "recurring-000515", "text": "compare apple with android", "label": "devices"}
+{"id": "recurring-000516", "text": "review smartphone and nokia", "label": "devices"}
+{"id": "recurring-000517", "text": "compare iphone with samsung", "label": "devices"}
+{"id": "recurring-000518", "text": "compare samsung with nokia", "label": "devices"}
+{"id": "recurring-000519", "text": "review samsung and smartphone", "label": "devices"}
+{"id": "recurring-000520", "text": "android smartphone", "label": "devices"}
+{"id": "recurring-000521", "text": "iphone tablet", "label": "devices"}
+{"id": "recurring-000522", "text": "apple samsung", "label": "devices"}
+{"id": "recurring-000523", "text": "tablet nokia", "label": "devices"}
+{"id": "recurring-000524", "text": "review iphone and smartphone", "label": "devices"}
+{"id": "recurring-000525", "text": "nokia smartphone", "label": "devices"}
+{"id": "recurring-000526", "text": "review nokia and smartphone", "label": "devices"}
+{"id": "recurring-000527", "text": "nokia: samsung", "label": "devices"}
+{"id": "recurring-000528", "text": "review android and smartphone", "label": "devices"}
+{"id": "recurring-000529", "text": "review android and tablet", "label": "devices"}
+{"id": "recurring-000530", "text": "samsung tablet", "label": "devices"}
+{"id": "recurring-000531", "text": "tablet: android", "label": "devices"}
+{"id": "recurring-000532", "text": "tablet: samsung", "label": "devices"}
+{"id": "recurring-000533", "text": "compare tablet with smartphone", "label": "devices"}
+{"id": "recurring-000534", "text": "review samsung and smartphone", "label": "devices"}
+{"id": "recurring-000535", "text": "compare tablet with iphone", "label": "devices"}
+{"id": "recurring-000536", "text": "review samsung and apple", "label": "devices"}
+{"id": "recurring-000537", "text": "android smartphone", "label": "devices"}
+{"id": "recurring-000538", "text": "review android and apple", "label": "devices"}
+{"id": "recurring-000539", "text": "iphone android", "label": "devices"}
+{"id": "recurring-000540", "text": "review smartphone and iphone", "label": "devices"}
+{"id": "recurring-000541", "text": "smartphone: tablet", "label": "devices"}
+{"id": "recurring-000542", "text": "review iphone and android", "label": "devices"}
+{"id": "recurring-000543", "text": "compare samsung with iphone", "label": "devices"}
+{"id": "recurring-000544", "text": "compare smartphone with nokia", "label": "devices"}
+{"id": "recurring-000545", "text": "nokia: smartphone", "label": "devices"}
+{"id": "recurring-000546", "text": "samsung: tablet", "label": "devices"}
+{"id": "recurring-000547", "text": "compare android with samsung", "label": "devices"}
+{"id": "recurring-000548", "text": "compare tablet with iphone", "label": "devices"}
+{"id": "recurring-000549", "text": "compare android with smartphone", "label": "devices"}
+{"id": "recurring-000550", "text": "review nokia and iphone", "label": "devices"}
+{"id": "recurring-000551", "text": "compare iphone with android", "label": "devices"}
+{"id": "recurring-000552", "text": "review smartphone and apple", "label": "devices"}
+{"id": "recurring-000553", "text": "compare tablet with nokia", "label": "devices"}
+{"id": "recurring-000554", "text": "compare nokia with android", "label": "devices"}
+{"id": "recurring-000555", "text": "tablet: samsung", "label": "devices"}
+{"id": "recurring-000556", "text": "compare smartphone with samsung", "label": "devices"}
+{"id": "recurring-000557", "text": "smartphone nokia", "label": "devices"}
+{"id": "recurring-000558", "text": "nokia iphone", "label": "devices"}
+{"id": "recurring-000559", "text": "compare samsung with iphone", "label": "devices"}
+{"id": "recurring-000560", "text": "review samsung and apple", "label": "devices"}
+{"id": "recurring-000561", "text": "smartphone: iphone", "label": "devices"}
+{"id": "recurring-000562", "text": "compare iphone with nokia", "label": "devices"}
+{"id": "recurring-000563", "text": "compare apple with tablet", "label": "devices"}
+{"id": "recurring-000564", "text": "samsung: iphone", "label": "devices"}
+{"id": "recurring-000565", "text": "compare apple with android", "label": "devices"}
+{"id": "recurring-000566", "text": "review iphone and smartphone", "label": "devices"}
+{"id": "recurring-000567", "text": "samsung: smartphone", "label": "devices"}
+{"id": "recurring-000568", "text": "android samsung", "label": "devices"}
+{"id": "recurring-000569", "text": "review tablet and android", "label": "devices"}
+{"id": "recurring-000570", "text": "samsung smartphone", "label": "devices"}
+{"id": "recurring-000571", "text": "compare apple with iphone", "label": "devices"}
+{"id": "recurring-000572", "text": "tablet nokia", "label": "devices"}
+{"id": "recurring-000573", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "recurring-000574", "text": "samsung android", "label": "devices"}
+{"id": "recurring-000575", "text": "compare nokia with iphone", "label": "devices"}
+{"id": "recurring-000576", "text": "iphone: android", "label": "devices"}
+{"id": "recurring-000577", "text": "review samsung and nokia", "label": "devices"}
+{"id": "recurring-000578", "text": "review iphone and android", "label": "devices"}
+{"id": "recurring-000579", "text": "tablet: samsung", "label": "devices"}
+{"id": "recurring-000580", "text": "compare smartphone with nokia", "label": "devices"}
+{"id": "recurring-000581", "text": "review nokia and samsung", "label": "devices"}
+{"id": "recurring-000582", "text": "iphone: samsung", "label": "devices"}
+{"id": "recurring-000583", "text": "iphone samsung", "label": "devices"}
+{"id": "recurring-000584", "text": "compare android with nokia", "label": "devices"}
+{"id": "recurring-000585", "text": "compare android with iphone", "label": "devices"}
+{"id": "recurring-000586", "text": "compare tablet with smartphone", "label": "devices"}
+{"id": "recurring-000587", "text": "compare tablet with smartphone", "label": "devices"}
+{"id": "recurring-000588", "text": "review nokia and iphone", "label": "devices"}
+{"id": "recurring-000589", "text": "review iphone and apple", "label": "devices"}
+{"id": "recurring-000590", "text": "smartphone: tablet", "label": "devices"}
+{"id": "recurring-000591", "text": "iphone: apple", "label": "devices"}
+{"id": "recurring-000592", "text": "tablet android", "label": "devices"}
+{"id": "recurring-000593", "text": "compare apple with iphone", "label": "devices"}
+{"id": "recurring-000594", "text": "nokia samsung", "label": "devices"}
+{"id": "recurring-000595", "text": "iphone samsung", "label": "devices"}
+{"id": "recurring-000596", "text": "compare nokia with samsung", "label": "devices"}
+{"id": "recurring-000597", "text": "iphone android", "label": "devices"}
+{"id": "recurring-000598", "text": "review nokia and samsung", "label": "devices"}
+{"id": "recurring-000599", "text": "compare apple with samsung", "label": "devices"}
+{"id": "recurring-000600", "text": "samsung: smartphone", "label": "devices"}
+{"id": "recurring-000601", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "recurring-000602", "text": "android tablet", "label": "devices"}
+{"id": "recurring-000603", "text": "compare android with samsung", "label": "devices"}
+{"id": "recurring-000604", "text": "apple samsung", "label": "devices"}
+{"id": "recurring-000605", "text": "compare apple with android", "label": "devices"}
+{"id": "recurring-000606", "text": "nokia: android", "label": "devices"}
+{"id": "recurring-000607", "text": "review android and tablet", "label": "devices"}
+{"id": "recurring-000608", "text": "review samsung and android", "label": "devices"}
+{"id": "recurring-000609", "text": "compare apple with android", "label": "devices"}
+{"id": "recurring-000610", "text": "compare android with samsung", "label": "devices"}
+{"id": "recurring-000611", "text": "smartphone: nokia", "label": "devices"}
+{"id": "recurring-000612", "text": "review android and apple", "label": "devices"}
+{"id": "recurring-000613", "text": "apple samsung", "label": "devices"}
+{"id": "recurring-000614", "text": "review tablet and samsung", "label": "devices"}
+{"id": "recurring-000615", "text": "tablet android", "label": "devices"}
+{"id": "recurring-000616", "text": "samsung: apple", "label": "devices"}
+{"id": "recurring-000617", "text": "compare smartphone with android", "label": "devices"}
+{"id": "recurring-000618", "text": "compare tablet with iphone", "label": "devices"}
+{"id": "recurring-000619", "text": "compare nokia with tablet", "label": "devices"}
+{"id": "recurring-000620", "text": "iphone: nokia", "label": "devices"}
+{"id": "recurring-000621", "text": "samsung nokia", "label": "devices"}
+{"id": "recurring-000622", "text": "smartphone: iphone", "label": "devices"}
+{"id": "recurring-000623", "text": "compare apple with nokia", "label": "devices"}
+{"id": "recurring-000624", "text": "apple tablet", "label": "devices"}
+{"id": "recurring-000625", "text": "review smartphone and android", "label": "devices"}
+{"id": "recurring-000626", "text": "review android and tablet", "label": "devices"}
+{"id": "recurring-000627", "text": "iphone: android", "label": "devices"}
+{"id": "recurring-000628", "text": "review iphone and apple", "label": "devices"}
+{"id": "recurring-000629", "text": "review samsung and android", "label": "devices"}
+{"id": "recurring-000630", "text": "nokia tablet", "label": "devices"}
+{"id": "recurring-000631", "text": "samsung: tablet", "label": "devices"}
+{"id": "recurring-000632", "text": "samsung: apple", "label": "devices"}
+{"id": "recurring-000633", "text": "review iphone and samsung", "label": "devices"}
+{"id": "recurring-000634", "text": "review smartphone and samsung", "label": "devices"}
+{"id": "recurring-000635", "text": "compare android with nokia", "label": "devices"}
+{"id": "recurring-000636", "text": "review tablet and smartphone", "label": "devices"}
+{"id": "recurring-000637", "text": "review tablet and samsung", "label": "devices"}
+{"id": "recurring-000638", "text": "tablet nokia", "label": "devices"}
+{"id": "recurring-000639", "text": "samsung smartphone", "label": "devices"}
+{"id": "recurring-000640", "text": "review iphone and nokia", "label": "devices"}
+{"id": "recurring-000641", "text": "apple samsung", "label": "devices"}
+{"id": "recurring-000642", "text": "tablet: android", "label": "devices"}
+{"id": "recurring-000643", "text": "nokia tablet", "label": "devices"}
+{"id": "recurring-000644", "text": "review samsung and android", "label": "devices"}
+{"id": "recurring-000645", "text": "samsung android", "label": "devices"}
+{"id": "recurring-000646", "text": "review smartphone and samsung", "label": "devices"}
+{"id": "recurring-000647", "text": "review iphone and apple", "label": "devices"}
+{"id": "recurring-000648", "text": "review tablet and nokia", "label": "devices"}
+{"id": "recurring-000649", "text": "compare nokia with tablet", "label": "devices"}
+{"id": "recurring-000650", "text": "review nokia and samsung", "label": "devices"}
+{"id": "recurring-000651", "text": "review smartphone and nokia", "label": "devices"}
+{"id": "recurring-000652", "text": "smartphone android", "label": "devices"}
+{"id": "recurring-000653", "text": "review iphone and android", "label": "devices"}
+{"id": "recurring-000654", "text": "compare tablet with nokia", "label": "devices"}
+{"id": "recurring-000655", "text": "compare tablet with samsung", "label": "devices"}
+{"id": "recurring-000656", "text": "apple smartphone", "label": "devices"}
+{"id": "recurring-000657", "text": "review android and apple", "label": "devices"}
+{"id": "recurring-000658", "text": "compare apple with android", "label": "devices"}
+{"id": "recurring-000659", "text": "nokia tablet", "label": "devices"}
+{"id": "recurring-000660", "text": "iphone: nokia", "label": "devices"}
+{"id": "recurring-000661", "text": "compare nokia with iphone", "label": "devices"}
+{"id": "recurring-000662", "text": "nokia smartphone", "label": "devices"}
+{"id": "recurring-000663", "text": "samsung smartphone", "label": "devices"}
+{"id": "recurring-000664", "text": "tablet android", "label": "devices"}
+{"id": "recurring-000665", "text": "review iphone and tablet", "label": "devices"}
+{"id": "recurring-000666", "text": "compare smartphone with nokia", "label": "devices"}
+{"id": "recurring-000667", "text": "review nokia and apple", "label": "devices"}
+{"id": "recurring-000668", "text": "iphone: smartphone", "label": "devices"}
+{"id": "recurring-000669", "text": "samsung: apple", "label": "devices"}
+{"id": "recurring-000670", "text": "android nokia", "label": "devices"}
+{"id": "recurring-000671", "text": "tablet: smartphone", "label": "devices"}
+{"id": "recurring-000672", "text": "review smartphone and samsung", "label": "devices"}
+{"id": "recurring-000673", "text": "review samsung and smartphone", "label": "devices"}
+{"id": "recurring-000674", "text": "tablet: samsung", "label": "devices"}
+{"id": "recurring-000675", "text": "samsung tablet", "label": "devices"}
+{"id": "recurring-000676", "text": "iphone: samsung", "label": "devices"}
+{"id": "recurring-000677", "text": "compare samsung with android", "label": "devices"}
+{"id": "recurring-000678", "text": "apple nokia", "label": "devices"}
+{"id": "recurring-000679", "text": "tablet: samsung", "label": "devices"}
+{"id": "recurring-000680", "text": "compare iphone with nokia", "label": "devices"}
+{"id": "recurring-000681", "text": "tablet: smartphone", "label": "devices"}
+{"id": "recurring-000682", "text": "compare android with nokia", "label": "devices"}
+{"id": "recurring-000683", "text": "compare apple with iphone", "label": "devices"}
+{"id": "recurring-000684", "text": "review samsung and iphone", "label": "devices"}
+{"id": "recurring-000685", "text": "compare apple with samsung", "label": "devices"}
+{"id": "recurring-000686", "text": "samsung: smartphone", "label": "devices"}
+{"id": "recurring-000687", "text": "android: apple", "label": "devices"}
+{"id": "recurring-000688", "text": "review iphone and android", "label": "devices"}
+{"id": "recurring-000689", "text": "review tablet and iphone", "label": "devices"}
+{"id": "recurring-000690", "text": "tablet iphone", "label": "devices"}
+{"id": "recurring-000691", "text": "review tablet and apple", "label": "devices"}
+{"id": "recurring-000692", "text": "tablet: apple", "label": "devices"}
+{"id": "recurring-000693", "text": "compare iphone with tablet", "label": "devices"}
+{"id": "recurring-000694", "text": "iphone smartphone", "label": "devices"}
+{"id": "recurring-000695", "text": "android: iphone", "label": "devices"}
+{"id": "recurring-000696", "text": "review tablet and smartphone", "label": "devices"}
+{"id": "recurring-000697", "text": "apple smartphone", "label": "devices"}
+{"id": "recurring-000698", "text": "review smartphone and nokia", "label": "devices"}
+{"id": "recurring-000699", "text": "compare samsung with smartphone", "label": "devices"}
+{"id": "recurring-000700", "text": "review iphone and smartphone", "label": "devices"}
+{"id": "recurring-000701", "text": "nokia: iphone", "label": "devices"}
+{"id": "recurring-000702", "text": "review android and tablet", "label": "devices"}
+{"id": "recurring-000703", "text": "iphone: android", "label": "devices"}
+{"id": "recurring-000704", "text": "iphone: samsung", "label": "devices"}
+{"id": "recurring-000705", "text": "review nokia and smartphone", "label": "devices"}
+{"id": "recurring-000706", "text": "samsung tablet", "label": "devices"}
+{"id": "recurring-000707", "text": "review tablet and smartphone", "label": "devices"}
+{"id": "recurring-000708", "text": "apple nokia", "label": "devices"}
+{"id": "recurring-000709", "text": "compare apple with samsung", "label": "devices"}
+{"id": "recurring-000710", "text": "compare android with nokia", "label": "devices"}
+{"id": "recurring-000711", "text": "iphone samsung", "label": "devices"}
+{"id": "recurring-000712", "text": "apple smartphone", "label": "devices"}
+{"id": "recurring-000713", "text": "compare tablet with nokia", "label": "devices"}
+{"id": "recurring-000714", "text": "review samsung and apple", "label": "devices"}
+{"id": "recurring-000715", "text": "review iphone and android", "label": "devices"}
+{"id": "recurring-000716", "text": "smartphone nokia", "label": "devices"}
+{"id": "recurring-000717", "text": "review tablet and android", "label": "devices"}
+{"id": "recurring-000718", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "recurring-000719", "text": "iphone tablet", "label": "devices"}
+{"id": "recurring-000720", "text": "review smartphone and apple", "label": "devices"}
+{"id": "recurring-000721", "text": "iphone: apple", "label": "devices"}
+{"id": "recurring-000722", "text": "samsung: nokia", "label": "devices"}
+{"id": "recurring-000723", "text": "android: apple", "label": "devices"}
+{"id": "recurring-000724", "text": "samsung iphone", "label": "devices"}
+{"id": "recurring-000725", "text": "android tablet", "label": "devices"}
+{"id": "recurring-000726", "text": "compare android with nokia", "label": "devices"}
+{"id": "recurring-000727", "text": "compare tablet with nokia", "label": "devices"}
+{"id": "recurring-000728", "text": "smartphone: nokia", "label": "devices"}
+{"id": "recurring-000729", "text": "iphone nokia", "label": "devices"}
+{"id": "recurring-000730", "text": "apple nokia", "label": "devices"}
+{"id": "recurring-000731", "text": "compare smartphone with iphone", "label": "devices"}
+{"id": "recurring-000732", "text": "smartphone samsung", "label": "devices"}
+{"id": "recurring-000733", "text": "review tablet and nokia", "label": "devices"}
+{"id": "recurring-000734", "text": "tablet android", "label": "devices"}
+{"id": "recurring-000735", "text": "apple android", "label": "devices"}
+{"id": "recurring-000736", "text": "smartphone samsung", "label": "devices"}
+{"id": "recurring-000737", "text": "iphone: tablet", "label": "devices"}
+{"id": "recurring-000738", "text": "compare apple with samsung", "label": "devices"}
+{"id": "recurring-000739", "text": "android: iphone", "label": "devices"}
+{"id": "recurring-000740", "text": "nokia: samsung", "label": "devices"}
+{"id": "recurring-000741", "text": "review tablet and nokia", "label": "devices"}
+{"id": "recurring-000742", "text": "review nokia and samsung", "label": "devices"}
+{"id": "recurring-000743", "text": "smartphone iphone", "label": "devices"}
+{"id": "recurring-000744", "text": "smartphone nokia", "label": "devices"}
+{"id": "recurring-000745", "text": "compare android with iphone", "label": "devices"}
+{"id": "recurring-000746", "text": "review android and apple", "label": "devices"}
+{"id": "recurring-000747", "text": "review samsung and tablet", "label": "devices"}
+{"id": "recurring-000748", "text": "review android and apple", "label": "devices"}
+{"id": "recurring-000749", "text": "tablet: nokia", "label": "devices"}
+{"id": "recurring-000750", "text": "review iphone and tablet", "label": "devices"}
+{"id": "recurring-000751", "text": "apple tablet", "label": "devices"}
+{"id": "recurring-000752", "text": "smartphone: tablet", "label": "devices"}
+{"id": "recurring-000753", "text": "tablet: android", "label": "devices"}
+{"id": "recurring-000754", "text": "android tablet", "label": "devices"}
+{"id": "recurring-000755", "text": "smartphone samsung", "label": "devices"}
+{"id": "recurring-000756", "text": "compare apple with iphone", "label": "devices"}
+{"id": "recurring-000757", "text": "tablet: apple", "label": "devices"}
+{"id": "recurring-000758", "text": "tablet: smartphone", "label": "devices"}
+{"id": "recurring-000759", "text": "samsung: apple", "label": "devices"}
+{"id": "recurring-000760", "text": "nokia: apple", "label": "devices"}
+{"id": "recurring-000761", "text": "iphone: smartphone", "label": "devices"}
+{"id": "recurring-000762", "text": "nokia: apple", "label": "devices"}
+{"id": "recurring-000763", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "recurring-000764", "text": "review nokia and tablet", "label": "devices"}
+{"id": "recurring-000765", "text": "review tablet and apple", "label": "devices"}
+{"id": "recurring-000766", "text": "review samsung and apple", "label": "devices"}
+{"id": "recurring-000767", "text": "samsung: smartphone", "label": "devices"}
+{"id": "recurring-000768", "text": "iphone: samsung", "label": "devices"}
+{"id": "recurring-000769", "text": "review samsung and iphone", "label": "devices"}
+{"id": "recurring-000770", "text": "samsung tablet", "label": "devices"}
+{"id": "recurring-000771", "text": "compare apple with iphone", "label": "devices"}
+{"id": "recurring-000772", "text": "compare iphone with smartphone", "label": "devices"}
+{"id": "recurring-000773", "text": "compare samsung with tablet", "label": "devices"}
+{"id": "recurring-000774", "text": "review tablet and apple", "label": "devices"}
+{"id": "recurring-000775", "text": "review android and smartphone", "label": "devices"}
+{"id": "recurring-000776", "text": "review nokia and iphone", "label": "devices"}
+{"id": "recurring-000777", "text": "compare samsung with android", "label": "devices"}
+{"id": "recurring-000778", "text": "review samsung and iphone", "label": "devices"}
+{"id": "recurring-000779", "text": "review smartphone and tablet", "label": "devices"}
+{"id": "recurring-000780", "text": "compare samsung with nokia", "label": "devices"}
+{"id": "recurring-000781", "text": "compare samsung with android", "label": "devices"}
+{"id": "recurring-000782", "text": "compare android with nokia", "label": "devices"}
+{"id": "recurring-000783", "text": "review smartphone and apple", "label": "devices"}
+{"id": "recurring-000784", "text": "compare apple with android", "label": "devices"}
+{"id": "recurring-000785", "text": "review android and nokia", "label": "devices"}
+{"id": "recurring-000786", "text": "review iphone and smartphone", "label": "devices"}
+{"id": "recurring-000787", "text": "android nokia", "label": "devices"}
+{"id": "recurring-000788", "text": "compare smartphone with nokia", "label": "devices"}
+{"id": "recurring-000789", "text": "smartphone: apple", "label": "devices"}
+{"id": "recurring-000790", "text": "samsung android", "label": "devices"}
+{"id": "recurring-000791", "text": "review android and samsung", "label": "devices"}
+{"id": "recurring-000792", "text": "compare nokia with smartphone", "label": "devices"}
+{"id": "recurring-000793", "text": "apple android", "label": "devices"}
+{"id": "recurring-000794", "text": "review samsung and iphone", "label": "devices"}
+{"id": "recurring-000795", "text": "nokia: iphone", "label": "devices"}
+{"id": "recurring-000796", "text": "smartphone: nokia", "label": "devices"}
+{"id": "recurring-000797", "text": "smartphone: samsung", "label": "devices"}
+{"id": "recurring-000798", "text": "review samsung and apple", "label": "devices"}
+{"id": "recurring-000799", "text": "iphone nokia", "label": "devices"}
+{"id": "recurring-000800", "text": "tablet: android", "label": "devices"}
+{"id": "recurring-000801", "text": "review samsung and apple", "label": "devices"}
+{"id": "recurring-000802", "text": "compare samsung with tablet", "label": "devices"}
+{"id": "recurring-000803", "text": "android: apple", "label": "devices"}
+{"id": "recurring-000804", "text": "compare smartphone with nokia", "label": "devices"}
+{"id": "recurring-000805", "text": "apple samsung", "label": "devices"}
+{"id": "recurring-000806", "text": "samsung nokia", "label": "devices"}
+{"id": "recurring-000807", "text": "review nokia and smartphone", "label": "devices"}
+{"id": "recurring-000808", "text": "compare apple with nokia", "label": "devices"}
+{"id": "recurring-000809", "text": "review android and smartphone", "label": "devices"}
+{"id": "recurring-000810", "text": "apple samsung", "label": "devices"}
+{"id": "recurring-000811", "text": "android: samsung", "label": "devices"}
+{"id": "recurring-000812", "text": "samsung: smartphone", "label": "devices"}
+{"id": "recurring-000813", "text": "android iphone", "label": "devices"}
+{"id": "recurring-000814", "text": "review samsung and tablet", "label": "devices"}
+{"id": "recurring-000815", "text": "samsung: tablet", "label": "devices"}
+{"id": "recurring-000816", "text": "compare apple with tablet", "label": "devices"}
+{"id": "recurring-000817", "text": "apple smartphone", "label": "devices"}
+{"id": "recurring-000818", "text": "android: apple", "label": "devices"}
+{"id": "recurring-000819", "text": "compare iphone with samsung", "label": "devices"}
+{"id": "recurring-000820", "text": "smartphone iphone", "label": "devices"}
+{"id": "recurring-000821", "text": "compare android with nokia", "label": "devices"}
+{"id": "recurring-000822", "text": "review iphone and samsung", "label": "devices"}
+{"id": "recurring-000823", "text": "apple tablet", "label": "devices"}
+{"id": "recurring-000824", "text": "compare android with smartphone", "label": "devices"}
+{"id": "recurring-000825", "text": "nokia: samsung", "label": "devices"}
+{"id": "recurring-000826", "text": "samsung android", "label": "devices"}
+{"id": "recurring-000827", "text": "compare iphone with tablet", "label": "devices"}
+{"id": "recurring-000828", "text": "compare smartphone with iphone", "label": "devices"}
+{"id": "recurring-000829", "text": "compare iphone with android", "label": "devices"}
+{"id": "recurring-000830", "text": "review iphone and apple", "label": "devices"}
+{"id": "recurring-000831", "text": "compare samsung with android", "label": "devices"}
+{"id": "recurring-000832", "text": "compare iphone with android", "label": "devices"}
+{"id": "recurring-000833", "text": "compare apple with android", "label": "devices"}
+{"id": "recurring-000834", "text": "android: smartphone", "label": "devices"}
+{"id": "recurring-000835", "text": "compare apple with tablet", "label": "devices"}
+{"id": "recurring-000836", "text": "android: tablet", "label": "devices"}
+{"id": "recurring-000837", "text": "apple iphone", "label": "devices"}
+{"id": "recurring-000838", "text": "compare iphone with android", "label": "devices"}
+{"id": "recurring-000839", "text": "compare nokia with smartphone", "label": "devices"}
+{"id": "recurring-000840", "text": "compare nokia with tablet", "label": "devices"}
+{"id": "recurring-000841", "text": "nokia smartphone", "label": "devices"}
+{"id": "recurring-000842", "text": "review iphone and tablet", "label": "devices"}
+{"id": "recurring-000843", "text": "review tablet and apple", "label": "devices"}
+{"id": "recurring-000844", "text": "compare apple with samsung", "label": "devices"}
+{"id": "recurring-000845", "text": "review tablet and iphone", "label": "devices"}
+{"id": "recurring-000846", "text": "nokia android", "label": "devices"}
+{"id": "recurring-000847", "text": "tablet: iphone", "label": "devices"}
+{"id": "recurring-000848", "text": "android nokia", "label": "devices"}
+{"id": "recurring-000849", "text": "compare samsung with nokia", "label": "devices"}
+{"id": "recurring-000850", "text": "apple tablet", "label": "devices"}
+{"id": "recurring-000851", "text": "nokia: iphone", "label": "devices"}
+{"id": "recurring-000852", "text": "android: nokia", "label": "devices"}
+{"id": "recurring-000853", "text": "compare tablet with samsung", "label": "devices"}
+{"id": "recurring-000854", "text": "review smartphone and iphone", "label": "devices"}
+{"id": "recurring-000855", "text": "compare nokia with samsung", "label": "devices"}
+{"id": "recurring-000856", "text": "tablet: iphone", "label": "devices"}
+{"id": "recurring-000857", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "recurring-000858", "text": "samsung: apple", "label": "devices"}
+{"id": "recurring-000859", "text": "android samsung", "label": "devices"}
+{"id": "recurring-000860", "text": "compare smartphone with samsung", "label": "devices"}
+{"id": "recurring-000861", "text": "android samsung", "label": "devices"}
+{"id": "recurring-000862", "text": "compare smartphone with tablet", "label": "devices"}
+{"id": "recurring-000863", "text": "tablet: samsung", "label": "devices"}
+{"id": "recurring-000864", "text": "iphone nokia", "label": "devices"}
+{"id": "recurring-000865", "text": "android nokia", "label": "devices"}
+{"id": "recurring-000866", "text": "review samsung and smartphone", "label": "devices"}
+{"id": "recurring-000867", "text": "apple smartphone", "label": "devices"}
+{"id": "recurring-000868", "text": "compare android with smartphone", "label": "devices"}
+{"id": "recurring-000869", "text": "nokia tablet", "label": "devices"}
+{"id": "recurring-000870", "text": "compare samsung with iphone", "label": "devices"}
+{"id": "recurring-000871", "text": "compare apple with tablet", "label": "devices"}
+{"id": "recurring-000872", "text": "review samsung and nokia", "label": "devices"}
+{"id": "recurring-000873", "text": "compare android with iphone", "label": "devices"}
+{"id": "recurring-000874", "text": "review smartphone and iphone", "label": "devices"}
+{"id": "recurring-000875", "text": "samsung: smartphone", "label": "devices"}
+{"id": "recurring-000876", "text": "samsung tablet", "label": "devices"}
+{"id": "recurring-000877", "text": "tablet smartphone", "label": "devices"}
+{"id": "recurring-000878", "text": "android: smartphone", "label": "devices"}
+{"id": "recurring-000879", "text": "compare samsung with android", "label": "devices"}
+{"id": "recurring-000880", "text": "compare android with tablet", "label": "devices"}
+{"id": "recurring-000881", "text": "compare android with nokia", "label": "devices"}
+{"id": "recurring-000882", "text": "iphone: apple", "label": "devices"}
+{"id": "recurring-000883", "text": "samsung: nokia", "label": "devices"}
+{"id": "recurring-000884", "text": "iphone: samsung", "label": "devices"}
+{"id": "recurring-000885", "text": "samsung: android", "label": "devices"}
+{"id": "recurring-000886", "text": "review android and apple", "label": "devices"}
+{"id": "recurring-000887", "text": "nokia: iphone", "label": "devices"}
+{"id": "recurring-000888", "text": "compare samsung with smartphone", "label": "devices"}
+{"id": "recurring-000889", "text": "compare android with samsung", "label": "devices"}
+{"id": "recurring-000890", "text": "review iphone and tablet", "label": "devices"}
+{"id": "recurring-000891", "text": "compare android with smartphone", "label": "devices"}
+{"id": "recurring-000892", "text": "review android and samsung", "label": "devices"}
+{"id": "recurring-000893", "text": "apple nokia", "label": "devices"}
+{"id": "recurring-000894", "text": "review smartphone and tablet", "label": "devices"}
+{"id": "recurring-000895", "text": "review android and samsung", "label": "devices"}
+{"id": "recurring-000896", "text": "smartphone: android", "label": "devices"}
+{"id": "recurring-000897", "text": "android: tablet", "label": "devices"}
+{"id": "recurring-000898", "text": "tablet iphone", "label": "devices"}
+{"id": "recurring-000899", "text": "compare tablet with smartphone", "label": "devices"}
+{"id": "recurring-000900", "text": "review android and nokia", "label": "devices"}
+{"id": "recurring-000901", "text": "compare smartphone with samsung", "label": "devices"}
+{"id": "recurring-000902", "text": "review android and smartphone", "label": "devices"}
+{"id": "recurring-000903", "text": "review tablet and iphone", "label": "devices"}
+{"id": "recurring-000904", "text": "iphone: apple", "label": "devices"}
+{"id": "recurring-000905", "text": "review samsung and smartphone", "label": "devices"}
+{"id": "recurring-000906", "text": "compare apple with iphone", "label": "devices"}
+{"id": "recurring-000907", "text": "compare samsung with tablet", "label": "devices"}
+{"id": "recurring-000908", "text": "review iphone and apple", "label": "devices"}
+{"id": "recurring-000909", "text": "android: samsung", "label": "devices"}
+{"id": "recurring-000910", "text": "apple smartphone", "label": "devices"}
+{"id": "recurring-000911", "text": "smartphone: samsung", "label": "devices"}
+{"id": "recurring-000912", "text": "smartphone: apple", "label": "devices"}
+{"id": "recurring-000913", "text": "iphone: smartphone", "label": "devices"}
+{"id": "recurring-000914", "text": "tablet: android", "label": "devices"}
+{"id": "recurring-000915", "text": "compare tablet with smartphone", "label": "devices"}
+{"id": "recurring-000916", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "recurring-000917", "text": "review smartphone and iphone", "label": "devices"}
+{"id": "recurring-000918", "text": "review iphone and smartphone", "label": "devices"}
+{"id": "recurring-000919", "text": "iphone android", "label": "devices"}
+{"id": "recurring-000920", "text": "tablet android", "label": "devices"}
+{"id": "recurring-000921", "text": "nokia iphone", "label": "devices"}
+{"id": "recurring-000922", "text": "compare iphone with samsung", "label": "devices"}
+{"id": "recurring-000923", "text": "review nokia and iphone", "label": "devices"}
+{"id": "recurring-000924", "text": "smartphone iphone", "label": "devices"}
+{"id": "recurring-000925", "text": "review nokia and samsung", "label": "devices"}
+{"id": "recurring-000926", "text": "tablet iphone", "label": "devices"}
+{"id": "recurring-000927", "text": "compare android with iphone", "label": "devices"}
+{"id": "recurring-000928", "text": "nokia: apple", "label": "devices"}
+{"id": "recurring-000929", "text": "compare nokia with smartphone", "label": "devices"}
+{"id": "recurring-000930", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "recurring-000931", "text": "smartphone tablet", "label": "devices"}
+{"id": "recurring-000932", "text": "compare iphone with samsung", "label": "devices"}
+{"id": "recurring-000933", "text": "smartphone iphone", "label": "devices"}
+{"id": "recurring-000934", "text": "review iphone and samsung", "label": "devices"}
+{"id": "recurring-000935", "text": "tablet android", "label": "devices"}
+{"id": "recurring-000936", "text": "smartphone: iphone", "label": "devices"}
+{"id": "recurring-000937", "text": "android samsung", "label": "devices"}
+{"id": "recurring-000938", "text": "review samsung and apple", "label": "devices"}
+{"id": "recurring-000939", "text": "compare samsung with smartphone", "label": "devices"}
+{"id": "recurring-000940", "text": "nokia android", "label": "devices"}
+{"id": "recurring-000941", "text": "compare apple with samsung", "label": "devices"}
+{"id": "recurring-000942", "text": "compare tablet with samsung", "label": "devices"}
+{"id": "recurring-000943", "text": "review tablet and samsung", "label": "devices"}
+{"id": "recurring-000944", "text": "iphone smartphone", "label": "devices"}
+{"id": "recurring-000945", "text": "compare smartphone with iphone", "label": "devices"}
+{"id": "recurring-000946", "text": "compare apple with tablet", "label": "devices"}
+{"id": "recurring-000947", "text": "review nokia and apple", "label": "devices"}
+{"id": "recurring-000948", "text": "compare apple with samsung", "label": "devices"}
+{"id": "recurring-000949", "text": "iphone: apple", "label": "devices"}
+{"id": "recurring-000950", "text": "review nokia and iphone", "label": "devices"}
+{"id": "recurring-000951", "text": "samsung android", "label": "devices"}
+{"id": "recurring-000952", "text": "compare tablet with smartphone", "label": "devices"}
+{"id": "recurring-000953", "text": "smartphone nokia", "label": "devices"}
+{"id": "recurring-000954", "text": "compare iphone with smartphone", "label": "devices"}
+{"id": "recurring-000955", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "recurring-000956", "text": "smartphone: android", "label": "devices"}
+{"id": "recurring-000957", "text": "compare iphone with nokia", "label": "devices"}
+{"id": "recurring-000958", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "recurring-000959", "text": "compare apple with tablet", "label": "devices"}
+{"id": "recurring-000960", "text": "compare apple with android", "label": "devices"}
+{"id": "recurring-000961", "text": "compare apple with iphone", "label": "devices"}
+{"id": "recurring-000962", "text": "iphone nokia", "label": "devices"}
+{"id": "recurring-000963", "text": "review samsung and nokia", "label": "devices"}
+{"id": "recurring-000964", "text": "tablet: samsung", "label": "devices"}
+{"id": "recurring-000965", "text": "smartphone: iphone", "label": "devices"}
+{"id": "recurring-000966", "text": "samsung: nokia", "label": "devices"}
+{"id": "recurring-000967", "text": "review tablet and apple", "label": "devices"}
+{"id": "recurring-000968", "text": "android: iphone", "label": "devices"}
+{"id": "recurring-000969", "text": "nokia samsung", "label": "devices"}
+{"id": "recurring-000970", "text": "compare iphone with smartphone", "label": "devices"}
+{"id": "recurring-000971", "text": "review android and iphone", "label": "devices"}
+{"id": "recurring-000972", "text": "review tablet and iphone", "label": "devices"}
+{"id": "recurring-000973", "text": "compare apple with android", "label": "devices"}
+{"id": "recurring-000974", "text": "compare apple with nokia", "label": "devices"}
+{"id": "recurring-000975", "text": "review nokia and tablet", "label": "devices"}
+{"id": "recurring-000976", "text": "tablet iphone", "label": "devices"}
+{"id": "recurring-000977", "text": "compare nokia with tablet", "label": "devices"}
+{"id": "recurring-000978", "text": "review smartphone and nokia", "label": "devices"}
+{"id": "recurring-000979", "text": "smartphone: apple", "label": "devices"}
+{"id": "recurring-000980", "text": "review tablet and nokia", "label": "devices"}
+{"id": "recurring-000981", "text": "tablet: android", "label": "devices"}
+{"id": "recurring-000982", "text": "smartphone: apple", "label": "devices"}
+{"id": "recurring-000983", "text": "review nokia and samsung", "label": "devices"}
+{"id": "recurring-000984", "text": "samsung: smartphone", "label": "devices"}
+{"id": "recurring-000985", "text": "review android and samsung", "label": "devices"}
+{"id": "recurring-000986", "text": "smartphone: samsung", "label": "devices"}
+{"id": "recurring-000987", "text": "compare samsung with iphone", "label": "devices"}
+{"id": "recurring-000988", "text": "compare nokia with samsung", "label": "devices"}
+{"id": "recurring-000989", "text": "compare samsung with nokia", "label": "devices"}
+{"id": "recurring-000990", "text": "compare apple with nokia", "label": "devices"}
+{"id": "recurring-000991", "text": "review iphone and smartphone", "label": "devices"}
+{"id": "recurring-000992", "text": "smartphone: android", "label": "devices"}
+{"id": "recurring-000993", "text": "iphone: smartphone", "label": "devices"}
+{"id": "recurring-000994", "text": "compare apple with nokia", "label": "devices"}
+{"id": "recurring-000995", "text": "review nokia and iphone", "label": "devices"}
+{"id": "recurring-000996", "text": "nokia: samsung", "label": "devices"}
+{"id": "recurring-000997", "text": "compare samsung with iphone", "label": "devices"}
+{"id": "recurring-000998", "text": "tablet android", "label": "devices"}
+{"id": "recurring-000999", "text": "compare iphone with android", "label": "devices"}
+{"id": "recurring-001000", "text": "review pear and banana", "label": "produce"}
+{"id": "recurring-001001", "text": "banana pear", "label": "produce"}
+{"id": "recurring-001002", "text": "banana orchard", "label": "produce"}
+{"id": "recurring-001003", "text": "mango: peach", "label": "produce"}
+{"id": "recurring-001004", "text": "orchard: banana", "label": "produce"}
+{"id": "recurring-001005", "text": "review pear and mango", "label": "produce"}
+{"id": "recurring-001006", "text": "mango banana", "label": "produce"}
+{"id": "recurring-001007", "text": "pear: orchard", "label": "produce"}
+{"id": "recurring-001008", "text": "review pear and mango", "label": "produce"}
+{"id": "recurring-001009", "text": "review mango and orchard", "label": "produce"}
+{"id": "recurring-001010", "text": "review orchard and apple", "label": "produce"}
+{"id": "recurring-001011", "text": "pear: banana", "label": "produce"}
+{"id": "recurring-001012", "text": "banana peach", "label": "produce"}
+{"id": "recurring-001013", "text": "review pear and mango", "label": "produce"}
+{"id": "recurring-001014", "text": "mango pear", "label": "produce"}
+{"id": "recurring-001015", "text": "pear: peach", "label": "produce"}
+{"id": "recurring-001016", "text": "compare mango with pear", "label": "produce"}
+{"id": "recurring-001017", "text": "review mango and peach", "label": "produce"}
+{"id": "recurring-001018", "text": "review mango and pear", "label": "produce"}
+{"id": "recurring-001019", "text": "review mango and orchard", "label": "produce"}
+{"id": "recurring-001020", "text": "review peach and banana", "label": "produce"}
+{"id": "recurring-001021", "text": "orchard peach", "label": "produce"}
+{"id": "recurring-001022", "text": "mango: banana", "label": "produce"}
+{"id": "recurring-001023", "text": "review orchard and apple", "label": "produce"}
+{"id": "recurring-001024", "text": "review mango and pear", "label": "produce"}
+{"id": "recurring-001025", "text": "compare pear with peach", "label": "produce"}
+{"id": "recurring-001026", "text": "apple pear", "label": "produce"}
+{"id": "recurring-001027", "text": "orchard mango", "label": "produce"}
+{"id": "recurring-001028", "text": "orchard mango", "label": "produce"}
+{"id": "recurring-001029", "text": "mango: pear", "label": "produce"}
+{"id": "recurring-001030", "text": "compare orchard with mango", "label": "produce"}
+{"id": "recurring-001031", "text": "peach orchard", "label": "produce"}
+{"id": "recurring-001032", "text": "review banana and peach", "label": "produce"}
+{"id": "recurring-001033", "text": "review pear and peach", "label": "produce"}
+{"id": "recurring-001034", "text": "pear orchard", "label": "produce"}
+{"id": "recurring-001035", "text": "apple banana", "label": "produce"}
+{"id": "recurring-001036", "text": "orchard peach", "label": "produce"}
+{"id": "recurring-001037", "text": "banana: pear", "label": "produce"}
+{"id": "recurring-001038", "text": "review peach and banana", "label": "produce"}
+{"id": "recurring-001039", "text": "orchard: banana", "label": "produce"}
+{"id": "recurring-001040", "text": "apple mango", "label": "produce"}
+{"id": "recurring-001041", "text": "orchard peach", "label": "produce"}
+{"id": "recurring-001042", "text": "review mango and pear", "label": "produce"}
+{"id": "recurring-001043", "text": "peach: orchard", "label": "produce"}
+{"id": "recurring-001044", "text": "apple orchard", "label": "produce"}
+{"id": "recurring-001045", "text": "pear: banana", "label": "produce"}
+{"id": "recurring-001046", "text": "review pear and orchard", "label": "produce"}
+{"id": "recurring-001047", "text": "compare orchard with pear", "label": "produce"}
+{"id": "recurring-001048", "text": "review mango and banana", "label": "produce"}
+{"id": "recurring-001049", "text": "review pear and peach", "label": "produce"}
+{"id": "recurring-001050", "text": "peach: pear", "label": "produce"}
+{"id": "recurring-001051", "text": "review peach and pear", "label": "produce"}
+{"id": "recurring-001052", "text": "review mango and orchard", "label": "produce"}
+{"id": "recurring-001053", "text": "orchard banana", "label": "produce"}
+{"id": "recurring-001054", "text": "mango orchard", "label": "produce"}
+{"id": "recurring-001055", "text": "review peach and orchard", "label": "produce"}
+{"id": "recurring-001056", "text": "compare mango with pear", "label": "produce"}
+{"id": "recurring-001057", "text": "pear: banana", "label": "produce"}
+{"id": "recurring-001058", "text": "banana peach", "label": "produce"}
+{"id": "recurring-001059", "text": "review pear and peach", "label": "produce"}
+{"id": "recurring-001060", "text": "review banana and orchard", "label": "produce"}
+{"id": "recurring-001061", "text": "review banana and apple", "label": "produce"}
+{"id": "recurring-001062", "text": "compare apple with pear", "label": "produce"}
+{"id": "recurring-001063", "text": "review mango and banana", "label": "produce"}
+{"id": "recurring-001064", "text": "banana: mango", "label": "produce"}
+{"id": "recurring-001065", "text": "peach orchard", "label": "produce"}
+{"id": "recurring-001066", "text": "pear: apple", "label": "produce"}
+{"id": "recurring-001067", "text": "compare pear with banana", "label": "produce"}
+{"id": "recurring-001068", "text": "compare pear with mango", "label": "produce"}
+{"id": "recurring-001069", "text": "peach: banana", "label": "produce"}
+{"id": "recurring-001070", "text": "peach orchard", "label": "produce"}
+{"id": "recurring-001071", "text": "review banana and orchard", "label": "produce"}
+{"id": "recurring-001072", "text": "review pear and mango", "label": "produce"}
+{"id": "recurring-001073", "text": "banana pear", "label": "produce"}
+{"id": "recurring-001074", "text": "banana peach", "label": "produce"}
+{"id": "recurring-001075", "text": "review orchard and peach", "label": "produce"}
+{"id": "recurring-001076", "text": "review mango and peach", "label": "produce"}
+{"id": "recurring-001077", "text": "apple banana", "label": "produce"}
+{"id": "recurring-001078", "text": "banana: apple", "label": "produce"}
+{"id": "recurring-001079", "text": "banana peach", "label": "produce"}
+{"id": "recurring-001080", "text": "compare pear with mango", "label": "produce"}
+{"id": "recurring-001081", "text": "compare peach with banana", "label": "produce"}
+{"id": "recurring-001082", "text": "review banana and orchard", "label": "produce"}
+{"id": "recurring-001083", "text": "pear: apple", "label": "produce"}
+{"id": "recurring-001084", "text": "compare peach with mango", "label": "produce"}
+{"id": "recurring-001085", "text": "compare apple with mango", "label": "produce"}
+{"id": "recurring-001086", "text": "apple mango", "label": "produce"}
+{"id": "recurring-001087", "text": "review mango and apple", "label": "produce"}
+{"id": "recurring-001088", "text": "compare orchard with mango", "label": "produce"}
+{"id": "recurring-001089", "text": "orchard peach", "label": "produce"}
+{"id": "recurring-001090", "text": "compare orchard with peach", "label": "produce"}
+{"id": "recurring-001091", "text": "peach pear", "label": "produce"}
+{"id": "recurring-001092", "text": "review banana and peach", "label": "produce"}
+{"id": "recurring-001093", "text": "compare mango with pear", "label": "produce"}
+{"id": "recurring-001094", "text": "apple banana", "label": "produce"}
+{"id": "recurring-001095", "text": "compare orchard with mango", "label": "produce"}
+{"id": "recurring-001096", "text": "banana pear", "label": "produce"}
+{"id": "recurring-001097", "text": "peach: banana", "label": "produce"}
+{"id": "recurring-001098", "text": "peach: pear", "label": "produce"}
+{"id": "recurring-001099", "text": "compare peach with banana", "label": "produce"}
+{"id": "recurring-001100", "text": "compare banana with pear", "label": "produce"}
+{"id": "recurring-001101", "text": "compare pear with orchard", "label": "produce"}
+{"id": "recurring-001102", "text": "compare banana with mango", "label": "produce"}
+{"id": "recurring-001103", "text": "compare banana with mango", "label": "produce"}
+{"id": "recurring-001104", "text": "apple mango", "label": "produce"}
+{"id": "recurring-001105", "text": "compare mango with banana", "label": "produce"}
+{"id": "recurring-001106", "text": "orchard: mango", "label": "produce"}
+{"id": "recurring-001107", "text": "compare mango with orchard", "label": "produce"}
+{"id": "recurring-001108", "text": "orchard pear", "label": "produce"}
+{"id": "recurring-001109", "text": "review peach and banana", "label": "produce"}
+{"id": "recurring-001110", "text": "review pear and apple", "label": "produce"}
+{"id": "recurring-001111", "text": "banana: orchard", "label": "produce"}
+{"id": "recurring-001112", "text": "banana mango", "label": "produce"}
+{"id": "recurring-001113", "text": "compare pear with peach", "label": "produce"}
+{"id": "recurring-001114", "text": "peach banana", "label": "produce"}
+{"id": "recurring-001115", "text": "pear: mango", "label": "produce"}
+{"id": "recurring-001116", "text": "review orchard and pear", "label": "produce"}
+{"id": "recurring-001117", "text": "orchard: peach", "label": "produce"}
+{"id": "recurring-001118", "text": "banana peach", "label": "produce"}
+{"id": "recurring-001119", "text": "orchard pear", "label": "produce"}
+{"id": "recurring-001120", "text": "pear: orchard", "label": "produce"}
+{"id": "recurring-001121", "text": "review orchard and peach", "label": "produce"}
+{"id": "recurring-001122", "text": "pear peach", "label": "produce"}
+{"id": "recurring-001123", "text": "compare peach with mango", "label": "produce"}
+{"id": "recurring-001124", "text": "compare banana with orchard", "label": "produce"}
+{"id": "recurring-001125", "text": "mango: pear", "label": "produce"}
+{"id": "recurring-001126", "text": "pear: apple", "label": "produce"}
+{"id": "recurring-001127", "text": "banana: mango", "label": "produce"}
+{"id": "recurring-001128", "text": "review pear and apple", "label": "produce"}
+{"id": "recurring-001129", "text": "review banana and peach", "label": "produce"}
+{"id": "recurring-001130", "text": "review banana and pear", "label": "produce"}
+{"id": "recurring-001131", "text": "apple pear", "label": "produce"}
+{"id": "recurring-001132", "text": "compare mango with orchard", "label": "produce"}
+{"id": "recurring-001133", "text": "orchard mango", "label": "produce"}
+{"id": "recurring-001134", "text": "compare peach with pear", "label": "produce"}
+{"id": "recurring-001135", "text": "pear: orchard", "label": "produce"}
+{"id": "recurring-001136", "text": "review banana and peach", "label": "produce"}
+{"id": "recurring-001137", "text": "mango peach", "label": "produce"}
+{"id": "recurring-001138", "text": "review pear and orchard", "label": "produce"}
+{"id": "recurring-001139", "text": "compare peach with mango", "label": "produce"}
+{"id": "recurring-001140", "text": "review mango and apple", "label": "produce"}
+{"id": "recurring-001141", "text": "mango: peach", "label": "produce"}
+{"id": "recurring-001142", "text": "compare banana with pear", "label": "produce"}
+{"id": "recurring-001143", "text": "compare orchard with pear", "label": "produce"}
+{"id": "recurring-001144", "text": "banana: peach", "label": "produce"}
+{"id": "recurring-001145", "text": "review peach and pear", "label": "produce"}
+{"id": "recurring-001146", "text": "review banana and orchard", "label": "produce"}
+{"id": "recurring-001147", "text": "compare mango with pear", "label": "produce"}
+{"id": "recurring-001148", "text": "review banana and apple", "label": "produce"}
+{"id": "recurring-001149", "text": "compare apple with mango", "label": "produce"}
+{"id": "recurring-001150", "text": "pear: banana", "label": "produce"}
+{"id": "recurring-001151", "text": "review mango and pear", "label": "produce"}
+{"id": "recurring-001152", "text": "compare mango with banana", "label": "produce"}
+{"id": "recurring-001153", "text": "peach: mango", "label": "produce"}
+{"id": "recurring-001154", "text": "orchard: pear", "label": "produce"}
+{"id": "recurring-001155", "text": "mango: pear", "label": "produce"}
+{"id": "recurring-001156", "text": "review banana and orchard", "label": "produce"}
+{"id": "recurring-001157", "text": "compare pear with orchard", "label": "produce"}
+{"id": "recurring-001158", "text": "mango: peach", "label": "produce"}
+{"id": "recurring-001159", "text": "banana: peach", "label": "produce"}
+{"id": "recurring-001160", "text": "peach orchard", "label": "produce"}
+{"id": "recurring-001161", "text": "banana: mango", "label": "produce"}
+{"id": "recurring-001162", "text": "compare pear with orchard", "label": "produce"}
+{"id": "recurring-001163", "text": "peach: pear", "label": "produce"}
+{"id": "recurring-001164", "text": "review peach and orchard", "label": "produce"}
+{"id": "recurring-001165", "text": "banana: mango", "label": "produce"}
+{"id": "recurring-001166", "text": "apple banana", "label": "produce"}
+{"id": "recurring-001167", "text": "compare mango with orchard", "label": "produce"}
+{"id": "recurring-001168", "text": "compare apple with mango", "label": "produce"}
+{"id": "recurring-001169", "text": "review mango and apple", "label": "produce"}
+{"id": "recurring-001170", "text": "review peach and mango", "label": "produce"}
+{"id": "recurring-001171", "text": "review peach and pear", "label": "produce"}
+{"id": "recurring-001172", "text": "banana: apple", "label": "produce"}
+{"id": "recurring-001173", "text": "peach: pear", "label": "produce"}
+{"id": "recurring-001174", "text": "review peach and apple", "label": "produce"}
+{"id": "recurring-001175", "text": "compare orchard with peach", "label": "produce"}
+{"id": "recurring-001176", "text": "compare orchard with pear", "label": "produce"}
+{"id": "recurring-001177", "text": "compare orchard with banana", "label": "produce"}
+{"id": "recurring-001178", "text": "review orchard and pear", "label": "produce"}
+{"id": "recurring-001179", "text": "review mango and apple", "label": "produce"}
+{"id": "recurring-001180", "text": "pear orchard", "label": "produce"}
+{"id": "recurring-001181", "text": "compare peach with orchard", "label": "produce"}
+{"id": "recurring-001182", "text": "banana: pear", "label": "produce"}
+{"id": "recurring-001183", "text": "compare banana with peach", "label": "produce"}
+{"id": "recurring-001184", "text": "compare apple with banana", "label": "produce"}
+{"id": "recurring-001185", "text": "compare peach with banana", "label": "produce"}
+{"id": "recurring-001186", "text": "pear: banana", "label": "produce"}
+{"id": "recurring-001187", "text": "review banana and peach", "label": "produce"}
+{"id": "recurring-001188", "text": "compare apple with pear", "label": "produce"}
+{"id": "recurring-001189", "text": "compare orchard with peach", "label": "produce"}
+{"id": "recurring-001190", "text": "apple pear", "label": "produce"}
+{"id": "recurring-001191", "text": "apple mango", "label": "produce"}
+{"id": "recurring-001192", "text": "compare apple with orchard", "label": "produce"}
+{"id": "recurring-001193", "text": "apple banana", "label": "produce"}
+{"id": "recurring-001194", "text": "banana: peach", "label": "produce"}
+{"id": "recurring-001195", "text": "peach pear", "label": "produce"}
+{"id": "recurring-001196", "text": "review mango and pear", "label": "produce"}
+{"id": "recurring-001197", "text": "mango pear", "label": "produce"}
+{"id": "recurring-001198", "text": "peach: apple", "label": "produce"}
+{"id": "recurring-001199", "text": "review mango and apple", "label": "produce"}
+{"id": "recurring-001200", "text": "peach orchard", "label": "produce"}
+{"id": "recurring-001201", "text": "banana peach", "label": "produce"}
+{"id": "recurring-001202", "text": "banana: orchard", "label": "produce"}
+{"id": "recurring-001203", "text": "pear banana", "label": "produce"}
+{"id": "recurring-001204", "text": "mango: orchard", "label": "produce"}
+{"id": "recurring-001205", "text": "review pear and banana", "label": "produce"}
+{"id": "recurring-001206", "text": "banana: mango", "label": "produce"}
+{"id": "recurring-001207", "text": "mango banana", "label": "produce"}
+{"id": "recurring-001208", "text": "apple banana", "label": "produce"}
+{"id": "recurring-001209", "text": "review peach and orchard", "label": "produce"}
+{"id": "recurring-001210", "text": "compare pear with mango", "label": "produce"}
+{"id": "recurring-001211", "text": "mango pear", "label": "produce"}
+{"id": "recurring-001212", "text": "mango pear", "label": "produce"}
+{"id": "recurring-001213", "text": "peach: banana", "label": "produce"}
+{"id": "recurring-001214", "text": "compare apple with banana", "label": "produce"}
+{"id": "recurring-001215", "text": "pear banana", "label": "produce"}
+{"id": "recurring-001216", "text": "compare peach with orchard", "label": "produce"}
+{"id": "recurring-001217", "text": "orchard: banana", "label": "produce"}
+{"id": "recurring-001218", "text": "review pear and peach", "label": "produce"}
+{"id": "recurring-001219", "text": "banana: mango", "label": "produce"}
+{"id": "recurring-001220", "text": "compare orchard with pear", "label": "produce"}
+{"id": "recurring-001221", "text": "mango: banana", "label": "produce"}
+{"id": "recurring-001222", "text": "orchard banana", "label": "produce"}
+{"id": "recurring-001223", "text": "compare apple with peach", "label": "produce"}
+{"id": "recurring-001224", "text": "banana: orchard", "label": "produce"}
+{"id": "recurring-001225", "text": "apple pear", "label": "produce"}
+{"id": "recurring-001226", "text": "apple banana", "label": "produce"}
+{"id": "recurring-001227", "text": "banana mango", "label": "produce"}
+{"id": "recurring-001228", "text": "peach: mango", "label": "produce"}
+{"id": "recurring-001229", "text": "mango pear", "label": "produce"}
+{"id": "recurring-001230", "text": "mango banana", "label": "produce"}
+{"id": "recurring-001231", "text": "compare peach with mango", "label": "produce"}
+{"id": "recurring-001232", "text": "mango: pear", "label": "produce"}
+{"id": "recurring-001233", "text": "mango: orchard", "label": "produce"}
+{"id": "recurring-001234", "text": "mango banana", "label": "produce"}
+{"id": "recurring-001235", "text": "review banana and mango", "label": "produce"}
+{"id": "recurring-001236", "text": "review orchard and banana", "label": "produce"}
+{"id": "recurring-001237", "text": "peach: orchard", "label": "produce"}
+{"id": "recurring-001238", "text": "review orchard and peach", "label": "produce"}
+{"id": "recurring-001239", "text": "review peach and banana", "label": "produce"}
+{"id": "recurring-001240", "text": "peach: orchard", "label": "produce"}
+{"id": "recurring-001241", "text": "compare orchard with pear", "label": "produce"}
+{"id": "recurring-001242", "text": "review pear and peach", "label": "produce"}
+{"id": "recurring-001243", "text": "compare peach with pear", "label": "produce"}
+{"id": "recurring-001244", "text": "apple orchard", "label": "produce"}
+{"id": "recurring-001245", "text": "mango: pear", "label": "produce"}
+{"id": "recurring-001246", "text": "review pear and mango", "label": "produce"}
+{"id": "recurring-001247", "text": "mango: pear", "label": "produce"}
+{"id": "recurring-001248", "text": "compare apple with banana", "label": "produce"}
+{"id": "recurring-001249", "text": "banana: apple", "label": "produce"}
+{"id": "recurring-001250", "text": "banana: orchard", "label": "produce"}
+{"id": "recurring-001251", "text": "review peach and mango", "label": "produce"}
+{"id": "recurring-001252", "text": "review pear and mango", "label": "produce"}
+{"id": "recurring-001253", "text": "mango: peach", "label": "produce"}
+{"id": "recurring-001254", "text": "apple peach", "label": "produce"}
+{"id": "recurring-001255", "text": "compare pear with orchard", "label": "produce"}
+{"id": "recurring-001256", "text": "review mango and peach", "label": "produce"}
+{"id": "recurring-001257", "text": "compare orchard with mango", "label": "produce"}
+{"id": "recurring-001258", "text": "pear: mango", "label": "produce"}
+{"id": "recurring-001259", "text": "review banana and orchard", "label": "produce"}
+{"id": "recurring-001260", "text": "compare banana with mango", "label": "produce"}
+{"id": "recurring-001261", "text": "mango: peach", "label": "produce"}
+{"id": "recurring-001262", "text": "apple banana", "label": "produce"}
+{"id": "recurring-001263", "text": "mango: peach", "label": "produce"}
+{"id": "recurring-001264", "text": "review peach and mango", "label": "produce"}
+{"id": "recurring-001265", "text": "compare banana with peach", "label": "produce"}
+{"id": "recurring-001266", "text": "review banana and peach", "label": "produce"}
+{"id": "recurring-001267", "text": "compare banana with mango", "label": "produce"}
+{"id": "recurring-001268", "text": "compare apple with mango", "label": "produce"}
+{"id": "recurring-001269", "text": "pear: peach", "label": "produce"}
+{"id": "recurring-001270", "text": "review mango and pear", "label": "produce"}
+{"id": "recurring-001271", "text": "compare pear with peach", "label": "produce"}
+{"id": "recurring-001272", "text": "banana: apple", "label": "produce"}
+{"id": "recurring-001273", "text": "apple mango", "label": "produce"}
+{"id": "recurring-001274", "text": "orchard: banana", "label": "produce"}
+{"id": "recurring-001275", "text": "mango pear", "label": "produce"}
+{"id": "recurring-001276", "text": "peach: pear", "label": "produce"}
+{"id": "recurring-001277", "text": "orchard: banana", "label": "produce"}
+{"id": "recurring-001278", "text": "review peach and orchard", "label": "produce"}
+{"id": "recurring-001279", "text": "mango peach", "label": "produce"}
+{"id": "recurring-001280", "text": "review banana and apple", "label": "produce"}
+{"id": "recurring-001281", "text": "apple pear", "label": "produce"}
+{"id": "recurring-001282", "text": "peach: mango", "label": "produce"}
+{"id": "recurring-001283", "text": "compare mango with orchard", "label": "produce"}
+{"id": "recurring-001284", "text": "banana peach", "label": "produce"}
+{"id": "recurring-001285", "text": "pear peach", "label": "produce"}
+{"id": "recurring-001286", "text": "compare banana with orchard", "label": "produce"}
+{"id": "recurring-001287", "text": "mango: apple", "label": "produce"}
+{"id": "recurring-001288", "text": "review peach and pear", "label": "produce"}
+{"id": "recurring-001289", "text": "pear: mango", "label": "produce"}
+{"id": "recurring-001290", "text": "banana: pear", "label": "produce"}
+{"id": "recurring-001291", "text": "mango pear", "label": "produce"}
+{"id": "recurring-001292", "text": "pear: orchard", "label": "produce"}
+{"id": "recurring-001293", "text": "compare apple with banana", "label": "produce"}
+{"id": "recurring-001294", "text": "review banana and orchard", "label": "produce"}
+{"id": "recurring-001295", "text": "pear: peach", "label": "produce"}
+{"id": "recurring-001296", "text": "review banana and peach", "label": "produce"}
+{"id": "recurring-001297", "text": "banana: orchard", "label": "produce"}
+{"id": "recurring-001298", "text": "review banana and orchard", "label": "produce"}
+{"id": "recurring-001299", "text": "orchard banana", "label": "produce"}
+{"id": "recurring-001300", "text": "review pear and banana", "label": "produce"}
+{"id": "recurring-001301", "text": "compare mango with pear", "label": "produce"}
+{"id": "recurring-001302", "text": "pear: peach", "label": "produce"}
+{"id": "recurring-001303", "text": "review orchard and apple", "label": "produce"}
+{"id": "recurring-001304", "text": "review pear and mango", "label": "produce"}
+{"id": "recurring-001305", "text": "orchard banana", "label": "produce"}
+{"id": "recurring-001306", "text": "compare pear with mango", "label": "produce"}
+{"id": "recurring-001307", "text": "peach: banana", "label": "produce"}
+{"id": "recurring-001308", "text": "review peach and banana", "label": "produce"}
+{"id": "recurring-001309", "text": "compare banana with orchard", "label": "produce"}
+{"id": "recurring-001310", "text": "review pear and mango", "label": "produce"}
+{"id": "recurring-001311", "text": "compare apple with orchard", "label": "produce"}
+{"id": "recurring-001312", "text": "compare orchard with peach", "label": "produce"}
+{"id": "recurring-001313", "text": "banana peach", "label": "produce"}
+{"id": "recurring-001314", "text": "compare orchard with peach", "label": "produce"}
+{"id": "recurring-001315", "text": "compare orchard with mango", "label": "produce"}
+{"id": "recurring-001316", "text": "review mango and peach", "label": "produce"}
+{"id": "recurring-001317", "text": "orchard peach", "label": "produce"}
+{"id": "recurring-001318", "text": "orchard peach", "label": "produce"}
+{"id": "recurring-001319", "text": "pear: banana", "label": "produce"}
+{"id": "recurring-001320", "text": "peach: apple", "label": "produce"}
+{"id": "recurring-001321", "text": "review mango and orchard", "label": "produce"}
+{"id": "recurring-001322", "text": "apple orchard", "label": "produce"}
+{"id": "recurring-001323", "text": "orchard: banana", "label": "produce"}
+{"id": "recurring-001324", "text": "review mango and apple", "label": "produce"}
+{"id": "recurring-001325", "text": "review mango and peach", "label": "produce"}
+{"id": "recurring-001326", "text": "compare apple with orchard", "label": "produce"}
+{"id": "recurring-001327", "text": "compare pear with mango", "label": "produce"}
+{"id": "recurring-001328", "text": "compare orchard with banana", "label": "produce"}
+{"id": "recurring-001329", "text": "review banana and mango", "label": "produce"}
+{"id": "recurring-001330", "text": "apple orchard", "label": "produce"}
+{"id": "recurring-001331", "text": "compare peach with pear", "label": "produce"}
+{"id": "recurring-001332", "text": "review banana and apple", "label": "produce"}
+{"id": "recurring-001333", "text": "mango: banana", "label": "produce"}
+{"id": "recurring-001334", "text": "compare mango with peach", "label": "produce"}
+{"id": "recurring-001335", "text": "compare orchard with mango", "label": "produce"}
+{"id": "recurring-001336", "text": "compare banana with orchard", "label": "produce"}
+{"id": "recurring-001337", "text": "peach orchard", "label": "produce"}
+{"id": "recurring-001338", "text": "review pear and banana", "label": "produce"}
+{"id": "recurring-001339", "text": "banana: apple", "label": "produce"}
+{"id": "recurring-001340", "text": "banana: mango", "label": "produce"}
+{"id": "recurring-001341", "text": "compare apple with mango", "label": "produce"}
+{"id": "recurring-001342", "text": "review orchard and banana", "label": "produce"}
+{"id": "recurring-001343", "text": "peach pear", "label": "produce"}
+{"id": "recurring-001344", "text": "compare pear with orchard", "label": "produce"}
+{"id": "recurring-001345", "text": "mango peach", "label": "produce"}
+{"id": "recurring-001346", "text": "peach: apple", "label": "produce"}
+{"id": "recurring-001347", "text": "review peach and pear", "label": "produce"}
+{"id": "recurring-001348", "text": "apple mango", "label": "produce"}
+{"id": "recurring-001349", "text": "pear: peach", "label": "produce"}
+{"id": "recurring-001350", "text": "compare pear with orchard", "label": "produce"}
+{"id": "recurring-001351", "text": "review peach and orchard", "label": "produce"}
+{"id": "recurring-001352", "text": "review banana and orchard", "label": "produce"}
+{"id": "recurring-001353", "text": "apple orchard", "label": "produce"}
+{"id": "recurring-001354", "text": "peach: banana", "label": "produce"}
+{"id": "recurring-001355", "text": "review banana and apple", "label": "produce"}
+{"id": "recurring-001356", "text": "orchard: pear", "label": "produce"}
+{"id": "recurring-001357", "text": "pear orchard", "label": "produce"}
+{"id": "recurring-001358", "text": "pear orchard", "label": "produce"}
+{"id": "recurring-001359", "text": "orchard: banana", "label": "produce"}
+{"id": "recurring-001360", "text": "review orchard and peach", "label": "produce"}
+{"id": "recurring-001361", "text": "banana: peach", "label": "produce"}
+{"id": "recurring-001362", "text": "peach orchard", "label": "produce"}
+{"id": "recurring-001363", "text": "pear: orchard", "label": "produce"}
+{"id": "recurring-001364", "text": "mango: orchard", "label": "produce"}
+{"id": "recurring-001365", "text": "mango: pear", "label": "produce"}
+{"id": "recurring-001366", "text": "review pear and mango", "label": "produce"}
+{"id": "recurring-001367", "text": "apple peach", "label": "produce"}
+{"id": "recurring-001368", "text": "orchard: pear", "label": "produce"}
+{"id": "recurring-001369", "text": "review mango and peach", "label": "produce"}
+{"id": "recurring-001370", "text": "peach: pear", "label": "produce"}
+{"id": "recurring-001371", "text": "pear: apple", "label": "produce"}
+{"id": "recurring-001372", "text": "compare mango with banana", "label": "produce"}
+{"id": "recurring-001373", "text": "review mango and orchard", "label": "produce"}
+{"id": "recurring-001374", "text": "pear: banana", "label": "produce"}
+{"id": "recurring-001375", "text": "pear banana", "label": "produce"}
+{"id": "recurring-001376", "text": "orchard banana", "label": "produce"}
+{"id": "recurring-001377", "text": "peach orchard", "label": "produce"}
+{"id": "recurring-001378", "text": "mango pear", "label": "produce"}
+{"id": "recurring-001379", "text": "pear peach", "label": "produce"}
+{"id": "recurring-001380", "text": "pear: apple", "label": "produce"}
+{"id": "recurring-001381", "text": "pear: banana", "label": "produce"}
+{"id": "recurring-001382", "text": "pear orchard", "label": "produce"}
+{"id": "recurring-001383", "text": "apple banana", "label": "produce"}
+{"id": "recurring-001384", "text": "orchard: mango", "label": "produce"}
+{"id": "recurring-001385", "text": "pear: orchard", "label": "produce"}
+{"id": "recurring-001386", "text": "banana: apple", "label": "produce"}
+{"id": "recurring-001387", "text": "orchard pear", "label": "produce"}
+{"id": "recurring-001388", "text": "banana mango", "label": "produce"}
+{"id": "recurring-001389", "text": "compare apple with peach", "label": "produce"}
+{"id": "recurring-001390", "text": "compare peach with banana", "label": "produce"}
+{"id": "recurring-001391", "text": "review pear and orchard", "label": "produce"}
+{"id": "recurring-001392", "text": "compare orchard with mango", "label": "produce"}
+{"id": "recurring-001393", "text": "compare apple with banana", "label": "produce"}
+{"id": "recurring-001394", "text": "compare mango with peach", "label": "produce"}
+{"id": "recurring-001395", "text": "review banana and peach", "label": "produce"}
+{"id": "recurring-001396", "text": "compare orchard with pear", "label": "produce"}
+{"id": "recurring-001397", "text": "pear: banana", "label": "produce"}
+{"id": "recurring-001398", "text": "compare apple with orchard", "label": "produce"}
+{"id": "recurring-001399", "text": "review pear and mango", "label": "produce"}
+{"id": "recurring-001400", "text": "review orchard and pear", "label": "produce"}
+{"id": "recurring-001401", "text": "orchard mango", "label": "produce"}
+{"id": "recurring-001402", "text": "compare pear with mango", "label": "produce"}
+{"id": "recurring-001403", "text": "review orchard and peach", "label": "produce"}
+{"id": "recurring-001404", "text": "compare orchard with banana", "label": "produce"}
+{"id": "recurring-001405", "text": "compare mango with pear", "label": "produce"}
+{"id": "recurring-001406", "text": "review pear and peach", "label": "produce"}
+{"id": "recurring-001407", "text": "compare banana with mango", "label": "produce"}
+{"id": "recurring-001408", "text": "mango peach", "label": "produce"}
+{"id": "recurring-001409", "text": "compare peach with banana", "label": "produce"}
+{"id": "recurring-001410", "text": "compare mango with orchard", "label": "produce"}
+{"id": "recurring-001411", "text": "pear peach", "label": "produce"}
+{"id": "recurring-001412", "text": "mango banana", "label": "produce"}
+{"id": "recurring-001413", "text": "orchard: banana", "label": "produce"}
+{"id": "recurring-001414", "text": "orchard: apple", "label": "produce"}
+{"id": "recurring-001415", "text": "compare pear with orchard", "label": "produce"}
+{"id": "recurring-001416", "text": "compare pear with mango", "label": "produce"}
+{"id": "recurring-001417", "text": "apple pear", "label": "produce"}
+{"id": "recurring-001418", "text": "pear: apple", "label": "produce"}
+{"id": "recurring-001419", "text": "compare mango with banana", "label": "produce"}
+{"id": "recurring-001420", "text": "compare pear with peach", "label": "produce"}
+{"id": "recurring-001421", "text": "compare orchard with banana", "label": "produce"}
+{"id": "recurring-001422", "text": "orchard: banana", "label": "produce"}
+{"id": "recurring-001423", "text": "review banana and peach", "label": "produce"}
+{"id": "recurring-001424", "text": "apple mango", "label": "produce"}
+{"id": "recurring-001425", "text": "review peach and banana", "label": "produce"}
+{"id": "recurring-001426", "text": "compare mango with banana", "label": "produce"}
+{"id": "recurring-001427", "text": "compare peach with orchard", "label": "produce"}
+{"id": "recurring-001428", "text": "compare orchard with peach", "label": "produce"}
+{"id": "recurring-001429", "text": "compare peach with pear", "label": "produce"}
+{"id": "recurring-001430", "text": "review mango and orchard", "label": "produce"}
+{"id": "recurring-001431", "text": "pear: orchard", "label": "produce"}
+{"id": "recurring-001432", "text": "orchard: mango", "label": "produce"}
+{"id": "recurring-001433", "text": "mango peach", "label": "produce"}
+{"id": "recurring-001434", "text": "banana pear", "label": "produce"}
+{"id": "recurring-001435", "text": "orchard mango", "label": "produce"}
+{"id": "recurring-001436", "text": "pear: orchard", "label": "produce"}
+{"id": "recurring-001437", "text": "compare orchard with mango", "label": "produce"}
+{"id": "recurring-001438", "text": "pear: orchard", "label": "produce"}
+{"id": "recurring-001439", "text": "banana: apple", "label": "produce"}
+{"id": "recurring-001440", "text": "compare apple with pear", "label": "produce"}
+{"id": "recurring-001441", "text": "banana: orchard", "label": "produce"}
+{"id": "recurring-001442", "text": "orchard mango", "label": "produce"}
+{"id": "recurring-001443", "text": "mango: banana", "label": "produce"}
+{"id": "recurring-001444", "text": "banana: pear", "label": "produce"}
+{"id": "recurring-001445", "text": "review mango and pear", "label": "produce"}
+{"id": "recurring-001446", "text": "banana: orchard", "label": "produce"}
+{"id": "recurring-001447", "text": "review pear and banana", "label": "produce"}
+{"id": "recurring-001448", "text": "peach banana", "label": "produce"}
+{"id": "recurring-001449", "text": "review mango and pear", "label": "produce"}
+{"id": "recurring-001450", "text": "review orchard and peach", "label": "produce"}
+{"id": "recurring-001451", "text": "banana: peach", "label": "produce"}
+{"id": "recurring-001452", "text": "mango pear", "label": "produce"}
+{"id": "recurring-001453", "text": "compare mango with banana", "label": "produce"}
+{"id": "recurring-001454", "text": "review peach and pear", "label": "produce"}
+{"id": "recurring-001455", "text": "review orchard and peach", "label": "produce"}
+{"id": "recurring-001456", "text": "compare apple with peach", "label": "produce"}
+{"id": "recurring-001457", "text": "peach pear", "label": "produce"}
+{"id": "recurring-001458", "text": "compare mango with pear", "label": "produce"}
+{"id": "recurring-001459", "text": "pear: orchard", "label": "produce"}
+{"id": "recurring-001460", "text": "compare mango with pear", "label": "produce"}
+{"id": "recurring-001461", "text": "review banana and peach", "label": "produce"}
+{"id": "recurring-001462", "text": "review pear and orchard", "label": "produce"}
+{"id": "recurring-001463", "text": "pear mango", "label": "produce"}
+{"id": "recurring-001464", "text": "apple peach", "label": "produce"}
+{"id": "recurring-001465", "text": "pear: peach", "label": "produce"}
+{"id": "recurring-001466", "text": "apple banana", "label": "produce"}
+{"id": "recurring-001467", "text": "mango banana", "label": "produce"}
+{"id": "recurring-001468", "text": "review orchard and mango", "label": "produce"}
+{"id": "recurring-001469", "text": "review banana and peach", "label": "produce"}
+{"id": "recurring-001470", "text": "pear orchard", "label": "produce"}
+{"id": "recurring-001471", "text": "pear: peach", "label": "produce"}
+{"id": "recurring-001472", "text": "banana: pear", "label": "produce"}
+{"id": "recurring-001473", "text": "mango peach", "label": "produce"}
+{"id": "recurring-001474", "text": "apple orchard", "label": "produce"}
+{"id": "recurring-001475", "text": "review banana and peach", "label": "produce"}
+{"id": "recurring-001476", "text": "compare apple with mango", "label": "produce"}
+{"id": "recurring-001477", "text": "mango: banana", "label": "produce"}
+{"id": "recurring-001478", "text": "orchard: apple", "label": "produce"}
+{"id": "recurring-001479", "text": "review mango and peach", "label": "produce"}
+{"id": "recurring-001480", "text": "orchard: mango", "label": "produce"}
+{"id": "recurring-001481", "text": "banana pear", "label": "produce"}
+{"id": "recurring-001482", "text": "compare orchard with peach", "label": "produce"}
+{"id": "recurring-001483", "text": "compare apple with banana", "label": "produce"}
+{"id": "recurring-001484", "text": "pear: mango", "label": "produce"}
+{"id": "recurring-001485", "text": "peach mango", "label": "produce"}
+{"id": "recurring-001486", "text": "compare apple with orchard", "label": "produce"}
+{"id": "recurring-001487", "text": "apple banana", "label": "produce"}
+{"id": "recurring-001488", "text": "compare peach with banana", "label": "produce"}
+{"id": "recurring-001489", "text": "compare mango with pear", "label": "produce"}
+{"id": "recurring-001490", "text": "apple orchard", "label": "produce"}
+{"id": "recurring-001491", "text": "orchard banana", "label": "produce"}
+{"id": "recurring-001492", "text": "compare orchard with pear", "label": "produce"}
+{"id": "recurring-001493", "text": "orchard: mango", "label": "produce"}
+{"id": "recurring-001494", "text": "compare apple with peach", "label": "produce"}
+{"id": "recurring-001495", "text": "review banana and orchard", "label": "produce"}
+{"id": "recurring-001496", "text": "compare mango with orchard", "label": "produce"}
+{"id": "recurring-001497", "text": "mango peach", "label": "produce"}
+{"id": "recurring-001498", "text": "apple orchard", "label": "produce"}
+{"id": "recurring-001499", "text": "review mango and pear", "label": "produce"}

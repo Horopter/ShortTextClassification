@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "scoped": true,
+  "vocabulary_size": 12,
+  "vocabulary_sha256": "a4ff4e86a7134041a3aa66c3209fef0afba01fd1d773f07bfb27d134afd7bc4e",
+  "max_term_tokens": 1,
+  "isa_sha256": "8d2fc769034eab907096678ec9e21b67d147076c699eee55c7d84ee9596b23bd",
+  "stop_sha256": "ba6cd07f072819d2849cb26c84ae5d1611c5e5eae35340fa9ee5e3e20460f6b1",
+  "isa_rows": 13949064,
+  "stop_rows": 72814,
+  "retained_rows": 2088929,
+  "unique_edges": 2088643,
+  "sense_concepts": 9279,
+  "sense_representatives": 4532,
+  "sense_similarity_floor": 0.65,
+  "free_disk_bytes": 18009128960,
+  "index_bytes": 313065472,
+  "seconds": 119.91067695799575,
+  "process_peak_memory_bytes": 361807872
+}

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "conceptstream"
+version = "0.1.0"
+description = "Local Python implementation of concept-based short-text stream classification"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["matplotlib>=3.8", "numpy>=1.26", "scipy>=1.11"]
+
+[project.scripts]
+conceptstream = "conceptstream.cli:main"
+
+[tool.setuptools]
+packages = ["conceptstream"]

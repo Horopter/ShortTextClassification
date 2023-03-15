@@ -1,0 +1,15 @@
+{
+  "scenario": "stable",
+  "seed": 42,
+  "period": 500,
+  "noise": 0.0,
+  "offset": 13,
+  "noise_per_segment": 0,
+  "labels_by_segment": [
+    "produce",
+    "produce",
+    "produce"
+  ],
+  "boundaries": [],
+  "records": 1513
+}

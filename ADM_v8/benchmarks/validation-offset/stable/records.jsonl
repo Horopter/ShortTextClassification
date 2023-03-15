@@ -1,0 +1,1513 @@
+{"id": "stable-prelude-000000", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-prelude-000001", "text": "peach pear", "label": "produce"}
+{"id": "stable-prelude-000002", "text": "compare peach with orchard", "label": "produce"}
+{"id": "stable-prelude-000003", "text": "compare orchard with pear", "label": "produce"}
+{"id": "stable-prelude-000004", "text": "apple banana", "label": "produce"}
+{"id": "stable-prelude-000005", "text": "review peach and apple", "label": "produce"}
+{"id": "stable-prelude-000006", "text": "compare apple with peach", "label": "produce"}
+{"id": "stable-prelude-000007", "text": "compare orchard with pear", "label": "produce"}
+{"id": "stable-prelude-000008", "text": "review orchard and mango", "label": "produce"}
+{"id": "stable-prelude-000009", "text": "mango banana", "label": "produce"}
+{"id": "stable-prelude-000010", "text": "orchard mango", "label": "produce"}
+{"id": "stable-prelude-000011", "text": "peach: mango", "label": "produce"}
+{"id": "stable-prelude-000012", "text": "apple peach", "label": "produce"}
+{"id": "stable-000000", "text": "review orchard and mango", "label": "produce"}
+{"id": "stable-000001", "text": "banana orchard", "label": "produce"}
+{"id": "stable-000002", "text": "apple peach", "label": "produce"}
+{"id": "stable-000003", "text": "banana orchard", "label": "produce"}
+{"id": "stable-000004", "text": "compare orchard with banana", "label": "produce"}
+{"id": "stable-000005", "text": "banana peach", "label": "produce"}
+{"id": "stable-000006", "text": "review peach and banana", "label": "produce"}
+{"id": "stable-000007", "text": "compare apple with pear", "label": "produce"}
+{"id": "stable-000008", "text": "pear: mango", "label": "produce"}
+{"id": "stable-000009", "text": "compare mango with peach", "label": "produce"}
+{"id": "stable-000010", "text": "pear: mango", "label": "produce"}
+{"id": "stable-000011", "text": "orchard banana", "label": "produce"}
+{"id": "stable-000012", "text": "review pear and banana", "label": "produce"}
+{"id": "stable-000013", "text": "peach: mango", "label": "produce"}
+{"id": "stable-000014", "text": "pear: banana", "label": "produce"}
+{"id": "stable-000015", "text": "review banana and mango", "label": "produce"}
+{"id": "stable-000016", "text": "review peach and banana", "label": "produce"}
+{"id": "stable-000017", "text": "pear mango", "label": "produce"}
+{"id": "stable-000018", "text": "review peach and pear", "label": "produce"}
+{"id": "stable-000019", "text": "compare orchard with pear", "label": "produce"}
+{"id": "stable-000020", "text": "review orchard and apple", "label": "produce"}
+{"id": "stable-000021", "text": "compare banana with pear", "label": "produce"}
+{"id": "stable-000022", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-000023", "text": "apple peach", "label": "produce"}
+{"id": "stable-000024", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-000025", "text": "compare orchard with mango", "label": "produce"}
+{"id": "stable-000026", "text": "orchard pear", "label": "produce"}
+{"id": "stable-000027", "text": "pear: mango", "label": "produce"}
+{"id": "stable-000028", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-000029", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-000030", "text": "mango: orchard", "label": "produce"}
+{"id": "stable-000031", "text": "review banana and apple", "label": "produce"}
+{"id": "stable-000032", "text": "compare orchard with mango", "label": "produce"}
+{"id": "stable-000033", "text": "orchard: mango", "label": "produce"}
+{"id": "stable-000034", "text": "banana mango", "label": "produce"}
+{"id": "stable-000035", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-000036", "text": "review peach and banana", "label": "produce"}
+{"id": "stable-000037", "text": "review peach and pear", "label": "produce"}
+{"id": "stable-000038", "text": "peach: pear", "label": "produce"}
+{"id": "stable-000039", "text": "review orchard and apple", "label": "produce"}
+{"id": "stable-000040", "text": "review pear and apple", "label": "produce"}
+{"id": "stable-000041", "text": "apple banana", "label": "produce"}
+{"id": "stable-000042", "text": "mango: banana", "label": "produce"}
+{"id": "stable-000043", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-000044", "text": "compare banana with orchard", "label": "produce"}
+{"id": "stable-000045", "text": "review peach and banana", "label": "produce"}
+{"id": "stable-000046", "text": "orchard: mango", "label": "produce"}
+{"id": "stable-000047", "text": "peach orchard", "label": "produce"}
+{"id": "stable-000048", "text": "orchard: mango", "label": "produce"}
+{"id": "stable-000049", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-000050", "text": "compare apple with peach", "label": "produce"}
+{"id": "stable-000051", "text": "banana mango", "label": "produce"}
+{"id": "stable-000052", "text": "review orchard and mango", "label": "produce"}
+{"id": "stable-000053", "text": "review peach and banana", "label": "produce"}
+{"id": "stable-000054", "text": "apple mango", "label": "produce"}
+{"id": "stable-000055", "text": "compare peach with pear", "label": "produce"}
+{"id": "stable-000056", "text": "compare pear with peach", "label": "produce"}
+{"id": "stable-000057", "text": "banana orchard", "label": "produce"}
+{"id": "stable-000058", "text": "orchard mango", "label": "produce"}
+{"id": "stable-000059", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-000060", "text": "mango orchard", "label": "produce"}
+{"id": "stable-000061", "text": "review mango and orchard", "label": "produce"}
+{"id": "stable-000062", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-000063", "text": "compare orchard with mango", "label": "produce"}
+{"id": "stable-000064", "text": "review pear and orchard", "label": "produce"}
+{"id": "stable-000065", "text": "review banana and pear", "label": "produce"}
+{"id": "stable-000066", "text": "pear peach", "label": "produce"}
+{"id": "stable-000067", "text": "mango peach", "label": "produce"}
+{"id": "stable-000068", "text": "review banana and mango", "label": "produce"}
+{"id": "stable-000069", "text": "mango: pear", "label": "produce"}
+{"id": "stable-000070", "text": "banana: pear", "label": "produce"}
+{"id": "stable-000071", "text": "mango: orchard", "label": "produce"}
+{"id": "stable-000072", "text": "mango banana", "label": "produce"}
+{"id": "stable-000073", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-000074", "text": "banana: pear", "label": "produce"}
+{"id": "stable-000075", "text": "orchard peach", "label": "produce"}
+{"id": "stable-000076", "text": "mango peach", "label": "produce"}
+{"id": "stable-000077", "text": "pear: mango", "label": "produce"}
+{"id": "stable-000078", "text": "compare banana with peach", "label": "produce"}
+{"id": "stable-000079", "text": "review mango and apple", "label": "produce"}
+{"id": "stable-000080", "text": "review mango and orchard", "label": "produce"}
+{"id": "stable-000081", "text": "banana: apple", "label": "produce"}
+{"id": "stable-000082", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-000083", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-000084", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-000085", "text": "banana orchard", "label": "produce"}
+{"id": "stable-000086", "text": "compare banana with pear", "label": "produce"}
+{"id": "stable-000087", "text": "apple pear", "label": "produce"}
+{"id": "stable-000088", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-000089", "text": "review peach and banana", "label": "produce"}
+{"id": "stable-000090", "text": "compare banana with mango", "label": "produce"}
+{"id": "stable-000091", "text": "orchard: pear", "label": "produce"}
+{"id": "stable-000092", "text": "peach: pear", "label": "produce"}
+{"id": "stable-000093", "text": "orchard: mango", "label": "produce"}
+{"id": "stable-000094", "text": "compare apple with pear", "label": "produce"}
+{"id": "stable-000095", "text": "pear orchard", "label": "produce"}
+{"id": "stable-000096", "text": "compare peach with banana", "label": "produce"}
+{"id": "stable-000097", "text": "mango banana", "label": "produce"}
+{"id": "stable-000098", "text": "pear orchard", "label": "produce"}
+{"id": "stable-000099", "text": "orchard: pear", "label": "produce"}
+{"id": "stable-000100", "text": "review pear and peach", "label": "produce"}
+{"id": "stable-000101", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-000102", "text": "orchard pear", "label": "produce"}
+{"id": "stable-000103", "text": "orchard: pear", "label": "produce"}
+{"id": "stable-000104", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-000105", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-000106", "text": "pear: mango", "label": "produce"}
+{"id": "stable-000107", "text": "review banana and mango", "label": "produce"}
+{"id": "stable-000108", "text": "review orchard and apple", "label": "produce"}
+{"id": "stable-000109", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-000110", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-000111", "text": "review orchard and mango", "label": "produce"}
+{"id": "stable-000112", "text": "review peach and apple", "label": "produce"}
+{"id": "stable-000113", "text": "compare apple with peach", "label": "produce"}
+{"id": "stable-000114", "text": "compare orchard with pear", "label": "produce"}
+{"id": "stable-000115", "text": "compare orchard with peach", "label": "produce"}
+{"id": "stable-000116", "text": "review peach and banana", "label": "produce"}
+{"id": "stable-000117", "text": "peach: pear", "label": "produce"}
+{"id": "stable-000118", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-000119", "text": "pear orchard", "label": "produce"}
+{"id": "stable-000120", "text": "review orchard and banana", "label": "produce"}
+{"id": "stable-000121", "text": "mango: banana", "label": "produce"}
+{"id": "stable-000122", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-000123", "text": "peach orchard", "label": "produce"}
+{"id": "stable-000124", "text": "peach: orchard", "label": "produce"}
+{"id": "stable-000125", "text": "compare pear with peach", "label": "produce"}
+{"id": "stable-000126", "text": "banana: orchard", "label": "produce"}
+{"id": "stable-000127", "text": "orchard: apple", "label": "produce"}
+{"id": "stable-000128", "text": "review banana and peach", "label": "produce"}
+{"id": "stable-000129", "text": "orchard mango", "label": "produce"}
+{"id": "stable-000130", "text": "compare apple with peach", "label": "produce"}
+{"id": "stable-000131", "text": "mango: banana", "label": "produce"}
+{"id": "stable-000132", "text": "compare banana with peach", "label": "produce"}
+{"id": "stable-000133", "text": "pear peach", "label": "produce"}
+{"id": "stable-000134", "text": "peach mango", "label": "produce"}
+{"id": "stable-000135", "text": "pear banana", "label": "produce"}
+{"id": "stable-000136", "text": "apple banana", "label": "produce"}
+{"id": "stable-000137", "text": "compare orchard with banana", "label": "produce"}
+{"id": "stable-000138", "text": "banana: mango", "label": "produce"}
+{"id": "stable-000139", "text": "pear banana", "label": "produce"}
+{"id": "stable-000140", "text": "apple pear", "label": "produce"}
+{"id": "stable-000141", "text": "review peach and pear", "label": "produce"}
+{"id": "stable-000142", "text": "banana: apple", "label": "produce"}
+{"id": "stable-000143", "text": "orchard mango", "label": "produce"}
+{"id": "stable-000144", "text": "pear peach", "label": "produce"}
+{"id": "stable-000145", "text": "compare apple with pear", "label": "produce"}
+{"id": "stable-000146", "text": "mango: peach", "label": "produce"}
+{"id": "stable-000147", "text": "banana: peach", "label": "produce"}
+{"id": "stable-000148", "text": "peach: orchard", "label": "produce"}
+{"id": "stable-000149", "text": "pear banana", "label": "produce"}
+{"id": "stable-000150", "text": "compare pear with peach", "label": "produce"}
+{"id": "stable-000151", "text": "compare orchard with peach", "label": "produce"}
+{"id": "stable-000152", "text": "banana: pear", "label": "produce"}
+{"id": "stable-000153", "text": "orchard: pear", "label": "produce"}
+{"id": "stable-000154", "text": "review mango and orchard", "label": "produce"}
+{"id": "stable-000155", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-000156", "text": "compare orchard with banana", "label": "produce"}
+{"id": "stable-000157", "text": "review mango and apple", "label": "produce"}
+{"id": "stable-000158", "text": "banana: peach", "label": "produce"}
+{"id": "stable-000159", "text": "pear: peach", "label": "produce"}
+{"id": "stable-000160", "text": "peach: pear", "label": "produce"}
+{"id": "stable-000161", "text": "mango: banana", "label": "produce"}
+{"id": "stable-000162", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-000163", "text": "review orchard and pear", "label": "produce"}
+{"id": "stable-000164", "text": "banana: pear", "label": "produce"}
+{"id": "stable-000165", "text": "mango banana", "label": "produce"}
+{"id": "stable-000166", "text": "review pear and orchard", "label": "produce"}
+{"id": "stable-000167", "text": "mango: peach", "label": "produce"}
+{"id": "stable-000168", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-000169", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-000170", "text": "mango orchard", "label": "produce"}
+{"id": "stable-000171", "text": "mango: apple", "label": "produce"}
+{"id": "stable-000172", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-000173", "text": "compare orchard with banana", "label": "produce"}
+{"id": "stable-000174", "text": "compare peach with orchard", "label": "produce"}
+{"id": "stable-000175", "text": "pear mango", "label": "produce"}
+{"id": "stable-000176", "text": "banana orchard", "label": "produce"}
+{"id": "stable-000177", "text": "apple orchard", "label": "produce"}
+{"id": "stable-000178", "text": "compare banana with mango", "label": "produce"}
+{"id": "stable-000179", "text": "mango: pear", "label": "produce"}
+{"id": "stable-000180", "text": "mango: peach", "label": "produce"}
+{"id": "stable-000181", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-000182", "text": "banana pear", "label": "produce"}
+{"id": "stable-000183", "text": "banana: mango", "label": "produce"}
+{"id": "stable-000184", "text": "mango: peach", "label": "produce"}
+{"id": "stable-000185", "text": "compare peach with pear", "label": "produce"}
+{"id": "stable-000186", "text": "compare peach with mango", "label": "produce"}
+{"id": "stable-000187", "text": "review orchard and apple", "label": "produce"}
+{"id": "stable-000188", "text": "mango: orchard", "label": "produce"}
+{"id": "stable-000189", "text": "review mango and orchard", "label": "produce"}
+{"id": "stable-000190", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-000191", "text": "compare orchard with peach", "label": "produce"}
+{"id": "stable-000192", "text": "peach: mango", "label": "produce"}
+{"id": "stable-000193", "text": "mango: pear", "label": "produce"}
+{"id": "stable-000194", "text": "compare peach with orchard", "label": "produce"}
+{"id": "stable-000195", "text": "mango: orchard", "label": "produce"}
+{"id": "stable-000196", "text": "compare apple with orchard", "label": "produce"}
+{"id": "stable-000197", "text": "compare orchard with mango", "label": "produce"}
+{"id": "stable-000198", "text": "mango: apple", "label": "produce"}
+{"id": "stable-000199", "text": "orchard peach", "label": "produce"}
+{"id": "stable-000200", "text": "pear: banana", "label": "produce"}
+{"id": "stable-000201", "text": "review orchard and apple", "label": "produce"}
+{"id": "stable-000202", "text": "compare banana with pear", "label": "produce"}
+{"id": "stable-000203", "text": "mango banana", "label": "produce"}
+{"id": "stable-000204", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-000205", "text": "pear: peach", "label": "produce"}
+{"id": "stable-000206", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-000207", "text": "review banana and peach", "label": "produce"}
+{"id": "stable-000208", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-000209", "text": "orchard: pear", "label": "produce"}
+{"id": "stable-000210", "text": "compare pear with peach", "label": "produce"}
+{"id": "stable-000211", "text": "compare orchard with peach", "label": "produce"}
+{"id": "stable-000212", "text": "review pear and peach", "label": "produce"}
+{"id": "stable-000213", "text": "compare orchard with peach", "label": "produce"}
+{"id": "stable-000214", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-000215", "text": "peach banana", "label": "produce"}
+{"id": "stable-000216", "text": "compare banana with pear", "label": "produce"}
+{"id": "stable-000217", "text": "review peach and apple", "label": "produce"}
+{"id": "stable-000218", "text": "banana: apple", "label": "produce"}
+{"id": "stable-000219", "text": "peach: pear", "label": "produce"}
+{"id": "stable-000220", "text": "compare orchard with peach", "label": "produce"}
+{"id": "stable-000221", "text": "review mango and orchard", "label": "produce"}
+{"id": "stable-000222", "text": "compare pear with banana", "label": "produce"}
+{"id": "stable-000223", "text": "orchard: mango", "label": "produce"}
+{"id": "stable-000224", "text": "mango orchard", "label": "produce"}
+{"id": "stable-000225", "text": "review orchard and pear", "label": "produce"}
+{"id": "stable-000226", "text": "review peach and banana", "label": "produce"}
+{"id": "stable-000227", "text": "compare apple with orchard", "label": "produce"}
+{"id": "stable-000228", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-000229", "text": "compare banana with peach", "label": "produce"}
+{"id": "stable-000230", "text": "compare pear with mango", "label": "produce"}
+{"id": "stable-000231", "text": "banana: apple", "label": "produce"}
+{"id": "stable-000232", "text": "compare orchard with pear", "label": "produce"}
+{"id": "stable-000233", "text": "review peach and pear", "label": "produce"}
+{"id": "stable-000234", "text": "compare apple with orchard", "label": "produce"}
+{"id": "stable-000235", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-000236", "text": "mango peach", "label": "produce"}
+{"id": "stable-000237", "text": "peach: orchard", "label": "produce"}
+{"id": "stable-000238", "text": "review pear and banana", "label": "produce"}
+{"id": "stable-000239", "text": "review pear and orchard", "label": "produce"}
+{"id": "stable-000240", "text": "compare mango with orchard", "label": "produce"}
+{"id": "stable-000241", "text": "mango pear", "label": "produce"}
+{"id": "stable-000242", "text": "review orchard and pear", "label": "produce"}
+{"id": "stable-000243", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-000244", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-000245", "text": "pear: peach", "label": "produce"}
+{"id": "stable-000246", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-000247", "text": "peach: banana", "label": "produce"}
+{"id": "stable-000248", "text": "apple peach", "label": "produce"}
+{"id": "stable-000249", "text": "pear: peach", "label": "produce"}
+{"id": "stable-000250", "text": "peach: orchard", "label": "produce"}
+{"id": "stable-000251", "text": "banana: mango", "label": "produce"}
+{"id": "stable-000252", "text": "compare orchard with banana", "label": "produce"}
+{"id": "stable-000253", "text": "apple peach", "label": "produce"}
+{"id": "stable-000254", "text": "mango pear", "label": "produce"}
+{"id": "stable-000255", "text": "review banana and mango", "label": "produce"}
+{"id": "stable-000256", "text": "compare peach with orchard", "label": "produce"}
+{"id": "stable-000257", "text": "orchard banana", "label": "produce"}
+{"id": "stable-000258", "text": "orchard: peach", "label": "produce"}
+{"id": "stable-000259", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-000260", "text": "pear: apple", "label": "produce"}
+{"id": "stable-000261", "text": "pear: apple", "label": "produce"}
+{"id": "stable-000262", "text": "compare banana with mango", "label": "produce"}
+{"id": "stable-000263", "text": "mango banana", "label": "produce"}
+{"id": "stable-000264", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-000265", "text": "review banana and apple", "label": "produce"}
+{"id": "stable-000266", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-000267", "text": "pear banana", "label": "produce"}
+{"id": "stable-000268", "text": "banana: pear", "label": "produce"}
+{"id": "stable-000269", "text": "banana mango", "label": "produce"}
+{"id": "stable-000270", "text": "review mango and banana", "label": "produce"}
+{"id": "stable-000271", "text": "pear: apple", "label": "produce"}
+{"id": "stable-000272", "text": "mango banana", "label": "produce"}
+{"id": "stable-000273", "text": "peach: mango", "label": "produce"}
+{"id": "stable-000274", "text": "review mango and orchard", "label": "produce"}
+{"id": "stable-000275", "text": "mango: orchard", "label": "produce"}
+{"id": "stable-000276", "text": "compare apple with mango", "label": "produce"}
+{"id": "stable-000277", "text": "compare peach with orchard", "label": "produce"}
+{"id": "stable-000278", "text": "mango: peach", "label": "produce"}
+{"id": "stable-000279", "text": "banana: apple", "label": "produce"}
+{"id": "stable-000280", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-000281", "text": "apple orchard", "label": "produce"}
+{"id": "stable-000282", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-000283", "text": "compare peach with pear", "label": "produce"}
+{"id": "stable-000284", "text": "mango: peach", "label": "produce"}
+{"id": "stable-000285", "text": "compare pear with orchard", "label": "produce"}
+{"id": "stable-000286", "text": "mango orchard", "label": "produce"}
+{"id": "stable-000287", "text": "mango: peach", "label": "produce"}
+{"id": "stable-000288", "text": "mango: banana", "label": "produce"}
+{"id": "stable-000289", "text": "compare mango with peach", "label": "produce"}
+{"id": "stable-000290", "text": "pear: mango", "label": "produce"}
+{"id": "stable-000291", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-000292", "text": "mango: banana", "label": "produce"}
+{"id": "stable-000293", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-000294", "text": "mango: orchard", "label": "produce"}
+{"id": "stable-000295", "text": "banana: mango", "label": "produce"}
+{"id": "stable-000296", "text": "review orchard and apple", "label": "produce"}
+{"id": "stable-000297", "text": "apple peach", "label": "produce"}
+{"id": "stable-000298", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-000299", "text": "banana: pear", "label": "produce"}
+{"id": "stable-000300", "text": "review mango and orchard", "label": "produce"}
+{"id": "stable-000301", "text": "mango: banana", "label": "produce"}
+{"id": "stable-000302", "text": "compare peach with orchard", "label": "produce"}
+{"id": "stable-000303", "text": "peach pear", "label": "produce"}
+{"id": "stable-000304", "text": "compare apple with peach", "label": "produce"}
+{"id": "stable-000305", "text": "compare apple with pear", "label": "produce"}
+{"id": "stable-000306", "text": "mango: apple", "label": "produce"}
+{"id": "stable-000307", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-000308", "text": "compare apple with mango", "label": "produce"}
+{"id": "stable-000309", "text": "review orchard and banana", "label": "produce"}
+{"id": "stable-000310", "text": "apple pear", "label": "produce"}
+{"id": "stable-000311", "text": "peach mango", "label": "produce"}
+{"id": "stable-000312", "text": "compare pear with peach", "label": "produce"}
+{"id": "stable-000313", "text": "mango: pear", "label": "produce"}
+{"id": "stable-000314", "text": "peach: banana", "label": "produce"}
+{"id": "stable-000315", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-000316", "text": "compare peach with orchard", "label": "produce"}
+{"id": "stable-000317", "text": "review orchard and pear", "label": "produce"}
+{"id": "stable-000318", "text": "review orchard and mango", "label": "produce"}
+{"id": "stable-000319", "text": "review orchard and pear", "label": "produce"}
+{"id": "stable-000320", "text": "review mango and apple", "label": "produce"}
+{"id": "stable-000321", "text": "banana orchard", "label": "produce"}
+{"id": "stable-000322", "text": "compare banana with peach", "label": "produce"}
+{"id": "stable-000323", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-000324", "text": "compare apple with peach", "label": "produce"}
+{"id": "stable-000325", "text": "orchard: pear", "label": "produce"}
+{"id": "stable-000326", "text": "compare orchard with mango", "label": "produce"}
+{"id": "stable-000327", "text": "orchard: mango", "label": "produce"}
+{"id": "stable-000328", "text": "compare mango with orchard", "label": "produce"}
+{"id": "stable-000329", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-000330", "text": "pear peach", "label": "produce"}
+{"id": "stable-000331", "text": "mango: peach", "label": "produce"}
+{"id": "stable-000332", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-000333", "text": "banana: peach", "label": "produce"}
+{"id": "stable-000334", "text": "peach orchard", "label": "produce"}
+{"id": "stable-000335", "text": "compare pear with mango", "label": "produce"}
+{"id": "stable-000336", "text": "review orchard and pear", "label": "produce"}
+{"id": "stable-000337", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-000338", "text": "compare pear with orchard", "label": "produce"}
+{"id": "stable-000339", "text": "compare banana with mango", "label": "produce"}
+{"id": "stable-000340", "text": "pear banana", "label": "produce"}
+{"id": "stable-000341", "text": "pear: apple", "label": "produce"}
+{"id": "stable-000342", "text": "compare banana with orchard", "label": "produce"}
+{"id": "stable-000343", "text": "review orchard and banana", "label": "produce"}
+{"id": "stable-000344", "text": "mango pear", "label": "produce"}
+{"id": "stable-000345", "text": "review mango and orchard", "label": "produce"}
+{"id": "stable-000346", "text": "review peach and apple", "label": "produce"}
+{"id": "stable-000347", "text": "orchard banana", "label": "produce"}
+{"id": "stable-000348", "text": "review pear and peach", "label": "produce"}
+{"id": "stable-000349", "text": "compare peach with pear", "label": "produce"}
+{"id": "stable-000350", "text": "compare banana with orchard", "label": "produce"}
+{"id": "stable-000351", "text": "compare banana with pear", "label": "produce"}
+{"id": "stable-000352", "text": "compare peach with pear", "label": "produce"}
+{"id": "stable-000353", "text": "review orchard and banana", "label": "produce"}
+{"id": "stable-000354", "text": "mango: pear", "label": "produce"}
+{"id": "stable-000355", "text": "orchard mango", "label": "produce"}
+{"id": "stable-000356", "text": "mango: pear", "label": "produce"}
+{"id": "stable-000357", "text": "peach banana", "label": "produce"}
+{"id": "stable-000358", "text": "banana peach", "label": "produce"}
+{"id": "stable-000359", "text": "mango: peach", "label": "produce"}
+{"id": "stable-000360", "text": "peach: banana", "label": "produce"}
+{"id": "stable-000361", "text": "banana mango", "label": "produce"}
+{"id": "stable-000362", "text": "banana: apple", "label": "produce"}
+{"id": "stable-000363", "text": "compare peach with banana", "label": "produce"}
+{"id": "stable-000364", "text": "peach mango", "label": "produce"}
+{"id": "stable-000365", "text": "compare pear with banana", "label": "produce"}
+{"id": "stable-000366", "text": "mango pear", "label": "produce"}
+{"id": "stable-000367", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-000368", "text": "compare mango with orchard", "label": "produce"}
+{"id": "stable-000369", "text": "review mango and orchard", "label": "produce"}
+{"id": "stable-000370", "text": "pear: banana", "label": "produce"}
+{"id": "stable-000371", "text": "apple peach", "label": "produce"}
+{"id": "stable-000372", "text": "apple pear", "label": "produce"}
+{"id": "stable-000373", "text": "compare apple with orchard", "label": "produce"}
+{"id": "stable-000374", "text": "orchard: pear", "label": "produce"}
+{"id": "stable-000375", "text": "mango pear", "label": "produce"}
+{"id": "stable-000376", "text": "pear: apple", "label": "produce"}
+{"id": "stable-000377", "text": "review pear and orchard", "label": "produce"}
+{"id": "stable-000378", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-000379", "text": "review peach and apple", "label": "produce"}
+{"id": "stable-000380", "text": "banana: mango", "label": "produce"}
+{"id": "stable-000381", "text": "compare pear with peach", "label": "produce"}
+{"id": "stable-000382", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-000383", "text": "pear orchard", "label": "produce"}
+{"id": "stable-000384", "text": "orchard: apple", "label": "produce"}
+{"id": "stable-000385", "text": "compare peach with orchard", "label": "produce"}
+{"id": "stable-000386", "text": "compare pear with banana", "label": "produce"}
+{"id": "stable-000387", "text": "compare pear with orchard", "label": "produce"}
+{"id": "stable-000388", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-000389", "text": "orchard pear", "label": "produce"}
+{"id": "stable-000390", "text": "compare pear with orchard", "label": "produce"}
+{"id": "stable-000391", "text": "banana peach", "label": "produce"}
+{"id": "stable-000392", "text": "pear peach", "label": "produce"}
+{"id": "stable-000393", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-000394", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-000395", "text": "banana: apple", "label": "produce"}
+{"id": "stable-000396", "text": "pear peach", "label": "produce"}
+{"id": "stable-000397", "text": "banana: orchard", "label": "produce"}
+{"id": "stable-000398", "text": "review peach and pear", "label": "produce"}
+{"id": "stable-000399", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-000400", "text": "review mango and apple", "label": "produce"}
+{"id": "stable-000401", "text": "peach orchard", "label": "produce"}
+{"id": "stable-000402", "text": "review orchard and pear", "label": "produce"}
+{"id": "stable-000403", "text": "compare orchard with pear", "label": "produce"}
+{"id": "stable-000404", "text": "apple mango", "label": "produce"}
+{"id": "stable-000405", "text": "compare peach with banana", "label": "produce"}
+{"id": "stable-000406", "text": "mango pear", "label": "produce"}
+{"id": "stable-000407", "text": "review pear and orchard", "label": "produce"}
+{"id": "stable-000408", "text": "banana pear", "label": "produce"}
+{"id": "stable-000409", "text": "compare banana with orchard", "label": "produce"}
+{"id": "stable-000410", "text": "pear: mango", "label": "produce"}
+{"id": "stable-000411", "text": "peach banana", "label": "produce"}
+{"id": "stable-000412", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-000413", "text": "orchard peach", "label": "produce"}
+{"id": "stable-000414", "text": "compare banana with pear", "label": "produce"}
+{"id": "stable-000415", "text": "review pear and apple", "label": "produce"}
+{"id": "stable-000416", "text": "banana peach", "label": "produce"}
+{"id": "stable-000417", "text": "review banana and mango", "label": "produce"}
+{"id": "stable-000418", "text": "banana: pear", "label": "produce"}
+{"id": "stable-000419", "text": "pear: apple", "label": "produce"}
+{"id": "stable-000420", "text": "banana pear", "label": "produce"}
+{"id": "stable-000421", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-000422", "text": "banana pear", "label": "produce"}
+{"id": "stable-000423", "text": "orchard: apple", "label": "produce"}
+{"id": "stable-000424", "text": "banana peach", "label": "produce"}
+{"id": "stable-000425", "text": "pear: peach", "label": "produce"}
+{"id": "stable-000426", "text": "compare peach with banana", "label": "produce"}
+{"id": "stable-000427", "text": "apple peach", "label": "produce"}
+{"id": "stable-000428", "text": "compare banana with peach", "label": "produce"}
+{"id": "stable-000429", "text": "pear: banana", "label": "produce"}
+{"id": "stable-000430", "text": "review orchard and pear", "label": "produce"}
+{"id": "stable-000431", "text": "compare pear with mango", "label": "produce"}
+{"id": "stable-000432", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-000433", "text": "compare mango with orchard", "label": "produce"}
+{"id": "stable-000434", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-000435", "text": "review orchard and apple", "label": "produce"}
+{"id": "stable-000436", "text": "orchard: peach", "label": "produce"}
+{"id": "stable-000437", "text": "compare apple with mango", "label": "produce"}
+{"id": "stable-000438", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-000439", "text": "pear: apple", "label": "produce"}
+{"id": "stable-000440", "text": "peach orchard", "label": "produce"}
+{"id": "stable-000441", "text": "peach: apple", "label": "produce"}
+{"id": "stable-000442", "text": "compare pear with peach", "label": "produce"}
+{"id": "stable-000443", "text": "banana: mango", "label": "produce"}
+{"id": "stable-000444", "text": "peach: mango", "label": "produce"}
+{"id": "stable-000445", "text": "apple mango", "label": "produce"}
+{"id": "stable-000446", "text": "pear: peach", "label": "produce"}
+{"id": "stable-000447", "text": "review pear and orchard", "label": "produce"}
+{"id": "stable-000448", "text": "orchard peach", "label": "produce"}
+{"id": "stable-000449", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-000450", "text": "review peach and apple", "label": "produce"}
+{"id": "stable-000451", "text": "orchard: apple", "label": "produce"}
+{"id": "stable-000452", "text": "compare orchard with pear", "label": "produce"}
+{"id": "stable-000453", "text": "orchard pear", "label": "produce"}
+{"id": "stable-000454", "text": "compare pear with orchard", "label": "produce"}
+{"id": "stable-000455", "text": "orchard pear", "label": "produce"}
+{"id": "stable-000456", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-000457", "text": "compare apple with peach", "label": "produce"}
+{"id": "stable-000458", "text": "apple orchard", "label": "produce"}
+{"id": "stable-000459", "text": "compare banana with mango", "label": "produce"}
+{"id": "stable-000460", "text": "compare banana with peach", "label": "produce"}
+{"id": "stable-000461", "text": "orchard peach", "label": "produce"}
+{"id": "stable-000462", "text": "compare banana with orchard", "label": "produce"}
+{"id": "stable-000463", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-000464", "text": "pear: peach", "label": "produce"}
+{"id": "stable-000465", "text": "review peach and apple", "label": "produce"}
+{"id": "stable-000466", "text": "orchard: pear", "label": "produce"}
+{"id": "stable-000467", "text": "compare pear with banana", "label": "produce"}
+{"id": "stable-000468", "text": "peach: pear", "label": "produce"}
+{"id": "stable-000469", "text": "compare pear with mango", "label": "produce"}
+{"id": "stable-000470", "text": "review pear and peach", "label": "produce"}
+{"id": "stable-000471", "text": "pear mango", "label": "produce"}
+{"id": "stable-000472", "text": "compare pear with peach", "label": "produce"}
+{"id": "stable-000473", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-000474", "text": "review pear and apple", "label": "produce"}
+{"id": "stable-000475", "text": "review mango and banana", "label": "produce"}
+{"id": "stable-000476", "text": "mango: apple", "label": "produce"}
+{"id": "stable-000477", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-000478", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-000479", "text": "banana: peach", "label": "produce"}
+{"id": "stable-000480", "text": "pear orchard", "label": "produce"}
+{"id": "stable-000481", "text": "orchard banana", "label": "produce"}
+{"id": "stable-000482", "text": "review peach and banana", "label": "produce"}
+{"id": "stable-000483", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-000484", "text": "apple mango", "label": "produce"}
+{"id": "stable-000485", "text": "compare pear with orchard", "label": "produce"}
+{"id": "stable-000486", "text": "banana peach", "label": "produce"}
+{"id": "stable-000487", "text": "banana: pear", "label": "produce"}
+{"id": "stable-000488", "text": "mango: banana", "label": "produce"}
+{"id": "stable-000489", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-000490", "text": "apple pear", "label": "produce"}
+{"id": "stable-000491", "text": "review orchard and banana", "label": "produce"}
+{"id": "stable-000492", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-000493", "text": "pear orchard", "label": "produce"}
+{"id": "stable-000494", "text": "pear orchard", "label": "produce"}
+{"id": "stable-000495", "text": "compare mango with peach", "label": "produce"}
+{"id": "stable-000496", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-000497", "text": "review banana and pear", "label": "produce"}
+{"id": "stable-000498", "text": "banana: peach", "label": "produce"}
+{"id": "stable-000499", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-000500", "text": "mango: banana", "label": "produce"}
+{"id": "stable-000501", "text": "review orchard and apple", "label": "produce"}
+{"id": "stable-000502", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-000503", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-000504", "text": "compare mango with peach", "label": "produce"}
+{"id": "stable-000505", "text": "banana peach", "label": "produce"}
+{"id": "stable-000506", "text": "peach: orchard", "label": "produce"}
+{"id": "stable-000507", "text": "mango peach", "label": "produce"}
+{"id": "stable-000508", "text": "mango: apple", "label": "produce"}
+{"id": "stable-000509", "text": "mango orchard", "label": "produce"}
+{"id": "stable-000510", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-000511", "text": "compare banana with peach", "label": "produce"}
+{"id": "stable-000512", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-000513", "text": "compare apple with mango", "label": "produce"}
+{"id": "stable-000514", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-000515", "text": "compare mango with orchard", "label": "produce"}
+{"id": "stable-000516", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-000517", "text": "peach: banana", "label": "produce"}
+{"id": "stable-000518", "text": "compare apple with mango", "label": "produce"}
+{"id": "stable-000519", "text": "orchard mango", "label": "produce"}
+{"id": "stable-000520", "text": "mango orchard", "label": "produce"}
+{"id": "stable-000521", "text": "review mango and banana", "label": "produce"}
+{"id": "stable-000522", "text": "orchard banana", "label": "produce"}
+{"id": "stable-000523", "text": "pear: banana", "label": "produce"}
+{"id": "stable-000524", "text": "review pear and orchard", "label": "produce"}
+{"id": "stable-000525", "text": "banana: orchard", "label": "produce"}
+{"id": "stable-000526", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-000527", "text": "peach: apple", "label": "produce"}
+{"id": "stable-000528", "text": "compare peach with pear", "label": "produce"}
+{"id": "stable-000529", "text": "compare banana with pear", "label": "produce"}
+{"id": "stable-000530", "text": "review orchard and banana", "label": "produce"}
+{"id": "stable-000531", "text": "compare peach with mango", "label": "produce"}
+{"id": "stable-000532", "text": "banana: orchard", "label": "produce"}
+{"id": "stable-000533", "text": "compare banana with pear", "label": "produce"}
+{"id": "stable-000534", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-000535", "text": "mango pear", "label": "produce"}
+{"id": "stable-000536", "text": "review banana and mango", "label": "produce"}
+{"id": "stable-000537", "text": "banana: peach", "label": "produce"}
+{"id": "stable-000538", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-000539", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-000540", "text": "banana: peach", "label": "produce"}
+{"id": "stable-000541", "text": "orchard: peach", "label": "produce"}
+{"id": "stable-000542", "text": "compare pear with orchard", "label": "produce"}
+{"id": "stable-000543", "text": "compare peach with mango", "label": "produce"}
+{"id": "stable-000544", "text": "compare pear with banana", "label": "produce"}
+{"id": "stable-000545", "text": "mango banana", "label": "produce"}
+{"id": "stable-000546", "text": "review peach and pear", "label": "produce"}
+{"id": "stable-000547", "text": "review banana and pear", "label": "produce"}
+{"id": "stable-000548", "text": "compare peach with pear", "label": "produce"}
+{"id": "stable-000549", "text": "orchard: apple", "label": "produce"}
+{"id": "stable-000550", "text": "compare banana with orchard", "label": "produce"}
+{"id": "stable-000551", "text": "banana mango", "label": "produce"}
+{"id": "stable-000552", "text": "review orchard and mango", "label": "produce"}
+{"id": "stable-000553", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-000554", "text": "compare pear with mango", "label": "produce"}
+{"id": "stable-000555", "text": "compare apple with mango", "label": "produce"}
+{"id": "stable-000556", "text": "orchard: mango", "label": "produce"}
+{"id": "stable-000557", "text": "compare apple with pear", "label": "produce"}
+{"id": "stable-000558", "text": "review mango and banana", "label": "produce"}
+{"id": "stable-000559", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-000560", "text": "pear orchard", "label": "produce"}
+{"id": "stable-000561", "text": "review peach and pear", "label": "produce"}
+{"id": "stable-000562", "text": "banana pear", "label": "produce"}
+{"id": "stable-000563", "text": "compare mango with orchard", "label": "produce"}
+{"id": "stable-000564", "text": "apple peach", "label": "produce"}
+{"id": "stable-000565", "text": "compare banana with mango", "label": "produce"}
+{"id": "stable-000566", "text": "pear mango", "label": "produce"}
+{"id": "stable-000567", "text": "compare banana with orchard", "label": "produce"}
+{"id": "stable-000568", "text": "mango: pear", "label": "produce"}
+{"id": "stable-000569", "text": "mango: apple", "label": "produce"}
+{"id": "stable-000570", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-000571", "text": "review pear and apple", "label": "produce"}
+{"id": "stable-000572", "text": "peach: orchard", "label": "produce"}
+{"id": "stable-000573", "text": "peach banana", "label": "produce"}
+{"id": "stable-000574", "text": "compare apple with pear", "label": "produce"}
+{"id": "stable-000575", "text": "compare banana with mango", "label": "produce"}
+{"id": "stable-000576", "text": "compare pear with mango", "label": "produce"}
+{"id": "stable-000577", "text": "compare peach with banana", "label": "produce"}
+{"id": "stable-000578", "text": "compare peach with banana", "label": "produce"}
+{"id": "stable-000579", "text": "mango pear", "label": "produce"}
+{"id": "stable-000580", "text": "review pear and apple", "label": "produce"}
+{"id": "stable-000581", "text": "peach pear", "label": "produce"}
+{"id": "stable-000582", "text": "pear: mango", "label": "produce"}
+{"id": "stable-000583", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-000584", "text": "apple orchard", "label": "produce"}
+{"id": "stable-000585", "text": "mango: pear", "label": "produce"}
+{"id": "stable-000586", "text": "compare peach with mango", "label": "produce"}
+{"id": "stable-000587", "text": "review banana and mango", "label": "produce"}
+{"id": "stable-000588", "text": "banana: apple", "label": "produce"}
+{"id": "stable-000589", "text": "review peach and apple", "label": "produce"}
+{"id": "stable-000590", "text": "compare peach with pear", "label": "produce"}
+{"id": "stable-000591", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-000592", "text": "review banana and peach", "label": "produce"}
+{"id": "stable-000593", "text": "mango: pear", "label": "produce"}
+{"id": "stable-000594", "text": "peach: orchard", "label": "produce"}
+{"id": "stable-000595", "text": "review pear and peach", "label": "produce"}
+{"id": "stable-000596", "text": "review orchard and pear", "label": "produce"}
+{"id": "stable-000597", "text": "compare apple with pear", "label": "produce"}
+{"id": "stable-000598", "text": "compare pear with orchard", "label": "produce"}
+{"id": "stable-000599", "text": "banana: orchard", "label": "produce"}
+{"id": "stable-000600", "text": "review pear and apple", "label": "produce"}
+{"id": "stable-000601", "text": "orchard banana", "label": "produce"}
+{"id": "stable-000602", "text": "banana: peach", "label": "produce"}
+{"id": "stable-000603", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-000604", "text": "review banana and pear", "label": "produce"}
+{"id": "stable-000605", "text": "compare apple with orchard", "label": "produce"}
+{"id": "stable-000606", "text": "compare orchard with peach", "label": "produce"}
+{"id": "stable-000607", "text": "mango: orchard", "label": "produce"}
+{"id": "stable-000608", "text": "review mango and apple", "label": "produce"}
+{"id": "stable-000609", "text": "pear banana", "label": "produce"}
+{"id": "stable-000610", "text": "peach: orchard", "label": "produce"}
+{"id": "stable-000611", "text": "mango: apple", "label": "produce"}
+{"id": "stable-000612", "text": "compare banana with orchard", "label": "produce"}
+{"id": "stable-000613", "text": "peach banana", "label": "produce"}
+{"id": "stable-000614", "text": "peach mango", "label": "produce"}
+{"id": "stable-000615", "text": "banana: mango", "label": "produce"}
+{"id": "stable-000616", "text": "banana: peach", "label": "produce"}
+{"id": "stable-000617", "text": "compare peach with mango", "label": "produce"}
+{"id": "stable-000618", "text": "pear mango", "label": "produce"}
+{"id": "stable-000619", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-000620", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-000621", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-000622", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-000623", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-000624", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-000625", "text": "banana pear", "label": "produce"}
+{"id": "stable-000626", "text": "review mango and orchard", "label": "produce"}
+{"id": "stable-000627", "text": "apple orchard", "label": "produce"}
+{"id": "stable-000628", "text": "peach: pear", "label": "produce"}
+{"id": "stable-000629", "text": "orchard peach", "label": "produce"}
+{"id": "stable-000630", "text": "review orchard and pear", "label": "produce"}
+{"id": "stable-000631", "text": "mango: pear", "label": "produce"}
+{"id": "stable-000632", "text": "review banana and mango", "label": "produce"}
+{"id": "stable-000633", "text": "compare pear with banana", "label": "produce"}
+{"id": "stable-000634", "text": "compare orchard with banana", "label": "produce"}
+{"id": "stable-000635", "text": "review peach and banana", "label": "produce"}
+{"id": "stable-000636", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-000637", "text": "banana pear", "label": "produce"}
+{"id": "stable-000638", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-000639", "text": "compare peach with orchard", "label": "produce"}
+{"id": "stable-000640", "text": "peach orchard", "label": "produce"}
+{"id": "stable-000641", "text": "review mango and orchard", "label": "produce"}
+{"id": "stable-000642", "text": "mango: pear", "label": "produce"}
+{"id": "stable-000643", "text": "compare banana with peach", "label": "produce"}
+{"id": "stable-000644", "text": "mango: orchard", "label": "produce"}
+{"id": "stable-000645", "text": "orchard pear", "label": "produce"}
+{"id": "stable-000646", "text": "peach banana", "label": "produce"}
+{"id": "stable-000647", "text": "banana pear", "label": "produce"}
+{"id": "stable-000648", "text": "peach pear", "label": "produce"}
+{"id": "stable-000649", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-000650", "text": "compare banana with pear", "label": "produce"}
+{"id": "stable-000651", "text": "review orchard and banana", "label": "produce"}
+{"id": "stable-000652", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-000653", "text": "orchard: pear", "label": "produce"}
+{"id": "stable-000654", "text": "compare apple with mango", "label": "produce"}
+{"id": "stable-000655", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-000656", "text": "orchard: apple", "label": "produce"}
+{"id": "stable-000657", "text": "peach: banana", "label": "produce"}
+{"id": "stable-000658", "text": "peach orchard", "label": "produce"}
+{"id": "stable-000659", "text": "pear: peach", "label": "produce"}
+{"id": "stable-000660", "text": "peach orchard", "label": "produce"}
+{"id": "stable-000661", "text": "peach: mango", "label": "produce"}
+{"id": "stable-000662", "text": "compare mango with peach", "label": "produce"}
+{"id": "stable-000663", "text": "peach: banana", "label": "produce"}
+{"id": "stable-000664", "text": "compare pear with banana", "label": "produce"}
+{"id": "stable-000665", "text": "compare apple with mango", "label": "produce"}
+{"id": "stable-000666", "text": "review orchard and mango", "label": "produce"}
+{"id": "stable-000667", "text": "compare apple with orchard", "label": "produce"}
+{"id": "stable-000668", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-000669", "text": "pear: apple", "label": "produce"}
+{"id": "stable-000670", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-000671", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-000672", "text": "peach mango", "label": "produce"}
+{"id": "stable-000673", "text": "review peach and apple", "label": "produce"}
+{"id": "stable-000674", "text": "peach: apple", "label": "produce"}
+{"id": "stable-000675", "text": "compare mango with peach", "label": "produce"}
+{"id": "stable-000676", "text": "mango banana", "label": "produce"}
+{"id": "stable-000677", "text": "pear: mango", "label": "produce"}
+{"id": "stable-000678", "text": "review peach and banana", "label": "produce"}
+{"id": "stable-000679", "text": "banana mango", "label": "produce"}
+{"id": "stable-000680", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-000681", "text": "compare banana with peach", "label": "produce"}
+{"id": "stable-000682", "text": "review mango and banana", "label": "produce"}
+{"id": "stable-000683", "text": "compare mango with peach", "label": "produce"}
+{"id": "stable-000684", "text": "pear banana", "label": "produce"}
+{"id": "stable-000685", "text": "banana pear", "label": "produce"}
+{"id": "stable-000686", "text": "review banana and pear", "label": "produce"}
+{"id": "stable-000687", "text": "review pear and peach", "label": "produce"}
+{"id": "stable-000688", "text": "compare apple with orchard", "label": "produce"}
+{"id": "stable-000689", "text": "orchard mango", "label": "produce"}
+{"id": "stable-000690", "text": "compare apple with orchard", "label": "produce"}
+{"id": "stable-000691", "text": "pear banana", "label": "produce"}
+{"id": "stable-000692", "text": "review orchard and apple", "label": "produce"}
+{"id": "stable-000693", "text": "compare mango with orchard", "label": "produce"}
+{"id": "stable-000694", "text": "compare orchard with pear", "label": "produce"}
+{"id": "stable-000695", "text": "review orchard and apple", "label": "produce"}
+{"id": "stable-000696", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-000697", "text": "banana pear", "label": "produce"}
+{"id": "stable-000698", "text": "review peach and pear", "label": "produce"}
+{"id": "stable-000699", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-000700", "text": "mango peach", "label": "produce"}
+{"id": "stable-000701", "text": "review banana and apple", "label": "produce"}
+{"id": "stable-000702", "text": "banana: mango", "label": "produce"}
+{"id": "stable-000703", "text": "review pear and apple", "label": "produce"}
+{"id": "stable-000704", "text": "pear mango", "label": "produce"}
+{"id": "stable-000705", "text": "pear peach", "label": "produce"}
+{"id": "stable-000706", "text": "mango: pear", "label": "produce"}
+{"id": "stable-000707", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-000708", "text": "pear banana", "label": "produce"}
+{"id": "stable-000709", "text": "orchard mango", "label": "produce"}
+{"id": "stable-000710", "text": "compare mango with orchard", "label": "produce"}
+{"id": "stable-000711", "text": "review peach and pear", "label": "produce"}
+{"id": "stable-000712", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-000713", "text": "peach pear", "label": "produce"}
+{"id": "stable-000714", "text": "apple pear", "label": "produce"}
+{"id": "stable-000715", "text": "banana orchard", "label": "produce"}
+{"id": "stable-000716", "text": "mango: peach", "label": "produce"}
+{"id": "stable-000717", "text": "compare apple with orchard", "label": "produce"}
+{"id": "stable-000718", "text": "pear: mango", "label": "produce"}
+{"id": "stable-000719", "text": "compare orchard with banana", "label": "produce"}
+{"id": "stable-000720", "text": "compare apple with orchard", "label": "produce"}
+{"id": "stable-000721", "text": "mango banana", "label": "produce"}
+{"id": "stable-000722", "text": "compare pear with mango", "label": "produce"}
+{"id": "stable-000723", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-000724", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-000725", "text": "review mango and apple", "label": "produce"}
+{"id": "stable-000726", "text": "peach: orchard", "label": "produce"}
+{"id": "stable-000727", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-000728", "text": "peach mango", "label": "produce"}
+{"id": "stable-000729", "text": "banana: peach", "label": "produce"}
+{"id": "stable-000730", "text": "peach: pear", "label": "produce"}
+{"id": "stable-000731", "text": "pear peach", "label": "produce"}
+{"id": "stable-000732", "text": "banana orchard", "label": "produce"}
+{"id": "stable-000733", "text": "compare apple with mango", "label": "produce"}
+{"id": "stable-000734", "text": "peach: apple", "label": "produce"}
+{"id": "stable-000735", "text": "peach: banana", "label": "produce"}
+{"id": "stable-000736", "text": "orchard: apple", "label": "produce"}
+{"id": "stable-000737", "text": "mango: orchard", "label": "produce"}
+{"id": "stable-000738", "text": "mango: banana", "label": "produce"}
+{"id": "stable-000739", "text": "mango: peach", "label": "produce"}
+{"id": "stable-000740", "text": "compare banana with mango", "label": "produce"}
+{"id": "stable-000741", "text": "apple banana", "label": "produce"}
+{"id": "stable-000742", "text": "review mango and apple", "label": "produce"}
+{"id": "stable-000743", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-000744", "text": "mango pear", "label": "produce"}
+{"id": "stable-000745", "text": "compare apple with orchard", "label": "produce"}
+{"id": "stable-000746", "text": "mango: banana", "label": "produce"}
+{"id": "stable-000747", "text": "mango orchard", "label": "produce"}
+{"id": "stable-000748", "text": "compare banana with peach", "label": "produce"}
+{"id": "stable-000749", "text": "compare peach with mango", "label": "produce"}
+{"id": "stable-000750", "text": "review pear and banana", "label": "produce"}
+{"id": "stable-000751", "text": "review orchard and pear", "label": "produce"}
+{"id": "stable-000752", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-000753", "text": "orchard: apple", "label": "produce"}
+{"id": "stable-000754", "text": "review banana and peach", "label": "produce"}
+{"id": "stable-000755", "text": "mango: orchard", "label": "produce"}
+{"id": "stable-000756", "text": "orchard: peach", "label": "produce"}
+{"id": "stable-000757", "text": "pear: apple", "label": "produce"}
+{"id": "stable-000758", "text": "banana: apple", "label": "produce"}
+{"id": "stable-000759", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-000760", "text": "review mango and banana", "label": "produce"}
+{"id": "stable-000761", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-000762", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-000763", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-000764", "text": "mango: orchard", "label": "produce"}
+{"id": "stable-000765", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-000766", "text": "apple pear", "label": "produce"}
+{"id": "stable-000767", "text": "review orchard and mango", "label": "produce"}
+{"id": "stable-000768", "text": "review peach and apple", "label": "produce"}
+{"id": "stable-000769", "text": "pear: banana", "label": "produce"}
+{"id": "stable-000770", "text": "review orchard and apple", "label": "produce"}
+{"id": "stable-000771", "text": "pear: mango", "label": "produce"}
+{"id": "stable-000772", "text": "mango: peach", "label": "produce"}
+{"id": "stable-000773", "text": "compare banana with orchard", "label": "produce"}
+{"id": "stable-000774", "text": "pear: apple", "label": "produce"}
+{"id": "stable-000775", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-000776", "text": "compare banana with orchard", "label": "produce"}
+{"id": "stable-000777", "text": "mango: apple", "label": "produce"}
+{"id": "stable-000778", "text": "orchard banana", "label": "produce"}
+{"id": "stable-000779", "text": "peach banana", "label": "produce"}
+{"id": "stable-000780", "text": "review pear and banana", "label": "produce"}
+{"id": "stable-000781", "text": "pear: mango", "label": "produce"}
+{"id": "stable-000782", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-000783", "text": "pear mango", "label": "produce"}
+{"id": "stable-000784", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-000785", "text": "orchard: peach", "label": "produce"}
+{"id": "stable-000786", "text": "compare apple with peach", "label": "produce"}
+{"id": "stable-000787", "text": "apple banana", "label": "produce"}
+{"id": "stable-000788", "text": "pear: apple", "label": "produce"}
+{"id": "stable-000789", "text": "compare mango with orchard", "label": "produce"}
+{"id": "stable-000790", "text": "banana mango", "label": "produce"}
+{"id": "stable-000791", "text": "compare pear with peach", "label": "produce"}
+{"id": "stable-000792", "text": "apple peach", "label": "produce"}
+{"id": "stable-000793", "text": "compare pear with banana", "label": "produce"}
+{"id": "stable-000794", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-000795", "text": "compare apple with mango", "label": "produce"}
+{"id": "stable-000796", "text": "compare banana with mango", "label": "produce"}
+{"id": "stable-000797", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-000798", "text": "review mango and apple", "label": "produce"}
+{"id": "stable-000799", "text": "pear mango", "label": "produce"}
+{"id": "stable-000800", "text": "peach: pear", "label": "produce"}
+{"id": "stable-000801", "text": "compare apple with peach", "label": "produce"}
+{"id": "stable-000802", "text": "banana: pear", "label": "produce"}
+{"id": "stable-000803", "text": "orchard: peach", "label": "produce"}
+{"id": "stable-000804", "text": "apple mango", "label": "produce"}
+{"id": "stable-000805", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-000806", "text": "compare orchard with banana", "label": "produce"}
+{"id": "stable-000807", "text": "compare orchard with peach", "label": "produce"}
+{"id": "stable-000808", "text": "orchard banana", "label": "produce"}
+{"id": "stable-000809", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-000810", "text": "review peach and apple", "label": "produce"}
+{"id": "stable-000811", "text": "compare apple with orchard", "label": "produce"}
+{"id": "stable-000812", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-000813", "text": "orchard pear", "label": "produce"}
+{"id": "stable-000814", "text": "peach: mango", "label": "produce"}
+{"id": "stable-000815", "text": "pear peach", "label": "produce"}
+{"id": "stable-000816", "text": "review peach and apple", "label": "produce"}
+{"id": "stable-000817", "text": "banana mango", "label": "produce"}
+{"id": "stable-000818", "text": "orchard: pear", "label": "produce"}
+{"id": "stable-000819", "text": "compare peach with orchard", "label": "produce"}
+{"id": "stable-000820", "text": "review banana and mango", "label": "produce"}
+{"id": "stable-000821", "text": "peach: apple", "label": "produce"}
+{"id": "stable-000822", "text": "mango: banana", "label": "produce"}
+{"id": "stable-000823", "text": "mango: pear", "label": "produce"}
+{"id": "stable-000824", "text": "pear orchard", "label": "produce"}
+{"id": "stable-000825", "text": "compare banana with orchard", "label": "produce"}
+{"id": "stable-000826", "text": "pear orchard", "label": "produce"}
+{"id": "stable-000827", "text": "compare banana with peach", "label": "produce"}
+{"id": "stable-000828", "text": "review pear and peach", "label": "produce"}
+{"id": "stable-000829", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-000830", "text": "review mango and apple", "label": "produce"}
+{"id": "stable-000831", "text": "apple banana", "label": "produce"}
+{"id": "stable-000832", "text": "compare pear with banana", "label": "produce"}
+{"id": "stable-000833", "text": "orchard peach", "label": "produce"}
+{"id": "stable-000834", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-000835", "text": "peach: banana", "label": "produce"}
+{"id": "stable-000836", "text": "banana: pear", "label": "produce"}
+{"id": "stable-000837", "text": "apple pear", "label": "produce"}
+{"id": "stable-000838", "text": "review orchard and banana", "label": "produce"}
+{"id": "stable-000839", "text": "banana pear", "label": "produce"}
+{"id": "stable-000840", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-000841", "text": "mango: orchard", "label": "produce"}
+{"id": "stable-000842", "text": "peach: pear", "label": "produce"}
+{"id": "stable-000843", "text": "pear: peach", "label": "produce"}
+{"id": "stable-000844", "text": "orchard peach", "label": "produce"}
+{"id": "stable-000845", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-000846", "text": "mango: pear", "label": "produce"}
+{"id": "stable-000847", "text": "orchard: pear", "label": "produce"}
+{"id": "stable-000848", "text": "review banana and apple", "label": "produce"}
+{"id": "stable-000849", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-000850", "text": "peach: mango", "label": "produce"}
+{"id": "stable-000851", "text": "peach orchard", "label": "produce"}
+{"id": "stable-000852", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-000853", "text": "peach: orchard", "label": "produce"}
+{"id": "stable-000854", "text": "review pear and orchard", "label": "produce"}
+{"id": "stable-000855", "text": "mango: pear", "label": "produce"}
+{"id": "stable-000856", "text": "banana: orchard", "label": "produce"}
+{"id": "stable-000857", "text": "banana: mango", "label": "produce"}
+{"id": "stable-000858", "text": "pear: peach", "label": "produce"}
+{"id": "stable-000859", "text": "peach mango", "label": "produce"}
+{"id": "stable-000860", "text": "compare peach with banana", "label": "produce"}
+{"id": "stable-000861", "text": "review pear and orchard", "label": "produce"}
+{"id": "stable-000862", "text": "compare banana with orchard", "label": "produce"}
+{"id": "stable-000863", "text": "review pear and banana", "label": "produce"}
+{"id": "stable-000864", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-000865", "text": "mango: apple", "label": "produce"}
+{"id": "stable-000866", "text": "review orchard and banana", "label": "produce"}
+{"id": "stable-000867", "text": "compare apple with mango", "label": "produce"}
+{"id": "stable-000868", "text": "compare peach with orchard", "label": "produce"}
+{"id": "stable-000869", "text": "review mango and apple", "label": "produce"}
+{"id": "stable-000870", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-000871", "text": "review orchard and mango", "label": "produce"}
+{"id": "stable-000872", "text": "banana pear", "label": "produce"}
+{"id": "stable-000873", "text": "apple pear", "label": "produce"}
+{"id": "stable-000874", "text": "orchard: pear", "label": "produce"}
+{"id": "stable-000875", "text": "compare peach with banana", "label": "produce"}
+{"id": "stable-000876", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-000877", "text": "review banana and mango", "label": "produce"}
+{"id": "stable-000878", "text": "review mango and banana", "label": "produce"}
+{"id": "stable-000879", "text": "mango pear", "label": "produce"}
+{"id": "stable-000880", "text": "peach pear", "label": "produce"}
+{"id": "stable-000881", "text": "orchard mango", "label": "produce"}
+{"id": "stable-000882", "text": "compare mango with orchard", "label": "produce"}
+{"id": "stable-000883", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-000884", "text": "banana mango", "label": "produce"}
+{"id": "stable-000885", "text": "review pear and orchard", "label": "produce"}
+{"id": "stable-000886", "text": "peach mango", "label": "produce"}
+{"id": "stable-000887", "text": "compare pear with mango", "label": "produce"}
+{"id": "stable-000888", "text": "review orchard and banana", "label": "produce"}
+{"id": "stable-000889", "text": "pear peach", "label": "produce"}
+{"id": "stable-000890", "text": "compare orchard with peach", "label": "produce"}
+{"id": "stable-000891", "text": "apple banana", "label": "produce"}
+{"id": "stable-000892", "text": "apple peach", "label": "produce"}
+{"id": "stable-000893", "text": "orchard mango", "label": "produce"}
+{"id": "stable-000894", "text": "banana: pear", "label": "produce"}
+{"id": "stable-000895", "text": "review peach and apple", "label": "produce"}
+{"id": "stable-000896", "text": "pear: mango", "label": "produce"}
+{"id": "stable-000897", "text": "apple mango", "label": "produce"}
+{"id": "stable-000898", "text": "review banana and mango", "label": "produce"}
+{"id": "stable-000899", "text": "orchard: pear", "label": "produce"}
+{"id": "stable-000900", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-000901", "text": "compare mango with peach", "label": "produce"}
+{"id": "stable-000902", "text": "compare pear with peach", "label": "produce"}
+{"id": "stable-000903", "text": "apple banana", "label": "produce"}
+{"id": "stable-000904", "text": "compare banana with mango", "label": "produce"}
+{"id": "stable-000905", "text": "compare apple with peach", "label": "produce"}
+{"id": "stable-000906", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-000907", "text": "compare apple with orchard", "label": "produce"}
+{"id": "stable-000908", "text": "mango: apple", "label": "produce"}
+{"id": "stable-000909", "text": "banana: mango", "label": "produce"}
+{"id": "stable-000910", "text": "review mango and orchard", "label": "produce"}
+{"id": "stable-000911", "text": "compare peach with pear", "label": "produce"}
+{"id": "stable-000912", "text": "review mango and apple", "label": "produce"}
+{"id": "stable-000913", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-000914", "text": "peach: mango", "label": "produce"}
+{"id": "stable-000915", "text": "compare pear with mango", "label": "produce"}
+{"id": "stable-000916", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-000917", "text": "compare apple with peach", "label": "produce"}
+{"id": "stable-000918", "text": "compare apple with pear", "label": "produce"}
+{"id": "stable-000919", "text": "mango orchard", "label": "produce"}
+{"id": "stable-000920", "text": "mango: orchard", "label": "produce"}
+{"id": "stable-000921", "text": "compare orchard with banana", "label": "produce"}
+{"id": "stable-000922", "text": "review orchard and pear", "label": "produce"}
+{"id": "stable-000923", "text": "compare peach with pear", "label": "produce"}
+{"id": "stable-000924", "text": "review peach and apple", "label": "produce"}
+{"id": "stable-000925", "text": "pear: mango", "label": "produce"}
+{"id": "stable-000926", "text": "orchard pear", "label": "produce"}
+{"id": "stable-000927", "text": "compare apple with peach", "label": "produce"}
+{"id": "stable-000928", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-000929", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-000930", "text": "pear mango", "label": "produce"}
+{"id": "stable-000931", "text": "compare orchard with mango", "label": "produce"}
+{"id": "stable-000932", "text": "peach banana", "label": "produce"}
+{"id": "stable-000933", "text": "compare orchard with mango", "label": "produce"}
+{"id": "stable-000934", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-000935", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-000936", "text": "peach: mango", "label": "produce"}
+{"id": "stable-000937", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-000938", "text": "peach: pear", "label": "produce"}
+{"id": "stable-000939", "text": "banana: apple", "label": "produce"}
+{"id": "stable-000940", "text": "review pear and orchard", "label": "produce"}
+{"id": "stable-000941", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-000942", "text": "review banana and pear", "label": "produce"}
+{"id": "stable-000943", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-000944", "text": "compare orchard with peach", "label": "produce"}
+{"id": "stable-000945", "text": "compare orchard with pear", "label": "produce"}
+{"id": "stable-000946", "text": "review orchard and apple", "label": "produce"}
+{"id": "stable-000947", "text": "review orchard and apple", "label": "produce"}
+{"id": "stable-000948", "text": "apple orchard", "label": "produce"}
+{"id": "stable-000949", "text": "pear banana", "label": "produce"}
+{"id": "stable-000950", "text": "review peach and apple", "label": "produce"}
+{"id": "stable-000951", "text": "peach: orchard", "label": "produce"}
+{"id": "stable-000952", "text": "peach: mango", "label": "produce"}
+{"id": "stable-000953", "text": "mango: apple", "label": "produce"}
+{"id": "stable-000954", "text": "peach: banana", "label": "produce"}
+{"id": "stable-000955", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-000956", "text": "apple peach", "label": "produce"}
+{"id": "stable-000957", "text": "banana orchard", "label": "produce"}
+{"id": "stable-000958", "text": "mango: peach", "label": "produce"}
+{"id": "stable-000959", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-000960", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-000961", "text": "mango banana", "label": "produce"}
+{"id": "stable-000962", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-000963", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-000964", "text": "review mango and orchard", "label": "produce"}
+{"id": "stable-000965", "text": "review orchard and apple", "label": "produce"}
+{"id": "stable-000966", "text": "pear: banana", "label": "produce"}
+{"id": "stable-000967", "text": "banana peach", "label": "produce"}
+{"id": "stable-000968", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-000969", "text": "mango pear", "label": "produce"}
+{"id": "stable-000970", "text": "pear: peach", "label": "produce"}
+{"id": "stable-000971", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-000972", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-000973", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-000974", "text": "review mango and orchard", "label": "produce"}
+{"id": "stable-000975", "text": "review peach and banana", "label": "produce"}
+{"id": "stable-000976", "text": "orchard peach", "label": "produce"}
+{"id": "stable-000977", "text": "mango: banana", "label": "produce"}
+{"id": "stable-000978", "text": "review orchard and apple", "label": "produce"}
+{"id": "stable-000979", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-000980", "text": "compare pear with peach", "label": "produce"}
+{"id": "stable-000981", "text": "apple pear", "label": "produce"}
+{"id": "stable-000982", "text": "orchard mango", "label": "produce"}
+{"id": "stable-000983", "text": "orchard mango", "label": "produce"}
+{"id": "stable-000984", "text": "mango: pear", "label": "produce"}
+{"id": "stable-000985", "text": "compare orchard with mango", "label": "produce"}
+{"id": "stable-000986", "text": "peach orchard", "label": "produce"}
+{"id": "stable-000987", "text": "review banana and peach", "label": "produce"}
+{"id": "stable-000988", "text": "review pear and peach", "label": "produce"}
+{"id": "stable-000989", "text": "pear orchard", "label": "produce"}
+{"id": "stable-000990", "text": "apple banana", "label": "produce"}
+{"id": "stable-000991", "text": "orchard peach", "label": "produce"}
+{"id": "stable-000992", "text": "banana: pear", "label": "produce"}
+{"id": "stable-000993", "text": "review peach and banana", "label": "produce"}
+{"id": "stable-000994", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-000995", "text": "apple mango", "label": "produce"}
+{"id": "stable-000996", "text": "orchard peach", "label": "produce"}
+{"id": "stable-000997", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-000998", "text": "peach: orchard", "label": "produce"}
+{"id": "stable-000999", "text": "apple orchard", "label": "produce"}
+{"id": "stable-001000", "text": "pear: banana", "label": "produce"}
+{"id": "stable-001001", "text": "review pear and orchard", "label": "produce"}
+{"id": "stable-001002", "text": "compare orchard with pear", "label": "produce"}
+{"id": "stable-001003", "text": "review mango and banana", "label": "produce"}
+{"id": "stable-001004", "text": "review pear and peach", "label": "produce"}
+{"id": "stable-001005", "text": "peach: pear", "label": "produce"}
+{"id": "stable-001006", "text": "review peach and pear", "label": "produce"}
+{"id": "stable-001007", "text": "review mango and orchard", "label": "produce"}
+{"id": "stable-001008", "text": "orchard banana", "label": "produce"}
+{"id": "stable-001009", "text": "mango orchard", "label": "produce"}
+{"id": "stable-001010", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-001011", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-001012", "text": "pear: banana", "label": "produce"}
+{"id": "stable-001013", "text": "banana peach", "label": "produce"}
+{"id": "stable-001014", "text": "review pear and peach", "label": "produce"}
+{"id": "stable-001015", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-001016", "text": "review banana and apple", "label": "produce"}
+{"id": "stable-001017", "text": "compare apple with pear", "label": "produce"}
+{"id": "stable-001018", "text": "review mango and banana", "label": "produce"}
+{"id": "stable-001019", "text": "banana: mango", "label": "produce"}
+{"id": "stable-001020", "text": "peach orchard", "label": "produce"}
+{"id": "stable-001021", "text": "pear: apple", "label": "produce"}
+{"id": "stable-001022", "text": "compare pear with banana", "label": "produce"}
+{"id": "stable-001023", "text": "compare pear with mango", "label": "produce"}
+{"id": "stable-001024", "text": "peach: banana", "label": "produce"}
+{"id": "stable-001025", "text": "peach orchard", "label": "produce"}
+{"id": "stable-001026", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-001027", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-001028", "text": "banana pear", "label": "produce"}
+{"id": "stable-001029", "text": "banana peach", "label": "produce"}
+{"id": "stable-001030", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-001031", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-001032", "text": "apple banana", "label": "produce"}
+{"id": "stable-001033", "text": "banana: apple", "label": "produce"}
+{"id": "stable-001034", "text": "banana peach", "label": "produce"}
+{"id": "stable-001035", "text": "compare pear with mango", "label": "produce"}
+{"id": "stable-001036", "text": "compare peach with banana", "label": "produce"}
+{"id": "stable-001037", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-001038", "text": "pear: apple", "label": "produce"}
+{"id": "stable-001039", "text": "compare peach with mango", "label": "produce"}
+{"id": "stable-001040", "text": "compare apple with mango", "label": "produce"}
+{"id": "stable-001041", "text": "apple mango", "label": "produce"}
+{"id": "stable-001042", "text": "review mango and apple", "label": "produce"}
+{"id": "stable-001043", "text": "compare orchard with mango", "label": "produce"}
+{"id": "stable-001044", "text": "orchard peach", "label": "produce"}
+{"id": "stable-001045", "text": "compare orchard with peach", "label": "produce"}
+{"id": "stable-001046", "text": "peach pear", "label": "produce"}
+{"id": "stable-001047", "text": "review banana and peach", "label": "produce"}
+{"id": "stable-001048", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-001049", "text": "apple banana", "label": "produce"}
+{"id": "stable-001050", "text": "compare orchard with mango", "label": "produce"}
+{"id": "stable-001051", "text": "banana pear", "label": "produce"}
+{"id": "stable-001052", "text": "peach: banana", "label": "produce"}
+{"id": "stable-001053", "text": "peach: pear", "label": "produce"}
+{"id": "stable-001054", "text": "compare peach with banana", "label": "produce"}
+{"id": "stable-001055", "text": "compare banana with pear", "label": "produce"}
+{"id": "stable-001056", "text": "compare pear with orchard", "label": "produce"}
+{"id": "stable-001057", "text": "compare banana with mango", "label": "produce"}
+{"id": "stable-001058", "text": "compare banana with mango", "label": "produce"}
+{"id": "stable-001059", "text": "apple mango", "label": "produce"}
+{"id": "stable-001060", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-001061", "text": "orchard: mango", "label": "produce"}
+{"id": "stable-001062", "text": "compare mango with orchard", "label": "produce"}
+{"id": "stable-001063", "text": "orchard pear", "label": "produce"}
+{"id": "stable-001064", "text": "review peach and banana", "label": "produce"}
+{"id": "stable-001065", "text": "review pear and apple", "label": "produce"}
+{"id": "stable-001066", "text": "banana: orchard", "label": "produce"}
+{"id": "stable-001067", "text": "banana mango", "label": "produce"}
+{"id": "stable-001068", "text": "compare pear with peach", "label": "produce"}
+{"id": "stable-001069", "text": "peach banana", "label": "produce"}
+{"id": "stable-001070", "text": "pear: mango", "label": "produce"}
+{"id": "stable-001071", "text": "review orchard and pear", "label": "produce"}
+{"id": "stable-001072", "text": "orchard: peach", "label": "produce"}
+{"id": "stable-001073", "text": "banana peach", "label": "produce"}
+{"id": "stable-001074", "text": "orchard pear", "label": "produce"}
+{"id": "stable-001075", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-001076", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-001077", "text": "pear peach", "label": "produce"}
+{"id": "stable-001078", "text": "compare peach with mango", "label": "produce"}
+{"id": "stable-001079", "text": "compare banana with orchard", "label": "produce"}
+{"id": "stable-001080", "text": "mango: pear", "label": "produce"}
+{"id": "stable-001081", "text": "pear: apple", "label": "produce"}
+{"id": "stable-001082", "text": "banana: mango", "label": "produce"}
+{"id": "stable-001083", "text": "review pear and apple", "label": "produce"}
+{"id": "stable-001084", "text": "review banana and peach", "label": "produce"}
+{"id": "stable-001085", "text": "review banana and pear", "label": "produce"}
+{"id": "stable-001086", "text": "apple pear", "label": "produce"}
+{"id": "stable-001087", "text": "compare mango with orchard", "label": "produce"}
+{"id": "stable-001088", "text": "orchard mango", "label": "produce"}
+{"id": "stable-001089", "text": "compare peach with pear", "label": "produce"}
+{"id": "stable-001090", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-001091", "text": "review banana and peach", "label": "produce"}
+{"id": "stable-001092", "text": "mango peach", "label": "produce"}
+{"id": "stable-001093", "text": "review pear and orchard", "label": "produce"}
+{"id": "stable-001094", "text": "compare peach with mango", "label": "produce"}
+{"id": "stable-001095", "text": "review mango and apple", "label": "produce"}
+{"id": "stable-001096", "text": "mango: peach", "label": "produce"}
+{"id": "stable-001097", "text": "compare banana with pear", "label": "produce"}
+{"id": "stable-001098", "text": "compare orchard with pear", "label": "produce"}
+{"id": "stable-001099", "text": "banana: peach", "label": "produce"}
+{"id": "stable-001100", "text": "review peach and pear", "label": "produce"}
+{"id": "stable-001101", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-001102", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-001103", "text": "review banana and apple", "label": "produce"}
+{"id": "stable-001104", "text": "compare apple with mango", "label": "produce"}
+{"id": "stable-001105", "text": "pear: banana", "label": "produce"}
+{"id": "stable-001106", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-001107", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-001108", "text": "peach: mango", "label": "produce"}
+{"id": "stable-001109", "text": "orchard: pear", "label": "produce"}
+{"id": "stable-001110", "text": "mango: pear", "label": "produce"}
+{"id": "stable-001111", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-001112", "text": "compare pear with orchard", "label": "produce"}
+{"id": "stable-001113", "text": "mango: peach", "label": "produce"}
+{"id": "stable-001114", "text": "banana: peach", "label": "produce"}
+{"id": "stable-001115", "text": "peach orchard", "label": "produce"}
+{"id": "stable-001116", "text": "banana: mango", "label": "produce"}
+{"id": "stable-001117", "text": "compare pear with orchard", "label": "produce"}
+{"id": "stable-001118", "text": "peach: pear", "label": "produce"}
+{"id": "stable-001119", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-001120", "text": "banana: mango", "label": "produce"}
+{"id": "stable-001121", "text": "apple banana", "label": "produce"}
+{"id": "stable-001122", "text": "compare mango with orchard", "label": "produce"}
+{"id": "stable-001123", "text": "compare apple with mango", "label": "produce"}
+{"id": "stable-001124", "text": "review mango and apple", "label": "produce"}
+{"id": "stable-001125", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-001126", "text": "review peach and pear", "label": "produce"}
+{"id": "stable-001127", "text": "banana: apple", "label": "produce"}
+{"id": "stable-001128", "text": "peach: pear", "label": "produce"}
+{"id": "stable-001129", "text": "review peach and apple", "label": "produce"}
+{"id": "stable-001130", "text": "compare orchard with peach", "label": "produce"}
+{"id": "stable-001131", "text": "compare orchard with pear", "label": "produce"}
+{"id": "stable-001132", "text": "compare orchard with banana", "label": "produce"}
+{"id": "stable-001133", "text": "review orchard and pear", "label": "produce"}
+{"id": "stable-001134", "text": "review mango and apple", "label": "produce"}
+{"id": "stable-001135", "text": "pear orchard", "label": "produce"}
+{"id": "stable-001136", "text": "compare peach with orchard", "label": "produce"}
+{"id": "stable-001137", "text": "banana: pear", "label": "produce"}
+{"id": "stable-001138", "text": "compare banana with peach", "label": "produce"}
+{"id": "stable-001139", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-001140", "text": "compare peach with banana", "label": "produce"}
+{"id": "stable-001141", "text": "pear: banana", "label": "produce"}
+{"id": "stable-001142", "text": "review banana and peach", "label": "produce"}
+{"id": "stable-001143", "text": "compare apple with pear", "label": "produce"}
+{"id": "stable-001144", "text": "compare orchard with peach", "label": "produce"}
+{"id": "stable-001145", "text": "apple pear", "label": "produce"}
+{"id": "stable-001146", "text": "apple mango", "label": "produce"}
+{"id": "stable-001147", "text": "compare apple with orchard", "label": "produce"}
+{"id": "stable-001148", "text": "apple banana", "label": "produce"}
+{"id": "stable-001149", "text": "banana: peach", "label": "produce"}
+{"id": "stable-001150", "text": "peach pear", "label": "produce"}
+{"id": "stable-001151", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-001152", "text": "mango pear", "label": "produce"}
+{"id": "stable-001153", "text": "peach: apple", "label": "produce"}
+{"id": "stable-001154", "text": "review mango and apple", "label": "produce"}
+{"id": "stable-001155", "text": "peach orchard", "label": "produce"}
+{"id": "stable-001156", "text": "banana peach", "label": "produce"}
+{"id": "stable-001157", "text": "banana: orchard", "label": "produce"}
+{"id": "stable-001158", "text": "pear banana", "label": "produce"}
+{"id": "stable-001159", "text": "mango: orchard", "label": "produce"}
+{"id": "stable-001160", "text": "review pear and banana", "label": "produce"}
+{"id": "stable-001161", "text": "banana: mango", "label": "produce"}
+{"id": "stable-001162", "text": "mango banana", "label": "produce"}
+{"id": "stable-001163", "text": "apple banana", "label": "produce"}
+{"id": "stable-001164", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-001165", "text": "compare pear with mango", "label": "produce"}
+{"id": "stable-001166", "text": "mango pear", "label": "produce"}
+{"id": "stable-001167", "text": "mango pear", "label": "produce"}
+{"id": "stable-001168", "text": "peach: banana", "label": "produce"}
+{"id": "stable-001169", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-001170", "text": "pear banana", "label": "produce"}
+{"id": "stable-001171", "text": "compare peach with orchard", "label": "produce"}
+{"id": "stable-001172", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-001173", "text": "review pear and peach", "label": "produce"}
+{"id": "stable-001174", "text": "banana: mango", "label": "produce"}
+{"id": "stable-001175", "text": "compare orchard with pear", "label": "produce"}
+{"id": "stable-001176", "text": "mango: banana", "label": "produce"}
+{"id": "stable-001177", "text": "orchard banana", "label": "produce"}
+{"id": "stable-001178", "text": "compare apple with peach", "label": "produce"}
+{"id": "stable-001179", "text": "banana: orchard", "label": "produce"}
+{"id": "stable-001180", "text": "apple pear", "label": "produce"}
+{"id": "stable-001181", "text": "apple banana", "label": "produce"}
+{"id": "stable-001182", "text": "banana mango", "label": "produce"}
+{"id": "stable-001183", "text": "peach: mango", "label": "produce"}
+{"id": "stable-001184", "text": "mango pear", "label": "produce"}
+{"id": "stable-001185", "text": "mango banana", "label": "produce"}
+{"id": "stable-001186", "text": "compare peach with mango", "label": "produce"}
+{"id": "stable-001187", "text": "mango: pear", "label": "produce"}
+{"id": "stable-001188", "text": "mango: orchard", "label": "produce"}
+{"id": "stable-001189", "text": "mango banana", "label": "produce"}
+{"id": "stable-001190", "text": "review banana and mango", "label": "produce"}
+{"id": "stable-001191", "text": "review orchard and banana", "label": "produce"}
+{"id": "stable-001192", "text": "peach: orchard", "label": "produce"}
+{"id": "stable-001193", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-001194", "text": "review peach and banana", "label": "produce"}
+{"id": "stable-001195", "text": "peach: orchard", "label": "produce"}
+{"id": "stable-001196", "text": "compare orchard with pear", "label": "produce"}
+{"id": "stable-001197", "text": "review pear and peach", "label": "produce"}
+{"id": "stable-001198", "text": "compare peach with pear", "label": "produce"}
+{"id": "stable-001199", "text": "apple orchard", "label": "produce"}
+{"id": "stable-001200", "text": "mango: pear", "label": "produce"}
+{"id": "stable-001201", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-001202", "text": "mango: pear", "label": "produce"}
+{"id": "stable-001203", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-001204", "text": "banana: apple", "label": "produce"}
+{"id": "stable-001205", "text": "banana: orchard", "label": "produce"}
+{"id": "stable-001206", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-001207", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-001208", "text": "mango: peach", "label": "produce"}
+{"id": "stable-001209", "text": "apple peach", "label": "produce"}
+{"id": "stable-001210", "text": "compare pear with orchard", "label": "produce"}
+{"id": "stable-001211", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-001212", "text": "compare orchard with mango", "label": "produce"}
+{"id": "stable-001213", "text": "pear: mango", "label": "produce"}
+{"id": "stable-001214", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-001215", "text": "compare banana with mango", "label": "produce"}
+{"id": "stable-001216", "text": "mango: peach", "label": "produce"}
+{"id": "stable-001217", "text": "apple banana", "label": "produce"}
+{"id": "stable-001218", "text": "mango: peach", "label": "produce"}
+{"id": "stable-001219", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-001220", "text": "compare banana with peach", "label": "produce"}
+{"id": "stable-001221", "text": "review banana and peach", "label": "produce"}
+{"id": "stable-001222", "text": "compare banana with mango", "label": "produce"}
+{"id": "stable-001223", "text": "compare apple with mango", "label": "produce"}
+{"id": "stable-001224", "text": "pear: peach", "label": "produce"}
+{"id": "stable-001225", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-001226", "text": "compare pear with peach", "label": "produce"}
+{"id": "stable-001227", "text": "banana: apple", "label": "produce"}
+{"id": "stable-001228", "text": "apple mango", "label": "produce"}
+{"id": "stable-001229", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-001230", "text": "mango pear", "label": "produce"}
+{"id": "stable-001231", "text": "peach: pear", "label": "produce"}
+{"id": "stable-001232", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-001233", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-001234", "text": "mango peach", "label": "produce"}
+{"id": "stable-001235", "text": "review banana and apple", "label": "produce"}
+{"id": "stable-001236", "text": "apple pear", "label": "produce"}
+{"id": "stable-001237", "text": "peach: mango", "label": "produce"}
+{"id": "stable-001238", "text": "compare mango with orchard", "label": "produce"}
+{"id": "stable-001239", "text": "banana peach", "label": "produce"}
+{"id": "stable-001240", "text": "pear peach", "label": "produce"}
+{"id": "stable-001241", "text": "compare banana with orchard", "label": "produce"}
+{"id": "stable-001242", "text": "mango: apple", "label": "produce"}
+{"id": "stable-001243", "text": "review peach and pear", "label": "produce"}
+{"id": "stable-001244", "text": "pear: mango", "label": "produce"}
+{"id": "stable-001245", "text": "banana: pear", "label": "produce"}
+{"id": "stable-001246", "text": "mango pear", "label": "produce"}
+{"id": "stable-001247", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-001248", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-001249", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-001250", "text": "pear: peach", "label": "produce"}
+{"id": "stable-001251", "text": "review banana and peach", "label": "produce"}
+{"id": "stable-001252", "text": "banana: orchard", "label": "produce"}
+{"id": "stable-001253", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-001254", "text": "orchard banana", "label": "produce"}
+{"id": "stable-001255", "text": "review pear and banana", "label": "produce"}
+{"id": "stable-001256", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-001257", "text": "pear: peach", "label": "produce"}
+{"id": "stable-001258", "text": "review orchard and apple", "label": "produce"}
+{"id": "stable-001259", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-001260", "text": "orchard banana", "label": "produce"}
+{"id": "stable-001261", "text": "compare pear with mango", "label": "produce"}
+{"id": "stable-001262", "text": "peach: banana", "label": "produce"}
+{"id": "stable-001263", "text": "review peach and banana", "label": "produce"}
+{"id": "stable-001264", "text": "compare banana with orchard", "label": "produce"}
+{"id": "stable-001265", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-001266", "text": "compare apple with orchard", "label": "produce"}
+{"id": "stable-001267", "text": "compare orchard with peach", "label": "produce"}
+{"id": "stable-001268", "text": "banana peach", "label": "produce"}
+{"id": "stable-001269", "text": "compare orchard with peach", "label": "produce"}
+{"id": "stable-001270", "text": "compare orchard with mango", "label": "produce"}
+{"id": "stable-001271", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-001272", "text": "orchard peach", "label": "produce"}
+{"id": "stable-001273", "text": "orchard peach", "label": "produce"}
+{"id": "stable-001274", "text": "pear: banana", "label": "produce"}
+{"id": "stable-001275", "text": "peach: apple", "label": "produce"}
+{"id": "stable-001276", "text": "review mango and orchard", "label": "produce"}
+{"id": "stable-001277", "text": "apple orchard", "label": "produce"}
+{"id": "stable-001278", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-001279", "text": "review mango and apple", "label": "produce"}
+{"id": "stable-001280", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-001281", "text": "compare apple with orchard", "label": "produce"}
+{"id": "stable-001282", "text": "compare pear with mango", "label": "produce"}
+{"id": "stable-001283", "text": "compare orchard with banana", "label": "produce"}
+{"id": "stable-001284", "text": "review banana and mango", "label": "produce"}
+{"id": "stable-001285", "text": "apple orchard", "label": "produce"}
+{"id": "stable-001286", "text": "compare peach with pear", "label": "produce"}
+{"id": "stable-001287", "text": "review banana and apple", "label": "produce"}
+{"id": "stable-001288", "text": "mango: banana", "label": "produce"}
+{"id": "stable-001289", "text": "compare mango with peach", "label": "produce"}
+{"id": "stable-001290", "text": "compare orchard with mango", "label": "produce"}
+{"id": "stable-001291", "text": "compare banana with orchard", "label": "produce"}
+{"id": "stable-001292", "text": "peach orchard", "label": "produce"}
+{"id": "stable-001293", "text": "review pear and banana", "label": "produce"}
+{"id": "stable-001294", "text": "banana: apple", "label": "produce"}
+{"id": "stable-001295", "text": "banana: mango", "label": "produce"}
+{"id": "stable-001296", "text": "compare apple with mango", "label": "produce"}
+{"id": "stable-001297", "text": "review orchard and banana", "label": "produce"}
+{"id": "stable-001298", "text": "peach pear", "label": "produce"}
+{"id": "stable-001299", "text": "compare pear with orchard", "label": "produce"}
+{"id": "stable-001300", "text": "mango peach", "label": "produce"}
+{"id": "stable-001301", "text": "peach: apple", "label": "produce"}
+{"id": "stable-001302", "text": "review peach and pear", "label": "produce"}
+{"id": "stable-001303", "text": "apple mango", "label": "produce"}
+{"id": "stable-001304", "text": "pear: peach", "label": "produce"}
+{"id": "stable-001305", "text": "compare pear with orchard", "label": "produce"}
+{"id": "stable-001306", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-001307", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-001308", "text": "apple orchard", "label": "produce"}
+{"id": "stable-001309", "text": "peach: banana", "label": "produce"}
+{"id": "stable-001310", "text": "review banana and apple", "label": "produce"}
+{"id": "stable-001311", "text": "orchard: pear", "label": "produce"}
+{"id": "stable-001312", "text": "pear orchard", "label": "produce"}
+{"id": "stable-001313", "text": "pear orchard", "label": "produce"}
+{"id": "stable-001314", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-001315", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-001316", "text": "banana: peach", "label": "produce"}
+{"id": "stable-001317", "text": "peach orchard", "label": "produce"}
+{"id": "stable-001318", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-001319", "text": "mango: orchard", "label": "produce"}
+{"id": "stable-001320", "text": "mango: pear", "label": "produce"}
+{"id": "stable-001321", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-001322", "text": "apple peach", "label": "produce"}
+{"id": "stable-001323", "text": "orchard: pear", "label": "produce"}
+{"id": "stable-001324", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-001325", "text": "peach: pear", "label": "produce"}
+{"id": "stable-001326", "text": "pear: apple", "label": "produce"}
+{"id": "stable-001327", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-001328", "text": "review mango and orchard", "label": "produce"}
+{"id": "stable-001329", "text": "pear: banana", "label": "produce"}
+{"id": "stable-001330", "text": "pear banana", "label": "produce"}
+{"id": "stable-001331", "text": "orchard banana", "label": "produce"}
+{"id": "stable-001332", "text": "peach orchard", "label": "produce"}
+{"id": "stable-001333", "text": "mango pear", "label": "produce"}
+{"id": "stable-001334", "text": "pear peach", "label": "produce"}
+{"id": "stable-001335", "text": "pear: apple", "label": "produce"}
+{"id": "stable-001336", "text": "pear: banana", "label": "produce"}
+{"id": "stable-001337", "text": "pear orchard", "label": "produce"}
+{"id": "stable-001338", "text": "apple banana", "label": "produce"}
+{"id": "stable-001339", "text": "orchard: mango", "label": "produce"}
+{"id": "stable-001340", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-001341", "text": "banana: apple", "label": "produce"}
+{"id": "stable-001342", "text": "orchard pear", "label": "produce"}
+{"id": "stable-001343", "text": "banana mango", "label": "produce"}
+{"id": "stable-001344", "text": "compare apple with peach", "label": "produce"}
+{"id": "stable-001345", "text": "compare peach with banana", "label": "produce"}
+{"id": "stable-001346", "text": "review pear and orchard", "label": "produce"}
+{"id": "stable-001347", "text": "compare orchard with mango", "label": "produce"}
+{"id": "stable-001348", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-001349", "text": "compare mango with peach", "label": "produce"}
+{"id": "stable-001350", "text": "review banana and peach", "label": "produce"}
+{"id": "stable-001351", "text": "compare orchard with pear", "label": "produce"}
+{"id": "stable-001352", "text": "pear: banana", "label": "produce"}
+{"id": "stable-001353", "text": "compare apple with orchard", "label": "produce"}
+{"id": "stable-001354", "text": "review pear and mango", "label": "produce"}
+{"id": "stable-001355", "text": "review orchard and pear", "label": "produce"}
+{"id": "stable-001356", "text": "orchard mango", "label": "produce"}
+{"id": "stable-001357", "text": "compare pear with mango", "label": "produce"}
+{"id": "stable-001358", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-001359", "text": "compare orchard with banana", "label": "produce"}
+{"id": "stable-001360", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-001361", "text": "review pear and peach", "label": "produce"}
+{"id": "stable-001362", "text": "compare banana with mango", "label": "produce"}
+{"id": "stable-001363", "text": "mango peach", "label": "produce"}
+{"id": "stable-001364", "text": "compare peach with banana", "label": "produce"}
+{"id": "stable-001365", "text": "compare mango with orchard", "label": "produce"}
+{"id": "stable-001366", "text": "pear peach", "label": "produce"}
+{"id": "stable-001367", "text": "mango banana", "label": "produce"}
+{"id": "stable-001368", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-001369", "text": "orchard: apple", "label": "produce"}
+{"id": "stable-001370", "text": "compare pear with orchard", "label": "produce"}
+{"id": "stable-001371", "text": "compare pear with mango", "label": "produce"}
+{"id": "stable-001372", "text": "apple pear", "label": "produce"}
+{"id": "stable-001373", "text": "pear: apple", "label": "produce"}
+{"id": "stable-001374", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-001375", "text": "compare pear with peach", "label": "produce"}
+{"id": "stable-001376", "text": "compare orchard with banana", "label": "produce"}
+{"id": "stable-001377", "text": "orchard: banana", "label": "produce"}
+{"id": "stable-001378", "text": "review banana and peach", "label": "produce"}
+{"id": "stable-001379", "text": "apple mango", "label": "produce"}
+{"id": "stable-001380", "text": "review peach and banana", "label": "produce"}
+{"id": "stable-001381", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-001382", "text": "compare peach with orchard", "label": "produce"}
+{"id": "stable-001383", "text": "compare orchard with peach", "label": "produce"}
+{"id": "stable-001384", "text": "compare peach with pear", "label": "produce"}
+{"id": "stable-001385", "text": "review mango and orchard", "label": "produce"}
+{"id": "stable-001386", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-001387", "text": "orchard: mango", "label": "produce"}
+{"id": "stable-001388", "text": "mango peach", "label": "produce"}
+{"id": "stable-001389", "text": "banana pear", "label": "produce"}
+{"id": "stable-001390", "text": "orchard mango", "label": "produce"}
+{"id": "stable-001391", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-001392", "text": "compare orchard with mango", "label": "produce"}
+{"id": "stable-001393", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-001394", "text": "banana: apple", "label": "produce"}
+{"id": "stable-001395", "text": "compare apple with pear", "label": "produce"}
+{"id": "stable-001396", "text": "banana: orchard", "label": "produce"}
+{"id": "stable-001397", "text": "orchard mango", "label": "produce"}
+{"id": "stable-001398", "text": "mango: banana", "label": "produce"}
+{"id": "stable-001399", "text": "banana: pear", "label": "produce"}
+{"id": "stable-001400", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-001401", "text": "banana: orchard", "label": "produce"}
+{"id": "stable-001402", "text": "review pear and banana", "label": "produce"}
+{"id": "stable-001403", "text": "peach banana", "label": "produce"}
+{"id": "stable-001404", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-001405", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-001406", "text": "banana: peach", "label": "produce"}
+{"id": "stable-001407", "text": "mango pear", "label": "produce"}
+{"id": "stable-001408", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-001409", "text": "review peach and pear", "label": "produce"}
+{"id": "stable-001410", "text": "review orchard and peach", "label": "produce"}
+{"id": "stable-001411", "text": "compare apple with peach", "label": "produce"}
+{"id": "stable-001412", "text": "peach pear", "label": "produce"}
+{"id": "stable-001413", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-001414", "text": "pear: orchard", "label": "produce"}
+{"id": "stable-001415", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-001416", "text": "review banana and peach", "label": "produce"}
+{"id": "stable-001417", "text": "review pear and orchard", "label": "produce"}
+{"id": "stable-001418", "text": "pear mango", "label": "produce"}
+{"id": "stable-001419", "text": "apple peach", "label": "produce"}
+{"id": "stable-001420", "text": "pear: peach", "label": "produce"}
+{"id": "stable-001421", "text": "apple banana", "label": "produce"}
+{"id": "stable-001422", "text": "mango banana", "label": "produce"}
+{"id": "stable-001423", "text": "review orchard and mango", "label": "produce"}
+{"id": "stable-001424", "text": "review banana and peach", "label": "produce"}
+{"id": "stable-001425", "text": "pear orchard", "label": "produce"}
+{"id": "stable-001426", "text": "pear: peach", "label": "produce"}
+{"id": "stable-001427", "text": "banana: pear", "label": "produce"}
+{"id": "stable-001428", "text": "mango peach", "label": "produce"}
+{"id": "stable-001429", "text": "apple orchard", "label": "produce"}
+{"id": "stable-001430", "text": "review banana and peach", "label": "produce"}
+{"id": "stable-001431", "text": "compare apple with mango", "label": "produce"}
+{"id": "stable-001432", "text": "mango: banana", "label": "produce"}
+{"id": "stable-001433", "text": "orchard: apple", "label": "produce"}
+{"id": "stable-001434", "text": "review mango and peach", "label": "produce"}
+{"id": "stable-001435", "text": "orchard: mango", "label": "produce"}
+{"id": "stable-001436", "text": "banana pear", "label": "produce"}
+{"id": "stable-001437", "text": "compare orchard with peach", "label": "produce"}
+{"id": "stable-001438", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-001439", "text": "pear: mango", "label": "produce"}
+{"id": "stable-001440", "text": "peach mango", "label": "produce"}
+{"id": "stable-001441", "text": "compare apple with orchard", "label": "produce"}
+{"id": "stable-001442", "text": "apple banana", "label": "produce"}
+{"id": "stable-001443", "text": "compare peach with banana", "label": "produce"}
+{"id": "stable-001444", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-001445", "text": "apple orchard", "label": "produce"}
+{"id": "stable-001446", "text": "orchard banana", "label": "produce"}
+{"id": "stable-001447", "text": "compare orchard with pear", "label": "produce"}
+{"id": "stable-001448", "text": "orchard: mango", "label": "produce"}
+{"id": "stable-001449", "text": "compare apple with peach", "label": "produce"}
+{"id": "stable-001450", "text": "review banana and orchard", "label": "produce"}
+{"id": "stable-001451", "text": "compare mango with orchard", "label": "produce"}
+{"id": "stable-001452", "text": "mango peach", "label": "produce"}
+{"id": "stable-001453", "text": "apple orchard", "label": "produce"}
+{"id": "stable-001454", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-001455", "text": "orchard mango", "label": "produce"}
+{"id": "stable-001456", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-001457", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-001458", "text": "review mango and pear", "label": "produce"}
+{"id": "stable-001459", "text": "review banana and pear", "label": "produce"}
+{"id": "stable-001460", "text": "review mango and apple", "label": "produce"}
+{"id": "stable-001461", "text": "review banana and peach", "label": "produce"}
+{"id": "stable-001462", "text": "peach banana", "label": "produce"}
+{"id": "stable-001463", "text": "compare banana with mango", "label": "produce"}
+{"id": "stable-001464", "text": "banana mango", "label": "produce"}
+{"id": "stable-001465", "text": "apple orchard", "label": "produce"}
+{"id": "stable-001466", "text": "compare orchard with pear", "label": "produce"}
+{"id": "stable-001467", "text": "orchard: apple", "label": "produce"}
+{"id": "stable-001468", "text": "review peach and orchard", "label": "produce"}
+{"id": "stable-001469", "text": "compare orchard with mango", "label": "produce"}
+{"id": "stable-001470", "text": "mango: orchard", "label": "produce"}
+{"id": "stable-001471", "text": "review peach and apple", "label": "produce"}
+{"id": "stable-001472", "text": "banana mango", "label": "produce"}
+{"id": "stable-001473", "text": "review pear and orchard", "label": "produce"}
+{"id": "stable-001474", "text": "review banana and peach", "label": "produce"}
+{"id": "stable-001475", "text": "compare mango with banana", "label": "produce"}
+{"id": "stable-001476", "text": "apple banana", "label": "produce"}
+{"id": "stable-001477", "text": "compare mango with pear", "label": "produce"}
+{"id": "stable-001478", "text": "compare pear with orchard", "label": "produce"}
+{"id": "stable-001479", "text": "review orchard and mango", "label": "produce"}
+{"id": "stable-001480", "text": "banana mango", "label": "produce"}
+{"id": "stable-001481", "text": "banana: mango", "label": "produce"}
+{"id": "stable-001482", "text": "banana: peach", "label": "produce"}
+{"id": "stable-001483", "text": "banana mango", "label": "produce"}
+{"id": "stable-001484", "text": "compare banana with peach", "label": "produce"}
+{"id": "stable-001485", "text": "compare banana with mango", "label": "produce"}
+{"id": "stable-001486", "text": "compare apple with peach", "label": "produce"}
+{"id": "stable-001487", "text": "compare banana with peach", "label": "produce"}
+{"id": "stable-001488", "text": "review pear and banana", "label": "produce"}
+{"id": "stable-001489", "text": "apple banana", "label": "produce"}
+{"id": "stable-001490", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-001491", "text": "orchard: apple", "label": "produce"}
+{"id": "stable-001492", "text": "review pear and banana", "label": "produce"}
+{"id": "stable-001493", "text": "compare apple with banana", "label": "produce"}
+{"id": "stable-001494", "text": "peach: banana", "label": "produce"}
+{"id": "stable-001495", "text": "review peach and mango", "label": "produce"}
+{"id": "stable-001496", "text": "review pear and banana", "label": "produce"}
+{"id": "stable-001497", "text": "orchard banana", "label": "produce"}
+{"id": "stable-001498", "text": "compare apple with mango", "label": "produce"}
+{"id": "stable-001499", "text": "compare orchard with mango", "label": "produce"}

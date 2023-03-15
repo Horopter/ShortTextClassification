@@ -1,0 +1,14 @@
+{"event": "drift", "index": 199, "chunk": 1, "previous": 0, "distance": 7.545245730600225e-05, "alert": false}
+{"event": "drift", "index": 299, "chunk": 2, "previous": 1, "distance": 6.0078280128661454e-05, "alert": false}
+{"event": "drift", "index": 399, "chunk": 3, "previous": 2, "distance": 4.360644746626008e-06, "alert": false}
+{"event": "drift", "index": 499, "chunk": 4, "previous": 3, "distance": 6.0644535603282534e-06, "alert": false}
+{"event": "drift", "index": 599, "chunk": 5, "previous": 4, "distance": 4.1268073301847785e-05, "alert": false}
+{"event": "drift", "index": 699, "chunk": 6, "previous": 5, "distance": 2.9795324550607738e-05, "alert": false}
+{"event": "drift", "index": 799, "chunk": 7, "previous": 6, "distance": 9.629464850280378e-06, "alert": false}
+{"event": "drift", "index": 899, "chunk": 8, "previous": 7, "distance": 4.767268220629006e-06, "alert": false}
+{"event": "drift", "index": 999, "chunk": 9, "previous": 8, "distance": 4.104269337323885e-05, "alert": false}
+{"event": "drift", "index": 1099, "chunk": 10, "previous": 9, "distance": 0.00010077036858902044, "alert": false}
+{"event": "drift", "index": 1199, "chunk": 11, "previous": 10, "distance": 2.249928885311725e-06, "alert": false}
+{"event": "drift", "index": 1299, "chunk": 12, "previous": 11, "distance": 6.267891403122228e-06, "alert": false}
+{"event": "drift", "index": 1399, "chunk": 13, "previous": 12, "distance": 0.00010190590608938344, "alert": false}
+{"event": "drift", "index": 1499, "chunk": 14, "previous": 13, "distance": 0.00014302359046336477, "alert": false}

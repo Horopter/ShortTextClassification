@@ -1,0 +1,29 @@
+{
+  "sampled_relationships": 50000,
+  "isa_bytes": 2403314024,
+  "stop_rows": 72814,
+  "distinct_stop_concepts": 72632,
+  "examples": [
+    {
+      "concept": "factor",
+      "entity": "age",
+      "count": 10283,
+      "p_entity_given_concept": 0.026526711157315804,
+      "p_concept_given_entity": 0.3144359844662569
+    },
+    {
+      "concept": "factor",
+      "entity": "gender",
+      "count": 4319,
+      "p_entity_given_concept": 0.01114157983938996,
+      "p_concept_given_entity": 0.2568081817100725
+    },
+    {
+      "concept": "factor",
+      "entity": "temperature",
+      "count": 3180,
+      "p_entity_given_concept": 0.00820333963631861,
+      "p_concept_given_entity": 0.1478450881026547
+    }
+  ]
+}

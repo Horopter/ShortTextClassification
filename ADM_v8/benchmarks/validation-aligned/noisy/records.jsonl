@@ -1,0 +1,1500 @@
+{"id": "noisy-000000", "text": "peach: banana", "label": "produce"}
+{"id": "noisy-000001", "text": "banana: mango", "label": "produce"}
+{"id": "noisy-000002", "text": "banana: pear", "label": "produce"}
+{"id": "noisy-000003", "text": "orchard: mango", "label": "produce"}
+{"id": "noisy-000004", "text": "compare pear with orchard", "label": "produce"}
+{"id": "noisy-000005", "text": "compare orchard with mango", "label": "produce"}
+{"id": "noisy-000006", "text": "pear: mango", "label": "produce"}
+{"id": "noisy-000007", "text": "orchard banana", "label": "produce"}
+{"id": "noisy-000008", "text": "review pear and banana", "label": "produce"}
+{"id": "noisy-000009", "text": "peach: mango", "label": "produce"}
+{"id": "noisy-000010", "text": "pear: banana", "label": "produce"}
+{"id": "noisy-000011", "text": "review banana and mango", "label": "produce"}
+{"id": "noisy-000012", "text": "review tablet and smartphone", "label": "devices"}
+{"id": "noisy-000013", "text": "samsung android", "label": "devices"}
+{"id": "noisy-000014", "text": "compare banana with mango", "label": "produce"}
+{"id": "noisy-000015", "text": "iphone: android", "label": "devices"}
+{"id": "noisy-000016", "text": "compare smartphone with tablet", "label": "devices"}
+{"id": "noisy-000017", "text": "pear: apple", "label": "produce"}
+{"id": "noisy-000018", "text": "compare orchard with peach", "label": "produce"}
+{"id": "noisy-000019", "text": "review banana and pear", "label": "produce"}
+{"id": "noisy-000020", "text": "apple peach", "label": "produce"}
+{"id": "noisy-000021", "text": "compare mango with banana", "label": "produce"}
+{"id": "noisy-000022", "text": "compare orchard with mango", "label": "produce"}
+{"id": "noisy-000023", "text": "orchard pear", "label": "produce"}
+{"id": "noisy-000024", "text": "pear: mango", "label": "produce"}
+{"id": "noisy-000025", "text": "compare mango with pear", "label": "produce"}
+{"id": "noisy-000026", "text": "review pear and mango", "label": "produce"}
+{"id": "noisy-000027", "text": "mango: orchard", "label": "produce"}
+{"id": "noisy-000028", "text": "review banana and apple", "label": "produce"}
+{"id": "noisy-000029", "text": "compare orchard with mango", "label": "produce"}
+{"id": "noisy-000030", "text": "orchard: mango", "label": "produce"}
+{"id": "noisy-000031", "text": "banana mango", "label": "produce"}
+{"id": "noisy-000032", "text": "review peach and mango", "label": "produce"}
+{"id": "noisy-000033", "text": "review peach and banana", "label": "produce"}
+{"id": "noisy-000034", "text": "review peach and pear", "label": "produce"}
+{"id": "noisy-000035", "text": "peach: pear", "label": "produce"}
+{"id": "noisy-000036", "text": "review orchard and apple", "label": "produce"}
+{"id": "noisy-000037", "text": "review pear and apple", "label": "produce"}
+{"id": "noisy-000038", "text": "apple banana", "label": "produce"}
+{"id": "noisy-000039", "text": "mango: banana", "label": "produce"}
+{"id": "noisy-000040", "text": "compare mango with banana", "label": "produce"}
+{"id": "noisy-000041", "text": "compare banana with orchard", "label": "produce"}
+{"id": "noisy-000042", "text": "review peach and banana", "label": "produce"}
+{"id": "noisy-000043", "text": "orchard: mango", "label": "produce"}
+{"id": "noisy-000044", "text": "tablet samsung", "label": "devices"}
+{"id": "noisy-000045", "text": "orchard: mango", "label": "produce"}
+{"id": "noisy-000046", "text": "compare apple with banana", "label": "produce"}
+{"id": "noisy-000047", "text": "compare apple with tablet", "label": "devices"}
+{"id": "noisy-000048", "text": "banana mango", "label": "produce"}
+{"id": "noisy-000049", "text": "review orchard and mango", "label": "produce"}
+{"id": "noisy-000050", "text": "review peach and banana", "label": "produce"}
+{"id": "noisy-000051", "text": "apple mango", "label": "produce"}
+{"id": "noisy-000052", "text": "compare tablet with android", "label": "devices"}
+{"id": "noisy-000053", "text": "compare pear with peach", "label": "produce"}
+{"id": "noisy-000054", "text": "banana orchard", "label": "produce"}
+{"id": "noisy-000055", "text": "orchard mango", "label": "produce"}
+{"id": "noisy-000056", "text": "review peach and mango", "label": "produce"}
+{"id": "noisy-000057", "text": "review nokia and apple", "label": "devices"}
+{"id": "noisy-000058", "text": "review orchard and mango", "label": "produce"}
+{"id": "noisy-000059", "text": "review mango and peach", "label": "produce"}
+{"id": "noisy-000060", "text": "compare orchard with mango", "label": "produce"}
+{"id": "noisy-000061", "text": "review pear and orchard", "label": "produce"}
+{"id": "noisy-000062", "text": "review banana and pear", "label": "produce"}
+{"id": "noisy-000063", "text": "pear peach", "label": "produce"}
+{"id": "noisy-000064", "text": "mango peach", "label": "produce"}
+{"id": "noisy-000065", "text": "review banana and mango", "label": "produce"}
+{"id": "noisy-000066", "text": "mango: pear", "label": "produce"}
+{"id": "noisy-000067", "text": "banana: pear", "label": "produce"}
+{"id": "noisy-000068", "text": "mango: orchard", "label": "produce"}
+{"id": "noisy-000069", "text": "mango banana", "label": "produce"}
+{"id": "noisy-000070", "text": "review banana and orchard", "label": "produce"}
+{"id": "noisy-000071", "text": "android: samsung", "label": "devices"}
+{"id": "noisy-000072", "text": "orchard peach", "label": "produce"}
+{"id": "noisy-000073", "text": "mango peach", "label": "produce"}
+{"id": "noisy-000074", "text": "pear: mango", "label": "produce"}
+{"id": "noisy-000075", "text": "compare banana with peach", "label": "produce"}
+{"id": "noisy-000076", "text": "review mango and apple", "label": "produce"}
+{"id": "noisy-000077", "text": "review mango and orchard", "label": "produce"}
+{"id": "noisy-000078", "text": "banana: apple", "label": "produce"}
+{"id": "noisy-000079", "text": "review pear and mango", "label": "produce"}
+{"id": "noisy-000080", "text": "compare mango with pear", "label": "produce"}
+{"id": "noisy-000081", "text": "review banana and orchard", "label": "produce"}
+{"id": "noisy-000082", "text": "banana orchard", "label": "produce"}
+{"id": "noisy-000083", "text": "compare banana with pear", "label": "produce"}
+{"id": "noisy-000084", "text": "apple pear", "label": "produce"}
+{"id": "noisy-000085", "text": "review mango and peach", "label": "produce"}
+{"id": "noisy-000086", "text": "review peach and banana", "label": "produce"}
+{"id": "noisy-000087", "text": "compare banana with mango", "label": "produce"}
+{"id": "noisy-000088", "text": "orchard: pear", "label": "produce"}
+{"id": "noisy-000089", "text": "peach: pear", "label": "produce"}
+{"id": "noisy-000090", "text": "orchard: mango", "label": "produce"}
+{"id": "noisy-000091", "text": "compare apple with pear", "label": "produce"}
+{"id": "noisy-000092", "text": "pear orchard", "label": "produce"}
+{"id": "noisy-000093", "text": "compare peach with banana", "label": "produce"}
+{"id": "noisy-000094", "text": "mango banana", "label": "produce"}
+{"id": "noisy-000095", "text": "pear orchard", "label": "produce"}
+{"id": "noisy-000096", "text": "orchard: pear", "label": "produce"}
+{"id": "noisy-000097", "text": "review pear and peach", "label": "produce"}
+{"id": "noisy-000098", "text": "review orchard and peach", "label": "produce"}
+{"id": "noisy-000099", "text": "orchard pear", "label": "produce"}
+{"id": "noisy-000100", "text": "orchard: pear", "label": "produce"}
+{"id": "noisy-000101", "text": "review orchard and peach", "label": "produce"}
+{"id": "noisy-000102", "text": "review peach and orchard", "label": "produce"}
+{"id": "noisy-000103", "text": "pear: mango", "label": "produce"}
+{"id": "noisy-000104", "text": "review banana and mango", "label": "produce"}
+{"id": "noisy-000105", "text": "review orchard and apple", "label": "produce"}
+{"id": "noisy-000106", "text": "review mango and peach", "label": "produce"}
+{"id": "noisy-000107", "text": "review orchard and peach", "label": "produce"}
+{"id": "noisy-000108", "text": "review orchard and mango", "label": "produce"}
+{"id": "noisy-000109", "text": "review peach and apple", "label": "produce"}
+{"id": "noisy-000110", "text": "compare apple with peach", "label": "produce"}
+{"id": "noisy-000111", "text": "nokia: samsung", "label": "devices"}
+{"id": "noisy-000112", "text": "compare peach with orchard", "label": "produce"}
+{"id": "noisy-000113", "text": "review peach and banana", "label": "produce"}
+{"id": "noisy-000114", "text": "compare samsung with android", "label": "devices"}
+{"id": "noisy-000115", "text": "pear: banana", "label": "produce"}
+{"id": "noisy-000116", "text": "banana pear", "label": "produce"}
+{"id": "noisy-000117", "text": "review orchard and banana", "label": "produce"}
+{"id": "noisy-000118", "text": "mango: banana", "label": "produce"}
+{"id": "noisy-000119", "text": "review tablet and nokia", "label": "devices"}
+{"id": "noisy-000120", "text": "peach orchard", "label": "produce"}
+{"id": "noisy-000121", "text": "peach: orchard", "label": "produce"}
+{"id": "noisy-000122", "text": "compare pear with peach", "label": "produce"}
+{"id": "noisy-000123", "text": "banana: orchard", "label": "produce"}
+{"id": "noisy-000124", "text": "orchard: apple", "label": "produce"}
+{"id": "noisy-000125", "text": "compare samsung with tablet", "label": "devices"}
+{"id": "noisy-000126", "text": "banana mango", "label": "produce"}
+{"id": "noisy-000127", "text": "compare apple with peach", "label": "produce"}
+{"id": "noisy-000128", "text": "mango: banana", "label": "produce"}
+{"id": "noisy-000129", "text": "compare banana with peach", "label": "produce"}
+{"id": "noisy-000130", "text": "pear peach", "label": "produce"}
+{"id": "noisy-000131", "text": "peach mango", "label": "produce"}
+{"id": "noisy-000132", "text": "pear banana", "label": "produce"}
+{"id": "noisy-000133", "text": "apple banana", "label": "produce"}
+{"id": "noisy-000134", "text": "compare orchard with banana", "label": "produce"}
+{"id": "noisy-000135", "text": "banana: mango", "label": "produce"}
+{"id": "noisy-000136", "text": "pear banana", "label": "produce"}
+{"id": "noisy-000137", "text": "apple pear", "label": "produce"}
+{"id": "noisy-000138", "text": "review peach and pear", "label": "produce"}
+{"id": "noisy-000139", "text": "banana: apple", "label": "produce"}
+{"id": "noisy-000140", "text": "samsung nokia", "label": "devices"}
+{"id": "noisy-000141", "text": "pear peach", "label": "produce"}
+{"id": "noisy-000142", "text": "compare apple with pear", "label": "produce"}
+{"id": "noisy-000143", "text": "mango: peach", "label": "produce"}
+{"id": "noisy-000144", "text": "banana: peach", "label": "produce"}
+{"id": "noisy-000145", "text": "peach: orchard", "label": "produce"}
+{"id": "noisy-000146", "text": "pear banana", "label": "produce"}
+{"id": "noisy-000147", "text": "compare pear with peach", "label": "produce"}
+{"id": "noisy-000148", "text": "compare orchard with peach", "label": "produce"}
+{"id": "noisy-000149", "text": "banana: pear", "label": "produce"}
+{"id": "noisy-000150", "text": "orchard: pear", "label": "produce"}
+{"id": "noisy-000151", "text": "review mango and orchard", "label": "produce"}
+{"id": "noisy-000152", "text": "compare mango with banana", "label": "produce"}
+{"id": "noisy-000153", "text": "compare orchard with banana", "label": "produce"}
+{"id": "noisy-000154", "text": "review mango and apple", "label": "produce"}
+{"id": "noisy-000155", "text": "banana: peach", "label": "produce"}
+{"id": "noisy-000156", "text": "pear: peach", "label": "produce"}
+{"id": "noisy-000157", "text": "peach: pear", "label": "produce"}
+{"id": "noisy-000158", "text": "mango: banana", "label": "produce"}
+{"id": "noisy-000159", "text": "compare apple with banana", "label": "produce"}
+{"id": "noisy-000160", "text": "review orchard and pear", "label": "produce"}
+{"id": "noisy-000161", "text": "banana: pear", "label": "produce"}
+{"id": "noisy-000162", "text": "mango banana", "label": "produce"}
+{"id": "noisy-000163", "text": "review pear and orchard", "label": "produce"}
+{"id": "noisy-000164", "text": "mango: peach", "label": "produce"}
+{"id": "noisy-000165", "text": "review orchard and peach", "label": "produce"}
+{"id": "noisy-000166", "text": "compare mango with pear", "label": "produce"}
+{"id": "noisy-000167", "text": "mango orchard", "label": "produce"}
+{"id": "noisy-000168", "text": "mango: apple", "label": "produce"}
+{"id": "noisy-000169", "text": "compare apple with banana", "label": "produce"}
+{"id": "noisy-000170", "text": "compare orchard with banana", "label": "produce"}
+{"id": "noisy-000171", "text": "compare peach with orchard", "label": "produce"}
+{"id": "noisy-000172", "text": "pear mango", "label": "produce"}
+{"id": "noisy-000173", "text": "banana orchard", "label": "produce"}
+{"id": "noisy-000174", "text": "apple orchard", "label": "produce"}
+{"id": "noisy-000175", "text": "compare banana with mango", "label": "produce"}
+{"id": "noisy-000176", "text": "mango: pear", "label": "produce"}
+{"id": "noisy-000177", "text": "mango: peach", "label": "produce"}
+{"id": "noisy-000178", "text": "review banana and orchard", "label": "produce"}
+{"id": "noisy-000179", "text": "banana pear", "label": "produce"}
+{"id": "noisy-000180", "text": "banana: mango", "label": "produce"}
+{"id": "noisy-000181", "text": "mango: peach", "label": "produce"}
+{"id": "noisy-000182", "text": "compare peach with pear", "label": "produce"}
+{"id": "noisy-000183", "text": "compare peach with mango", "label": "produce"}
+{"id": "noisy-000184", "text": "review orchard and apple", "label": "produce"}
+{"id": "noisy-000185", "text": "mango: orchard", "label": "produce"}
+{"id": "noisy-000186", "text": "review mango and orchard", "label": "produce"}
+{"id": "noisy-000187", "text": "review orchard and peach", "label": "produce"}
+{"id": "noisy-000188", "text": "compare orchard with peach", "label": "produce"}
+{"id": "noisy-000189", "text": "peach: mango", "label": "produce"}
+{"id": "noisy-000190", "text": "mango: pear", "label": "produce"}
+{"id": "noisy-000191", "text": "compare peach with orchard", "label": "produce"}
+{"id": "noisy-000192", "text": "mango: orchard", "label": "produce"}
+{"id": "noisy-000193", "text": "compare apple with orchard", "label": "produce"}
+{"id": "noisy-000194", "text": "compare orchard with mango", "label": "produce"}
+{"id": "noisy-000195", "text": "mango: apple", "label": "produce"}
+{"id": "noisy-000196", "text": "orchard peach", "label": "produce"}
+{"id": "noisy-000197", "text": "pear: banana", "label": "produce"}
+{"id": "noisy-000198", "text": "review orchard and apple", "label": "produce"}
+{"id": "noisy-000199", "text": "compare banana with pear", "label": "produce"}
+{"id": "noisy-000200", "text": "mango banana", "label": "produce"}
+{"id": "noisy-000201", "text": "review mango and peach", "label": "produce"}
+{"id": "noisy-000202", "text": "pear: peach", "label": "produce"}
+{"id": "noisy-000203", "text": "review orchard and peach", "label": "produce"}
+{"id": "noisy-000204", "text": "review banana and peach", "label": "produce"}
+{"id": "noisy-000205", "text": "compare mango with pear", "label": "produce"}
+{"id": "noisy-000206", "text": "orchard: pear", "label": "produce"}
+{"id": "noisy-000207", "text": "compare pear with peach", "label": "produce"}
+{"id": "noisy-000208", "text": "compare orchard with peach", "label": "produce"}
+{"id": "noisy-000209", "text": "review pear and peach", "label": "produce"}
+{"id": "noisy-000210", "text": "compare orchard with peach", "label": "produce"}
+{"id": "noisy-000211", "text": "compare mango with pear", "label": "produce"}
+{"id": "noisy-000212", "text": "peach banana", "label": "produce"}
+{"id": "noisy-000213", "text": "compare banana with pear", "label": "produce"}
+{"id": "noisy-000214", "text": "review peach and apple", "label": "produce"}
+{"id": "noisy-000215", "text": "banana: apple", "label": "produce"}
+{"id": "noisy-000216", "text": "android nokia", "label": "devices"}
+{"id": "noisy-000217", "text": "compare pear with peach", "label": "produce"}
+{"id": "noisy-000218", "text": "review mango and orchard", "label": "produce"}
+{"id": "noisy-000219", "text": "compare pear with banana", "label": "produce"}
+{"id": "noisy-000220", "text": "orchard: mango", "label": "produce"}
+{"id": "noisy-000221", "text": "mango orchard", "label": "produce"}
+{"id": "noisy-000222", "text": "review orchard and pear", "label": "produce"}
+{"id": "noisy-000223", "text": "review peach and banana", "label": "produce"}
+{"id": "noisy-000224", "text": "compare apple with orchard", "label": "produce"}
+{"id": "noisy-000225", "text": "review banana and orchard", "label": "produce"}
+{"id": "noisy-000226", "text": "compare banana with peach", "label": "produce"}
+{"id": "noisy-000227", "text": "compare pear with mango", "label": "produce"}
+{"id": "noisy-000228", "text": "banana: apple", "label": "produce"}
+{"id": "noisy-000229", "text": "compare orchard with pear", "label": "produce"}
+{"id": "noisy-000230", "text": "review peach and pear", "label": "produce"}
+{"id": "noisy-000231", "text": "compare apple with orchard", "label": "produce"}
+{"id": "noisy-000232", "text": "pear: orchard", "label": "produce"}
+{"id": "noisy-000233", "text": "mango peach", "label": "produce"}
+{"id": "noisy-000234", "text": "peach: orchard", "label": "produce"}
+{"id": "noisy-000235", "text": "review pear and banana", "label": "produce"}
+{"id": "noisy-000236", "text": "review pear and orchard", "label": "produce"}
+{"id": "noisy-000237", "text": "compare mango with orchard", "label": "produce"}
+{"id": "noisy-000238", "text": "mango pear", "label": "produce"}
+{"id": "noisy-000239", "text": "review orchard and pear", "label": "produce"}
+{"id": "noisy-000240", "text": "orchard: banana", "label": "produce"}
+{"id": "noisy-000241", "text": "pear: orchard", "label": "produce"}
+{"id": "noisy-000242", "text": "pear: peach", "label": "produce"}
+{"id": "noisy-000243", "text": "review peach and mango", "label": "produce"}
+{"id": "noisy-000244", "text": "peach: banana", "label": "produce"}
+{"id": "noisy-000245", "text": "apple peach", "label": "produce"}
+{"id": "noisy-000246", "text": "pear: peach", "label": "produce"}
+{"id": "noisy-000247", "text": "peach: orchard", "label": "produce"}
+{"id": "noisy-000248", "text": "banana: mango", "label": "produce"}
+{"id": "noisy-000249", "text": "compare orchard with banana", "label": "produce"}
+{"id": "noisy-000250", "text": "apple peach", "label": "produce"}
+{"id": "noisy-000251", "text": "mango pear", "label": "produce"}
+{"id": "noisy-000252", "text": "review banana and mango", "label": "produce"}
+{"id": "noisy-000253", "text": "compare peach with orchard", "label": "produce"}
+{"id": "noisy-000254", "text": "orchard banana", "label": "produce"}
+{"id": "noisy-000255", "text": "orchard: peach", "label": "produce"}
+{"id": "noisy-000256", "text": "compare mango with pear", "label": "produce"}
+{"id": "noisy-000257", "text": "pear: apple", "label": "produce"}
+{"id": "noisy-000258", "text": "android: apple", "label": "devices"}
+{"id": "noisy-000259", "text": "compare banana with mango", "label": "produce"}
+{"id": "noisy-000260", "text": "mango banana", "label": "produce"}
+{"id": "noisy-000261", "text": "review pear and mango", "label": "produce"}
+{"id": "noisy-000262", "text": "review banana and apple", "label": "produce"}
+{"id": "noisy-000263", "text": "review banana and orchard", "label": "produce"}
+{"id": "noisy-000264", "text": "pear banana", "label": "produce"}
+{"id": "noisy-000265", "text": "banana: pear", "label": "produce"}
+{"id": "noisy-000266", "text": "banana mango", "label": "produce"}
+{"id": "noisy-000267", "text": "review mango and banana", "label": "produce"}
+{"id": "noisy-000268", "text": "pear: apple", "label": "produce"}
+{"id": "noisy-000269", "text": "mango banana", "label": "produce"}
+{"id": "noisy-000270", "text": "peach: mango", "label": "produce"}
+{"id": "noisy-000271", "text": "review mango and orchard", "label": "produce"}
+{"id": "noisy-000272", "text": "mango: orchard", "label": "produce"}
+{"id": "noisy-000273", "text": "compare apple with mango", "label": "produce"}
+{"id": "noisy-000274", "text": "compare peach with orchard", "label": "produce"}
+{"id": "noisy-000275", "text": "mango: peach", "label": "produce"}
+{"id": "noisy-000276", "text": "banana: apple", "label": "produce"}
+{"id": "noisy-000277", "text": "pear: orchard", "label": "produce"}
+{"id": "noisy-000278", "text": "apple orchard", "label": "produce"}
+{"id": "noisy-000279", "text": "review nokia and samsung", "label": "devices"}
+{"id": "noisy-000280", "text": "compare peach with orchard", "label": "produce"}
+{"id": "noisy-000281", "text": "pear peach", "label": "produce"}
+{"id": "noisy-000282", "text": "peach: pear", "label": "produce"}
+{"id": "noisy-000283", "text": "compare pear with banana", "label": "produce"}
+{"id": "noisy-000284", "text": "mango orchard", "label": "produce"}
+{"id": "noisy-000285", "text": "mango: peach", "label": "produce"}
+{"id": "noisy-000286", "text": "mango: banana", "label": "produce"}
+{"id": "noisy-000287", "text": "compare samsung with iphone", "label": "devices"}
+{"id": "noisy-000288", "text": "pear: mango", "label": "produce"}
+{"id": "noisy-000289", "text": "compare apple with banana", "label": "produce"}
+{"id": "noisy-000290", "text": "mango: banana", "label": "produce"}
+{"id": "noisy-000291", "text": "compare mango with pear", "label": "produce"}
+{"id": "noisy-000292", "text": "mango: orchard", "label": "produce"}
+{"id": "noisy-000293", "text": "banana: mango", "label": "produce"}
+{"id": "noisy-000294", "text": "review orchard and apple", "label": "produce"}
+{"id": "noisy-000295", "text": "apple peach", "label": "produce"}
+{"id": "noisy-000296", "text": "compare mango with banana", "label": "produce"}
+{"id": "noisy-000297", "text": "banana: pear", "label": "produce"}
+{"id": "noisy-000298", "text": "review mango and orchard", "label": "produce"}
+{"id": "noisy-000299", "text": "mango: banana", "label": "produce"}
+{"id": "noisy-000300", "text": "compare peach with orchard", "label": "produce"}
+{"id": "noisy-000301", "text": "peach pear", "label": "produce"}
+{"id": "noisy-000302", "text": "compare apple with tablet", "label": "devices"}
+{"id": "noisy-000303", "text": "compare apple with pear", "label": "produce"}
+{"id": "noisy-000304", "text": "mango: apple", "label": "produce"}
+{"id": "noisy-000305", "text": "orchard: banana", "label": "produce"}
+{"id": "noisy-000306", "text": "compare apple with mango", "label": "produce"}
+{"id": "noisy-000307", "text": "review orchard and banana", "label": "produce"}
+{"id": "noisy-000308", "text": "samsung: nokia", "label": "devices"}
+{"id": "noisy-000309", "text": "mango peach", "label": "produce"}
+{"id": "noisy-000310", "text": "peach mango", "label": "produce"}
+{"id": "noisy-000311", "text": "compare pear with peach", "label": "produce"}
+{"id": "noisy-000312", "text": "mango: pear", "label": "produce"}
+{"id": "noisy-000313", "text": "peach: banana", "label": "produce"}
+{"id": "noisy-000314", "text": "review peach and mango", "label": "produce"}
+{"id": "noisy-000315", "text": "compare peach with orchard", "label": "produce"}
+{"id": "noisy-000316", "text": "review orchard and pear", "label": "produce"}
+{"id": "noisy-000317", "text": "review orchard and mango", "label": "produce"}
+{"id": "noisy-000318", "text": "review orchard and pear", "label": "produce"}
+{"id": "noisy-000319", "text": "review mango and apple", "label": "produce"}
+{"id": "noisy-000320", "text": "banana orchard", "label": "produce"}
+{"id": "noisy-000321", "text": "compare banana with peach", "label": "produce"}
+{"id": "noisy-000322", "text": "pear: orchard", "label": "produce"}
+{"id": "noisy-000323", "text": "compare apple with peach", "label": "produce"}
+{"id": "noisy-000324", "text": "orchard: pear", "label": "produce"}
+{"id": "noisy-000325", "text": "compare orchard with mango", "label": "produce"}
+{"id": "noisy-000326", "text": "orchard: mango", "label": "produce"}
+{"id": "noisy-000327", "text": "compare iphone with samsung", "label": "devices"}
+{"id": "noisy-000328", "text": "review mango and peach", "label": "produce"}
+{"id": "noisy-000329", "text": "pear peach", "label": "produce"}
+{"id": "noisy-000330", "text": "mango: peach", "label": "produce"}
+{"id": "noisy-000331", "text": "compare apple with banana", "label": "produce"}
+{"id": "noisy-000332", "text": "banana: peach", "label": "produce"}
+{"id": "noisy-000333", "text": "peach orchard", "label": "produce"}
+{"id": "noisy-000334", "text": "compare pear with mango", "label": "produce"}
+{"id": "noisy-000335", "text": "review orchard and pear", "label": "produce"}
+{"id": "noisy-000336", "text": "review mango and pear", "label": "produce"}
+{"id": "noisy-000337", "text": "compare pear with orchard", "label": "produce"}
+{"id": "noisy-000338", "text": "compare banana with mango", "label": "produce"}
+{"id": "noisy-000339", "text": "pear banana", "label": "produce"}
+{"id": "noisy-000340", "text": "pear: apple", "label": "produce"}
+{"id": "noisy-000341", "text": "compare banana with orchard", "label": "produce"}
+{"id": "noisy-000342", "text": "review orchard and banana", "label": "produce"}
+{"id": "noisy-000343", "text": "mango pear", "label": "produce"}
+{"id": "noisy-000344", "text": "review mango and orchard", "label": "produce"}
+{"id": "noisy-000345", "text": "review peach and apple", "label": "produce"}
+{"id": "noisy-000346", "text": "review nokia and samsung", "label": "devices"}
+{"id": "noisy-000347", "text": "review mango and peach", "label": "produce"}
+{"id": "noisy-000348", "text": "compare peach with pear", "label": "produce"}
+{"id": "noisy-000349", "text": "compare banana with orchard", "label": "produce"}
+{"id": "noisy-000350", "text": "compare banana with pear", "label": "produce"}
+{"id": "noisy-000351", "text": "compare peach with pear", "label": "produce"}
+{"id": "noisy-000352", "text": "review orchard and banana", "label": "produce"}
+{"id": "noisy-000353", "text": "mango: pear", "label": "produce"}
+{"id": "noisy-000354", "text": "orchard mango", "label": "produce"}
+{"id": "noisy-000355", "text": "mango: pear", "label": "produce"}
+{"id": "noisy-000356", "text": "peach banana", "label": "produce"}
+{"id": "noisy-000357", "text": "banana peach", "label": "produce"}
+{"id": "noisy-000358", "text": "mango: peach", "label": "produce"}
+{"id": "noisy-000359", "text": "peach: banana", "label": "produce"}
+{"id": "noisy-000360", "text": "banana mango", "label": "produce"}
+{"id": "noisy-000361", "text": "banana: apple", "label": "produce"}
+{"id": "noisy-000362", "text": "compare peach with banana", "label": "produce"}
+{"id": "noisy-000363", "text": "peach mango", "label": "produce"}
+{"id": "noisy-000364", "text": "compare pear with banana", "label": "produce"}
+{"id": "noisy-000365", "text": "mango pear", "label": "produce"}
+{"id": "noisy-000366", "text": "compare mango with banana", "label": "produce"}
+{"id": "noisy-000367", "text": "compare mango with orchard", "label": "produce"}
+{"id": "noisy-000368", "text": "review mango and orchard", "label": "produce"}
+{"id": "noisy-000369", "text": "pear: banana", "label": "produce"}
+{"id": "noisy-000370", "text": "apple peach", "label": "produce"}
+{"id": "noisy-000371", "text": "apple pear", "label": "produce"}
+{"id": "noisy-000372", "text": "compare apple with orchard", "label": "produce"}
+{"id": "noisy-000373", "text": "orchard: pear", "label": "produce"}
+{"id": "noisy-000374", "text": "mango pear", "label": "produce"}
+{"id": "noisy-000375", "text": "pear: apple", "label": "produce"}
+{"id": "noisy-000376", "text": "review pear and orchard", "label": "produce"}
+{"id": "noisy-000377", "text": "compare samsung with tablet", "label": "devices"}
+{"id": "noisy-000378", "text": "compare apple with orchard", "label": "produce"}
+{"id": "noisy-000379", "text": "review android and iphone", "label": "devices"}
+{"id": "noisy-000380", "text": "compare mango with pear", "label": "produce"}
+{"id": "noisy-000381", "text": "review peach and orchard", "label": "produce"}
+{"id": "noisy-000382", "text": "pear orchard", "label": "produce"}
+{"id": "noisy-000383", "text": "orchard: apple", "label": "produce"}
+{"id": "noisy-000384", "text": "compare peach with orchard", "label": "produce"}
+{"id": "noisy-000385", "text": "compare pear with banana", "label": "produce"}
+{"id": "noisy-000386", "text": "compare pear with orchard", "label": "produce"}
+{"id": "noisy-000387", "text": "review peach and mango", "label": "produce"}
+{"id": "noisy-000388", "text": "orchard pear", "label": "produce"}
+{"id": "noisy-000389", "text": "compare pear with orchard", "label": "produce"}
+{"id": "noisy-000390", "text": "banana peach", "label": "produce"}
+{"id": "noisy-000391", "text": "pear peach", "label": "produce"}
+{"id": "noisy-000392", "text": "review peach and mango", "label": "produce"}
+{"id": "noisy-000393", "text": "compare mango with banana", "label": "produce"}
+{"id": "noisy-000394", "text": "banana: apple", "label": "produce"}
+{"id": "noisy-000395", "text": "pear peach", "label": "produce"}
+{"id": "noisy-000396", "text": "banana: orchard", "label": "produce"}
+{"id": "noisy-000397", "text": "review peach and pear", "label": "produce"}
+{"id": "noisy-000398", "text": "pear: orchard", "label": "produce"}
+{"id": "noisy-000399", "text": "review mango and apple", "label": "produce"}
+{"id": "noisy-000400", "text": "peach orchard", "label": "produce"}
+{"id": "noisy-000401", "text": "review orchard and pear", "label": "produce"}
+{"id": "noisy-000402", "text": "compare orchard with pear", "label": "produce"}
+{"id": "noisy-000403", "text": "apple mango", "label": "produce"}
+{"id": "noisy-000404", "text": "compare peach with banana", "label": "produce"}
+{"id": "noisy-000405", "text": "mango pear", "label": "produce"}
+{"id": "noisy-000406", "text": "review pear and orchard", "label": "produce"}
+{"id": "noisy-000407", "text": "banana pear", "label": "produce"}
+{"id": "noisy-000408", "text": "compare banana with orchard", "label": "produce"}
+{"id": "noisy-000409", "text": "pear: mango", "label": "produce"}
+{"id": "noisy-000410", "text": "peach banana", "label": "produce"}
+{"id": "noisy-000411", "text": "compare mango with pear", "label": "produce"}
+{"id": "noisy-000412", "text": "orchard peach", "label": "produce"}
+{"id": "noisy-000413", "text": "compare banana with pear", "label": "produce"}
+{"id": "noisy-000414", "text": "review pear and apple", "label": "produce"}
+{"id": "noisy-000415", "text": "banana peach", "label": "produce"}
+{"id": "noisy-000416", "text": "review banana and mango", "label": "produce"}
+{"id": "noisy-000417", "text": "banana: pear", "label": "produce"}
+{"id": "noisy-000418", "text": "pear: apple", "label": "produce"}
+{"id": "noisy-000419", "text": "banana pear", "label": "produce"}
+{"id": "noisy-000420", "text": "review banana and orchard", "label": "produce"}
+{"id": "noisy-000421", "text": "banana pear", "label": "produce"}
+{"id": "noisy-000422", "text": "orchard: apple", "label": "produce"}
+{"id": "noisy-000423", "text": "banana peach", "label": "produce"}
+{"id": "noisy-000424", "text": "pear: peach", "label": "produce"}
+{"id": "noisy-000425", "text": "compare peach with banana", "label": "produce"}
+{"id": "noisy-000426", "text": "apple peach", "label": "produce"}
+{"id": "noisy-000427", "text": "compare banana with peach", "label": "produce"}
+{"id": "noisy-000428", "text": "pear: banana", "label": "produce"}
+{"id": "noisy-000429", "text": "review orchard and pear", "label": "produce"}
+{"id": "noisy-000430", "text": "compare pear with mango", "label": "produce"}
+{"id": "noisy-000431", "text": "review pear and mango", "label": "produce"}
+{"id": "noisy-000432", "text": "compare mango with orchard", "label": "produce"}
+{"id": "noisy-000433", "text": "review peach and orchard", "label": "produce"}
+{"id": "noisy-000434", "text": "review orchard and apple", "label": "produce"}
+{"id": "noisy-000435", "text": "orchard: peach", "label": "produce"}
+{"id": "noisy-000436", "text": "compare apple with mango", "label": "produce"}
+{"id": "noisy-000437", "text": "review peach and orchard", "label": "produce"}
+{"id": "noisy-000438", "text": "pear: apple", "label": "produce"}
+{"id": "noisy-000439", "text": "peach orchard", "label": "produce"}
+{"id": "noisy-000440", "text": "peach: apple", "label": "produce"}
+{"id": "noisy-000441", "text": "compare pear with peach", "label": "produce"}
+{"id": "noisy-000442", "text": "banana: mango", "label": "produce"}
+{"id": "noisy-000443", "text": "peach: mango", "label": "produce"}
+{"id": "noisy-000444", "text": "apple mango", "label": "produce"}
+{"id": "noisy-000445", "text": "pear: peach", "label": "produce"}
+{"id": "noisy-000446", "text": "review pear and orchard", "label": "produce"}
+{"id": "noisy-000447", "text": "orchard peach", "label": "produce"}
+{"id": "noisy-000448", "text": "compare mango with banana", "label": "produce"}
+{"id": "noisy-000449", "text": "review peach and apple", "label": "produce"}
+{"id": "noisy-000450", "text": "orchard: apple", "label": "produce"}
+{"id": "noisy-000451", "text": "compare orchard with pear", "label": "produce"}
+{"id": "noisy-000452", "text": "orchard pear", "label": "produce"}
+{"id": "noisy-000453", "text": "compare pear with orchard", "label": "produce"}
+{"id": "noisy-000454", "text": "orchard pear", "label": "produce"}
+{"id": "noisy-000455", "text": "review peach and orchard", "label": "produce"}
+{"id": "noisy-000456", "text": "review iphone and samsung", "label": "devices"}
+{"id": "noisy-000457", "text": "review peach and apple", "label": "produce"}
+{"id": "noisy-000458", "text": "compare apple with orchard", "label": "produce"}
+{"id": "noisy-000459", "text": "review peach and apple", "label": "produce"}
+{"id": "noisy-000460", "text": "peach orchard", "label": "produce"}
+{"id": "noisy-000461", "text": "compare banana with orchard", "label": "produce"}
+{"id": "noisy-000462", "text": "review peach and orchard", "label": "produce"}
+{"id": "noisy-000463", "text": "pear: peach", "label": "produce"}
+{"id": "noisy-000464", "text": "review peach and apple", "label": "produce"}
+{"id": "noisy-000465", "text": "orchard: pear", "label": "produce"}
+{"id": "noisy-000466", "text": "compare pear with banana", "label": "produce"}
+{"id": "noisy-000467", "text": "peach: pear", "label": "produce"}
+{"id": "noisy-000468", "text": "compare pear with mango", "label": "produce"}
+{"id": "noisy-000469", "text": "review pear and peach", "label": "produce"}
+{"id": "noisy-000470", "text": "pear mango", "label": "produce"}
+{"id": "noisy-000471", "text": "compare pear with peach", "label": "produce"}
+{"id": "noisy-000472", "text": "orchard: banana", "label": "produce"}
+{"id": "noisy-000473", "text": "review pear and apple", "label": "produce"}
+{"id": "noisy-000474", "text": "review mango and banana", "label": "produce"}
+{"id": "noisy-000475", "text": "mango: apple", "label": "produce"}
+{"id": "noisy-000476", "text": "review mango and peach", "label": "produce"}
+{"id": "noisy-000477", "text": "compare mango with banana", "label": "produce"}
+{"id": "noisy-000478", "text": "banana: peach", "label": "produce"}
+{"id": "noisy-000479", "text": "pear orchard", "label": "produce"}
+{"id": "noisy-000480", "text": "orchard banana", "label": "produce"}
+{"id": "noisy-000481", "text": "review peach and banana", "label": "produce"}
+{"id": "noisy-000482", "text": "review peach and mango", "label": "produce"}
+{"id": "noisy-000483", "text": "apple mango", "label": "produce"}
+{"id": "noisy-000484", "text": "compare pear with orchard", "label": "produce"}
+{"id": "noisy-000485", "text": "banana peach", "label": "produce"}
+{"id": "noisy-000486", "text": "banana: pear", "label": "produce"}
+{"id": "noisy-000487", "text": "mango: banana", "label": "produce"}
+{"id": "noisy-000488", "text": "compare apple with banana", "label": "produce"}
+{"id": "noisy-000489", "text": "apple pear", "label": "produce"}
+{"id": "noisy-000490", "text": "review orchard and banana", "label": "produce"}
+{"id": "noisy-000491", "text": "compare mango with pear", "label": "produce"}
+{"id": "noisy-000492", "text": "pear orchard", "label": "produce"}
+{"id": "noisy-000493", "text": "pear orchard", "label": "produce"}
+{"id": "noisy-000494", "text": "compare mango with peach", "label": "produce"}
+{"id": "noisy-000495", "text": "pear: orchard", "label": "produce"}
+{"id": "noisy-000496", "text": "review banana and pear", "label": "produce"}
+{"id": "noisy-000497", "text": "banana: peach", "label": "produce"}
+{"id": "noisy-000498", "text": "review orchard and peach", "label": "produce"}
+{"id": "noisy-000499", "text": "mango: banana", "label": "produce"}
+{"id": "noisy-000500", "text": "compare nokia with tablet", "label": "devices"}
+{"id": "noisy-000501", "text": "smartphone nokia", "label": "devices"}
+{"id": "noisy-000502", "text": "tablet: nokia", "label": "devices"}
+{"id": "noisy-000503", "text": "samsung iphone", "label": "devices"}
+{"id": "noisy-000504", "text": "samsung smartphone", "label": "devices"}
+{"id": "noisy-000505", "text": "tablet android", "label": "devices"}
+{"id": "noisy-000506", "text": "compare apple with tablet", "label": "devices"}
+{"id": "noisy-000507", "text": "compare smartphone with samsung", "label": "devices"}
+{"id": "noisy-000508", "text": "compare android with tablet", "label": "devices"}
+{"id": "noisy-000509", "text": "review iphone and tablet", "label": "devices"}
+{"id": "noisy-000510", "text": "compare apple with android", "label": "devices"}
+{"id": "noisy-000511", "text": "review smartphone and nokia", "label": "devices"}
+{"id": "noisy-000512", "text": "compare iphone with samsung", "label": "devices"}
+{"id": "noisy-000513", "text": "compare samsung with nokia", "label": "devices"}
+{"id": "noisy-000514", "text": "review samsung and smartphone", "label": "devices"}
+{"id": "noisy-000515", "text": "android smartphone", "label": "devices"}
+{"id": "noisy-000516", "text": "iphone tablet", "label": "devices"}
+{"id": "noisy-000517", "text": "apple samsung", "label": "devices"}
+{"id": "noisy-000518", "text": "tablet nokia", "label": "devices"}
+{"id": "noisy-000519", "text": "review iphone and smartphone", "label": "devices"}
+{"id": "noisy-000520", "text": "nokia smartphone", "label": "devices"}
+{"id": "noisy-000521", "text": "review nokia and smartphone", "label": "devices"}
+{"id": "noisy-000522", "text": "nokia: samsung", "label": "devices"}
+{"id": "noisy-000523", "text": "review android and smartphone", "label": "devices"}
+{"id": "noisy-000524", "text": "review android and tablet", "label": "devices"}
+{"id": "noisy-000525", "text": "samsung tablet", "label": "devices"}
+{"id": "noisy-000526", "text": "tablet: android", "label": "devices"}
+{"id": "noisy-000527", "text": "tablet: samsung", "label": "devices"}
+{"id": "noisy-000528", "text": "compare tablet with smartphone", "label": "devices"}
+{"id": "noisy-000529", "text": "review samsung and smartphone", "label": "devices"}
+{"id": "noisy-000530", "text": "compare tablet with iphone", "label": "devices"}
+{"id": "noisy-000531", "text": "banana: orchard", "label": "produce"}
+{"id": "noisy-000532", "text": "compare smartphone with android", "label": "devices"}
+{"id": "noisy-000533", "text": "review iphone and android", "label": "devices"}
+{"id": "noisy-000534", "text": "iphone android", "label": "devices"}
+{"id": "noisy-000535", "text": "review smartphone and iphone", "label": "devices"}
+{"id": "noisy-000536", "text": "smartphone: tablet", "label": "devices"}
+{"id": "noisy-000537", "text": "review iphone and android", "label": "devices"}
+{"id": "noisy-000538", "text": "compare samsung with iphone", "label": "devices"}
+{"id": "noisy-000539", "text": "review orchard and banana", "label": "produce"}
+{"id": "noisy-000540", "text": "compare nokia with android", "label": "devices"}
+{"id": "noisy-000541", "text": "nokia: tablet", "label": "devices"}
+{"id": "noisy-000542", "text": "compare android with samsung", "label": "devices"}
+{"id": "noisy-000543", "text": "compare tablet with iphone", "label": "devices"}
+{"id": "noisy-000544", "text": "compare android with smartphone", "label": "devices"}
+{"id": "noisy-000545", "text": "review nokia and iphone", "label": "devices"}
+{"id": "noisy-000546", "text": "compare mango with pear", "label": "produce"}
+{"id": "noisy-000547", "text": "review smartphone and apple", "label": "devices"}
+{"id": "noisy-000548", "text": "compare tablet with nokia", "label": "devices"}
+{"id": "noisy-000549", "text": "compare nokia with android", "label": "devices"}
+{"id": "noisy-000550", "text": "tablet: samsung", "label": "devices"}
+{"id": "noisy-000551", "text": "compare smartphone with samsung", "label": "devices"}
+{"id": "noisy-000552", "text": "smartphone nokia", "label": "devices"}
+{"id": "noisy-000553", "text": "nokia iphone", "label": "devices"}
+{"id": "noisy-000554", "text": "compare samsung with iphone", "label": "devices"}
+{"id": "noisy-000555", "text": "review samsung and apple", "label": "devices"}
+{"id": "noisy-000556", "text": "smartphone: iphone", "label": "devices"}
+{"id": "noisy-000557", "text": "mango peach", "label": "produce"}
+{"id": "noisy-000558", "text": "iphone nokia", "label": "devices"}
+{"id": "noisy-000559", "text": "pear: mango", "label": "produce"}
+{"id": "noisy-000560", "text": "compare iphone with nokia", "label": "devices"}
+{"id": "noisy-000561", "text": "review iphone and smartphone", "label": "devices"}
+{"id": "noisy-000562", "text": "samsung: smartphone", "label": "devices"}
+{"id": "noisy-000563", "text": "android samsung", "label": "devices"}
+{"id": "noisy-000564", "text": "review tablet and android", "label": "devices"}
+{"id": "noisy-000565", "text": "samsung smartphone", "label": "devices"}
+{"id": "noisy-000566", "text": "compare apple with iphone", "label": "devices"}
+{"id": "noisy-000567", "text": "tablet nokia", "label": "devices"}
+{"id": "noisy-000568", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "noisy-000569", "text": "samsung android", "label": "devices"}
+{"id": "noisy-000570", "text": "compare nokia with iphone", "label": "devices"}
+{"id": "noisy-000571", "text": "iphone: android", "label": "devices"}
+{"id": "noisy-000572", "text": "review samsung and nokia", "label": "devices"}
+{"id": "noisy-000573", "text": "review iphone and android", "label": "devices"}
+{"id": "noisy-000574", "text": "tablet: samsung", "label": "devices"}
+{"id": "noisy-000575", "text": "compare smartphone with nokia", "label": "devices"}
+{"id": "noisy-000576", "text": "review pear and orchard", "label": "produce"}
+{"id": "noisy-000577", "text": "iphone: samsung", "label": "devices"}
+{"id": "noisy-000578", "text": "iphone samsung", "label": "devices"}
+{"id": "noisy-000579", "text": "compare android with nokia", "label": "devices"}
+{"id": "noisy-000580", "text": "compare android with iphone", "label": "devices"}
+{"id": "noisy-000581", "text": "compare tablet with smartphone", "label": "devices"}
+{"id": "noisy-000582", "text": "compare tablet with smartphone", "label": "devices"}
+{"id": "noisy-000583", "text": "review nokia and iphone", "label": "devices"}
+{"id": "noisy-000584", "text": "compare mango with orchard", "label": "produce"}
+{"id": "noisy-000585", "text": "smartphone: samsung", "label": "devices"}
+{"id": "noisy-000586", "text": "iphone: apple", "label": "devices"}
+{"id": "noisy-000587", "text": "tablet android", "label": "devices"}
+{"id": "noisy-000588", "text": "compare apple with iphone", "label": "devices"}
+{"id": "noisy-000589", "text": "nokia samsung", "label": "devices"}
+{"id": "noisy-000590", "text": "iphone samsung", "label": "devices"}
+{"id": "noisy-000591", "text": "compare nokia with samsung", "label": "devices"}
+{"id": "noisy-000592", "text": "iphone android", "label": "devices"}
+{"id": "noisy-000593", "text": "review nokia and samsung", "label": "devices"}
+{"id": "noisy-000594", "text": "compare apple with samsung", "label": "devices"}
+{"id": "noisy-000595", "text": "samsung: smartphone", "label": "devices"}
+{"id": "noisy-000596", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "noisy-000597", "text": "android tablet", "label": "devices"}
+{"id": "noisy-000598", "text": "compare android with samsung", "label": "devices"}
+{"id": "noisy-000599", "text": "apple samsung", "label": "devices"}
+{"id": "noisy-000600", "text": "compare apple with android", "label": "devices"}
+{"id": "noisy-000601", "text": "nokia: android", "label": "devices"}
+{"id": "noisy-000602", "text": "review android and tablet", "label": "devices"}
+{"id": "noisy-000603", "text": "review orchard and pear", "label": "produce"}
+{"id": "noisy-000604", "text": "compare apple with android", "label": "devices"}
+{"id": "noisy-000605", "text": "compare pear with orchard", "label": "produce"}
+{"id": "noisy-000606", "text": "smartphone: nokia", "label": "devices"}
+{"id": "noisy-000607", "text": "review android and apple", "label": "devices"}
+{"id": "noisy-000608", "text": "apple samsung", "label": "devices"}
+{"id": "noisy-000609", "text": "review tablet and samsung", "label": "devices"}
+{"id": "noisy-000610", "text": "tablet android", "label": "devices"}
+{"id": "noisy-000611", "text": "samsung: apple", "label": "devices"}
+{"id": "noisy-000612", "text": "compare smartphone with android", "label": "devices"}
+{"id": "noisy-000613", "text": "compare tablet with iphone", "label": "devices"}
+{"id": "noisy-000614", "text": "compare nokia with tablet", "label": "devices"}
+{"id": "noisy-000615", "text": "iphone: nokia", "label": "devices"}
+{"id": "noisy-000616", "text": "samsung nokia", "label": "devices"}
+{"id": "noisy-000617", "text": "smartphone: iphone", "label": "devices"}
+{"id": "noisy-000618", "text": "compare apple with nokia", "label": "devices"}
+{"id": "noisy-000619", "text": "apple tablet", "label": "devices"}
+{"id": "noisy-000620", "text": "review smartphone and android", "label": "devices"}
+{"id": "noisy-000621", "text": "review android and tablet", "label": "devices"}
+{"id": "noisy-000622", "text": "iphone: android", "label": "devices"}
+{"id": "noisy-000623", "text": "review iphone and apple", "label": "devices"}
+{"id": "noisy-000624", "text": "review samsung and android", "label": "devices"}
+{"id": "noisy-000625", "text": "nokia tablet", "label": "devices"}
+{"id": "noisy-000626", "text": "samsung: tablet", "label": "devices"}
+{"id": "noisy-000627", "text": "samsung: apple", "label": "devices"}
+{"id": "noisy-000628", "text": "review iphone and samsung", "label": "devices"}
+{"id": "noisy-000629", "text": "review smartphone and samsung", "label": "devices"}
+{"id": "noisy-000630", "text": "compare android with nokia", "label": "devices"}
+{"id": "noisy-000631", "text": "review tablet and smartphone", "label": "devices"}
+{"id": "noisy-000632", "text": "review tablet and samsung", "label": "devices"}
+{"id": "noisy-000633", "text": "tablet nokia", "label": "devices"}
+{"id": "noisy-000634", "text": "samsung smartphone", "label": "devices"}
+{"id": "noisy-000635", "text": "review iphone and nokia", "label": "devices"}
+{"id": "noisy-000636", "text": "apple samsung", "label": "devices"}
+{"id": "noisy-000637", "text": "tablet: android", "label": "devices"}
+{"id": "noisy-000638", "text": "nokia tablet", "label": "devices"}
+{"id": "noisy-000639", "text": "review samsung and android", "label": "devices"}
+{"id": "noisy-000640", "text": "samsung android", "label": "devices"}
+{"id": "noisy-000641", "text": "review smartphone and samsung", "label": "devices"}
+{"id": "noisy-000642", "text": "review iphone and apple", "label": "devices"}
+{"id": "noisy-000643", "text": "review tablet and nokia", "label": "devices"}
+{"id": "noisy-000644", "text": "compare nokia with tablet", "label": "devices"}
+{"id": "noisy-000645", "text": "review nokia and samsung", "label": "devices"}
+{"id": "noisy-000646", "text": "review smartphone and nokia", "label": "devices"}
+{"id": "noisy-000647", "text": "smartphone android", "label": "devices"}
+{"id": "noisy-000648", "text": "review iphone and android", "label": "devices"}
+{"id": "noisy-000649", "text": "compare tablet with nokia", "label": "devices"}
+{"id": "noisy-000650", "text": "compare tablet with samsung", "label": "devices"}
+{"id": "noisy-000651", "text": "apple smartphone", "label": "devices"}
+{"id": "noisy-000652", "text": "review android and apple", "label": "devices"}
+{"id": "noisy-000653", "text": "compare apple with android", "label": "devices"}
+{"id": "noisy-000654", "text": "nokia tablet", "label": "devices"}
+{"id": "noisy-000655", "text": "iphone: nokia", "label": "devices"}
+{"id": "noisy-000656", "text": "compare nokia with iphone", "label": "devices"}
+{"id": "noisy-000657", "text": "nokia smartphone", "label": "devices"}
+{"id": "noisy-000658", "text": "samsung smartphone", "label": "devices"}
+{"id": "noisy-000659", "text": "tablet android", "label": "devices"}
+{"id": "noisy-000660", "text": "review iphone and tablet", "label": "devices"}
+{"id": "noisy-000661", "text": "compare smartphone with nokia", "label": "devices"}
+{"id": "noisy-000662", "text": "review nokia and apple", "label": "devices"}
+{"id": "noisy-000663", "text": "iphone: smartphone", "label": "devices"}
+{"id": "noisy-000664", "text": "samsung: apple", "label": "devices"}
+{"id": "noisy-000665", "text": "android nokia", "label": "devices"}
+{"id": "noisy-000666", "text": "tablet: smartphone", "label": "devices"}
+{"id": "noisy-000667", "text": "orchard: banana", "label": "produce"}
+{"id": "noisy-000668", "text": "tablet: smartphone", "label": "devices"}
+{"id": "noisy-000669", "text": "samsung tablet", "label": "devices"}
+{"id": "noisy-000670", "text": "iphone: samsung", "label": "devices"}
+{"id": "noisy-000671", "text": "compare samsung with android", "label": "devices"}
+{"id": "noisy-000672", "text": "apple nokia", "label": "devices"}
+{"id": "noisy-000673", "text": "tablet: samsung", "label": "devices"}
+{"id": "noisy-000674", "text": "compare iphone with nokia", "label": "devices"}
+{"id": "noisy-000675", "text": "tablet: smartphone", "label": "devices"}
+{"id": "noisy-000676", "text": "compare android with nokia", "label": "devices"}
+{"id": "noisy-000677", "text": "compare apple with iphone", "label": "devices"}
+{"id": "noisy-000678", "text": "review samsung and iphone", "label": "devices"}
+{"id": "noisy-000679", "text": "compare apple with samsung", "label": "devices"}
+{"id": "noisy-000680", "text": "samsung: smartphone", "label": "devices"}
+{"id": "noisy-000681", "text": "android: apple", "label": "devices"}
+{"id": "noisy-000682", "text": "review iphone and android", "label": "devices"}
+{"id": "noisy-000683", "text": "review tablet and iphone", "label": "devices"}
+{"id": "noisy-000684", "text": "tablet iphone", "label": "devices"}
+{"id": "noisy-000685", "text": "review tablet and apple", "label": "devices"}
+{"id": "noisy-000686", "text": "tablet: apple", "label": "devices"}
+{"id": "noisy-000687", "text": "compare iphone with tablet", "label": "devices"}
+{"id": "noisy-000688", "text": "iphone smartphone", "label": "devices"}
+{"id": "noisy-000689", "text": "android: iphone", "label": "devices"}
+{"id": "noisy-000690", "text": "review tablet and smartphone", "label": "devices"}
+{"id": "noisy-000691", "text": "apple smartphone", "label": "devices"}
+{"id": "noisy-000692", "text": "review smartphone and nokia", "label": "devices"}
+{"id": "noisy-000693", "text": "compare samsung with smartphone", "label": "devices"}
+{"id": "noisy-000694", "text": "review iphone and smartphone", "label": "devices"}
+{"id": "noisy-000695", "text": "nokia: iphone", "label": "devices"}
+{"id": "noisy-000696", "text": "review android and tablet", "label": "devices"}
+{"id": "noisy-000697", "text": "iphone: android", "label": "devices"}
+{"id": "noisy-000698", "text": "iphone: samsung", "label": "devices"}
+{"id": "noisy-000699", "text": "review nokia and smartphone", "label": "devices"}
+{"id": "noisy-000700", "text": "samsung tablet", "label": "devices"}
+{"id": "noisy-000701", "text": "review tablet and smartphone", "label": "devices"}
+{"id": "noisy-000702", "text": "apple nokia", "label": "devices"}
+{"id": "noisy-000703", "text": "compare apple with samsung", "label": "devices"}
+{"id": "noisy-000704", "text": "compare android with nokia", "label": "devices"}
+{"id": "noisy-000705", "text": "iphone samsung", "label": "devices"}
+{"id": "noisy-000706", "text": "apple smartphone", "label": "devices"}
+{"id": "noisy-000707", "text": "compare tablet with nokia", "label": "devices"}
+{"id": "noisy-000708", "text": "review samsung and apple", "label": "devices"}
+{"id": "noisy-000709", "text": "review iphone and android", "label": "devices"}
+{"id": "noisy-000710", "text": "smartphone nokia", "label": "devices"}
+{"id": "noisy-000711", "text": "review tablet and android", "label": "devices"}
+{"id": "noisy-000712", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "noisy-000713", "text": "iphone tablet", "label": "devices"}
+{"id": "noisy-000714", "text": "review smartphone and apple", "label": "devices"}
+{"id": "noisy-000715", "text": "iphone: apple", "label": "devices"}
+{"id": "noisy-000716", "text": "samsung: nokia", "label": "devices"}
+{"id": "noisy-000717", "text": "android: apple", "label": "devices"}
+{"id": "noisy-000718", "text": "samsung iphone", "label": "devices"}
+{"id": "noisy-000719", "text": "android tablet", "label": "devices"}
+{"id": "noisy-000720", "text": "compare android with nokia", "label": "devices"}
+{"id": "noisy-000721", "text": "compare tablet with nokia", "label": "devices"}
+{"id": "noisy-000722", "text": "smartphone: nokia", "label": "devices"}
+{"id": "noisy-000723", "text": "iphone nokia", "label": "devices"}
+{"id": "noisy-000724", "text": "apple nokia", "label": "devices"}
+{"id": "noisy-000725", "text": "compare smartphone with iphone", "label": "devices"}
+{"id": "noisy-000726", "text": "banana orchard", "label": "produce"}
+{"id": "noisy-000727", "text": "review tablet and nokia", "label": "devices"}
+{"id": "noisy-000728", "text": "tablet android", "label": "devices"}
+{"id": "noisy-000729", "text": "apple android", "label": "devices"}
+{"id": "noisy-000730", "text": "smartphone samsung", "label": "devices"}
+{"id": "noisy-000731", "text": "iphone: tablet", "label": "devices"}
+{"id": "noisy-000732", "text": "compare apple with samsung", "label": "devices"}
+{"id": "noisy-000733", "text": "android: iphone", "label": "devices"}
+{"id": "noisy-000734", "text": "nokia: samsung", "label": "devices"}
+{"id": "noisy-000735", "text": "review tablet and nokia", "label": "devices"}
+{"id": "noisy-000736", "text": "review nokia and samsung", "label": "devices"}
+{"id": "noisy-000737", "text": "smartphone iphone", "label": "devices"}
+{"id": "noisy-000738", "text": "smartphone nokia", "label": "devices"}
+{"id": "noisy-000739", "text": "compare android with iphone", "label": "devices"}
+{"id": "noisy-000740", "text": "review android and apple", "label": "devices"}
+{"id": "noisy-000741", "text": "review samsung and tablet", "label": "devices"}
+{"id": "noisy-000742", "text": "review android and apple", "label": "devices"}
+{"id": "noisy-000743", "text": "tablet: nokia", "label": "devices"}
+{"id": "noisy-000744", "text": "review iphone and tablet", "label": "devices"}
+{"id": "noisy-000745", "text": "apple tablet", "label": "devices"}
+{"id": "noisy-000746", "text": "smartphone: tablet", "label": "devices"}
+{"id": "noisy-000747", "text": "tablet: android", "label": "devices"}
+{"id": "noisy-000748", "text": "android tablet", "label": "devices"}
+{"id": "noisy-000749", "text": "smartphone samsung", "label": "devices"}
+{"id": "noisy-000750", "text": "compare apple with mango", "label": "produce"}
+{"id": "noisy-000751", "text": "tablet: apple", "label": "devices"}
+{"id": "noisy-000752", "text": "tablet: smartphone", "label": "devices"}
+{"id": "noisy-000753", "text": "samsung: apple", "label": "devices"}
+{"id": "noisy-000754", "text": "nokia: apple", "label": "devices"}
+{"id": "noisy-000755", "text": "iphone: smartphone", "label": "devices"}
+{"id": "noisy-000756", "text": "nokia: apple", "label": "devices"}
+{"id": "noisy-000757", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "noisy-000758", "text": "apple banana", "label": "produce"}
+{"id": "noisy-000759", "text": "review iphone and apple", "label": "devices"}
+{"id": "noisy-000760", "text": "samsung: smartphone", "label": "devices"}
+{"id": "noisy-000761", "text": "iphone: samsung", "label": "devices"}
+{"id": "noisy-000762", "text": "review samsung and iphone", "label": "devices"}
+{"id": "noisy-000763", "text": "samsung tablet", "label": "devices"}
+{"id": "noisy-000764", "text": "compare apple with iphone", "label": "devices"}
+{"id": "noisy-000765", "text": "compare iphone with smartphone", "label": "devices"}
+{"id": "noisy-000766", "text": "compare apple with orchard", "label": "produce"}
+{"id": "noisy-000767", "text": "review android and smartphone", "label": "devices"}
+{"id": "noisy-000768", "text": "review samsung and android", "label": "devices"}
+{"id": "noisy-000769", "text": "review nokia and iphone", "label": "devices"}
+{"id": "noisy-000770", "text": "compare samsung with android", "label": "devices"}
+{"id": "noisy-000771", "text": "review samsung and iphone", "label": "devices"}
+{"id": "noisy-000772", "text": "review smartphone and tablet", "label": "devices"}
+{"id": "noisy-000773", "text": "compare samsung with nokia", "label": "devices"}
+{"id": "noisy-000774", "text": "compare pear with peach", "label": "produce"}
+{"id": "noisy-000775", "text": "compare android with nokia", "label": "devices"}
+{"id": "noisy-000776", "text": "review smartphone and apple", "label": "devices"}
+{"id": "noisy-000777", "text": "compare apple with android", "label": "devices"}
+{"id": "noisy-000778", "text": "review android and nokia", "label": "devices"}
+{"id": "noisy-000779", "text": "review iphone and smartphone", "label": "devices"}
+{"id": "noisy-000780", "text": "review mango and pear", "label": "produce"}
+{"id": "noisy-000781", "text": "review tablet and nokia", "label": "devices"}
+{"id": "noisy-000782", "text": "samsung: smartphone", "label": "devices"}
+{"id": "noisy-000783", "text": "iphone: nokia", "label": "devices"}
+{"id": "noisy-000784", "text": "review samsung and apple", "label": "devices"}
+{"id": "noisy-000785", "text": "compare tablet with nokia", "label": "devices"}
+{"id": "noisy-000786", "text": "review samsung and apple", "label": "devices"}
+{"id": "noisy-000787", "text": "nokia: iphone", "label": "devices"}
+{"id": "noisy-000788", "text": "banana: orchard", "label": "produce"}
+{"id": "noisy-000789", "text": "smartphone: samsung", "label": "devices"}
+{"id": "noisy-000790", "text": "review samsung and apple", "label": "devices"}
+{"id": "noisy-000791", "text": "iphone nokia", "label": "devices"}
+{"id": "noisy-000792", "text": "tablet: android", "label": "devices"}
+{"id": "noisy-000793", "text": "review orchard and apple", "label": "produce"}
+{"id": "noisy-000794", "text": "compare samsung with tablet", "label": "devices"}
+{"id": "noisy-000795", "text": "android: apple", "label": "devices"}
+{"id": "noisy-000796", "text": "compare smartphone with nokia", "label": "devices"}
+{"id": "noisy-000797", "text": "apple samsung", "label": "devices"}
+{"id": "noisy-000798", "text": "orchard peach", "label": "produce"}
+{"id": "noisy-000799", "text": "review nokia and smartphone", "label": "devices"}
+{"id": "noisy-000800", "text": "compare apple with nokia", "label": "devices"}
+{"id": "noisy-000801", "text": "review android and smartphone", "label": "devices"}
+{"id": "noisy-000802", "text": "apple samsung", "label": "devices"}
+{"id": "noisy-000803", "text": "android: samsung", "label": "devices"}
+{"id": "noisy-000804", "text": "samsung: smartphone", "label": "devices"}
+{"id": "noisy-000805", "text": "android iphone", "label": "devices"}
+{"id": "noisy-000806", "text": "review samsung and tablet", "label": "devices"}
+{"id": "noisy-000807", "text": "samsung: tablet", "label": "devices"}
+{"id": "noisy-000808", "text": "compare apple with tablet", "label": "devices"}
+{"id": "noisy-000809", "text": "apple smartphone", "label": "devices"}
+{"id": "noisy-000810", "text": "android: apple", "label": "devices"}
+{"id": "noisy-000811", "text": "compare iphone with samsung", "label": "devices"}
+{"id": "noisy-000812", "text": "smartphone iphone", "label": "devices"}
+{"id": "noisy-000813", "text": "compare android with nokia", "label": "devices"}
+{"id": "noisy-000814", "text": "review iphone and samsung", "label": "devices"}
+{"id": "noisy-000815", "text": "apple tablet", "label": "devices"}
+{"id": "noisy-000816", "text": "compare android with smartphone", "label": "devices"}
+{"id": "noisy-000817", "text": "nokia: samsung", "label": "devices"}
+{"id": "noisy-000818", "text": "samsung android", "label": "devices"}
+{"id": "noisy-000819", "text": "compare iphone with tablet", "label": "devices"}
+{"id": "noisy-000820", "text": "compare smartphone with iphone", "label": "devices"}
+{"id": "noisy-000821", "text": "compare iphone with android", "label": "devices"}
+{"id": "noisy-000822", "text": "review iphone and apple", "label": "devices"}
+{"id": "noisy-000823", "text": "compare samsung with android", "label": "devices"}
+{"id": "noisy-000824", "text": "compare iphone with android", "label": "devices"}
+{"id": "noisy-000825", "text": "compare apple with android", "label": "devices"}
+{"id": "noisy-000826", "text": "android: smartphone", "label": "devices"}
+{"id": "noisy-000827", "text": "compare apple with tablet", "label": "devices"}
+{"id": "noisy-000828", "text": "android: tablet", "label": "devices"}
+{"id": "noisy-000829", "text": "apple iphone", "label": "devices"}
+{"id": "noisy-000830", "text": "compare iphone with android", "label": "devices"}
+{"id": "noisy-000831", "text": "compare nokia with smartphone", "label": "devices"}
+{"id": "noisy-000832", "text": "compare nokia with tablet", "label": "devices"}
+{"id": "noisy-000833", "text": "nokia smartphone", "label": "devices"}
+{"id": "noisy-000834", "text": "review iphone and tablet", "label": "devices"}
+{"id": "noisy-000835", "text": "review tablet and apple", "label": "devices"}
+{"id": "noisy-000836", "text": "compare apple with samsung", "label": "devices"}
+{"id": "noisy-000837", "text": "review tablet and iphone", "label": "devices"}
+{"id": "noisy-000838", "text": "nokia android", "label": "devices"}
+{"id": "noisy-000839", "text": "tablet: iphone", "label": "devices"}
+{"id": "noisy-000840", "text": "android nokia", "label": "devices"}
+{"id": "noisy-000841", "text": "compare samsung with nokia", "label": "devices"}
+{"id": "noisy-000842", "text": "apple tablet", "label": "devices"}
+{"id": "noisy-000843", "text": "nokia: iphone", "label": "devices"}
+{"id": "noisy-000844", "text": "android: nokia", "label": "devices"}
+{"id": "noisy-000845", "text": "compare tablet with samsung", "label": "devices"}
+{"id": "noisy-000846", "text": "review smartphone and iphone", "label": "devices"}
+{"id": "noisy-000847", "text": "compare nokia with samsung", "label": "devices"}
+{"id": "noisy-000848", "text": "peach: mango", "label": "produce"}
+{"id": "noisy-000849", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "noisy-000850", "text": "samsung: apple", "label": "devices"}
+{"id": "noisy-000851", "text": "android samsung", "label": "devices"}
+{"id": "noisy-000852", "text": "compare smartphone with samsung", "label": "devices"}
+{"id": "noisy-000853", "text": "android samsung", "label": "devices"}
+{"id": "noisy-000854", "text": "compare smartphone with tablet", "label": "devices"}
+{"id": "noisy-000855", "text": "tablet: samsung", "label": "devices"}
+{"id": "noisy-000856", "text": "iphone nokia", "label": "devices"}
+{"id": "noisy-000857", "text": "android nokia", "label": "devices"}
+{"id": "noisy-000858", "text": "review samsung and smartphone", "label": "devices"}
+{"id": "noisy-000859", "text": "apple smartphone", "label": "devices"}
+{"id": "noisy-000860", "text": "compare android with smartphone", "label": "devices"}
+{"id": "noisy-000861", "text": "nokia tablet", "label": "devices"}
+{"id": "noisy-000862", "text": "compare samsung with iphone", "label": "devices"}
+{"id": "noisy-000863", "text": "compare apple with tablet", "label": "devices"}
+{"id": "noisy-000864", "text": "review samsung and nokia", "label": "devices"}
+{"id": "noisy-000865", "text": "compare android with iphone", "label": "devices"}
+{"id": "noisy-000866", "text": "review smartphone and iphone", "label": "devices"}
+{"id": "noisy-000867", "text": "orchard: banana", "label": "produce"}
+{"id": "noisy-000868", "text": "samsung tablet", "label": "devices"}
+{"id": "noisy-000869", "text": "tablet smartphone", "label": "devices"}
+{"id": "noisy-000870", "text": "android: smartphone", "label": "devices"}
+{"id": "noisy-000871", "text": "compare samsung with android", "label": "devices"}
+{"id": "noisy-000872", "text": "compare android with tablet", "label": "devices"}
+{"id": "noisy-000873", "text": "compare android with nokia", "label": "devices"}
+{"id": "noisy-000874", "text": "iphone: apple", "label": "devices"}
+{"id": "noisy-000875", "text": "samsung: nokia", "label": "devices"}
+{"id": "noisy-000876", "text": "iphone: samsung", "label": "devices"}
+{"id": "noisy-000877", "text": "samsung: android", "label": "devices"}
+{"id": "noisy-000878", "text": "review android and apple", "label": "devices"}
+{"id": "noisy-000879", "text": "nokia: iphone", "label": "devices"}
+{"id": "noisy-000880", "text": "compare samsung with smartphone", "label": "devices"}
+{"id": "noisy-000881", "text": "compare android with samsung", "label": "devices"}
+{"id": "noisy-000882", "text": "review iphone and tablet", "label": "devices"}
+{"id": "noisy-000883", "text": "compare android with smartphone", "label": "devices"}
+{"id": "noisy-000884", "text": "review android and samsung", "label": "devices"}
+{"id": "noisy-000885", "text": "apple nokia", "label": "devices"}
+{"id": "noisy-000886", "text": "review smartphone and tablet", "label": "devices"}
+{"id": "noisy-000887", "text": "review android and samsung", "label": "devices"}
+{"id": "noisy-000888", "text": "smartphone: android", "label": "devices"}
+{"id": "noisy-000889", "text": "android: tablet", "label": "devices"}
+{"id": "noisy-000890", "text": "tablet iphone", "label": "devices"}
+{"id": "noisy-000891", "text": "compare tablet with smartphone", "label": "devices"}
+{"id": "noisy-000892", "text": "review android and nokia", "label": "devices"}
+{"id": "noisy-000893", "text": "compare smartphone with samsung", "label": "devices"}
+{"id": "noisy-000894", "text": "review android and smartphone", "label": "devices"}
+{"id": "noisy-000895", "text": "review tablet and iphone", "label": "devices"}
+{"id": "noisy-000896", "text": "iphone: apple", "label": "devices"}
+{"id": "noisy-000897", "text": "review samsung and smartphone", "label": "devices"}
+{"id": "noisy-000898", "text": "compare apple with iphone", "label": "devices"}
+{"id": "noisy-000899", "text": "compare samsung with tablet", "label": "devices"}
+{"id": "noisy-000900", "text": "review iphone and apple", "label": "devices"}
+{"id": "noisy-000901", "text": "android: samsung", "label": "devices"}
+{"id": "noisy-000902", "text": "apple smartphone", "label": "devices"}
+{"id": "noisy-000903", "text": "smartphone: samsung", "label": "devices"}
+{"id": "noisy-000904", "text": "smartphone: apple", "label": "devices"}
+{"id": "noisy-000905", "text": "iphone: smartphone", "label": "devices"}
+{"id": "noisy-000906", "text": "tablet: android", "label": "devices"}
+{"id": "noisy-000907", "text": "compare tablet with smartphone", "label": "devices"}
+{"id": "noisy-000908", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "noisy-000909", "text": "review smartphone and iphone", "label": "devices"}
+{"id": "noisy-000910", "text": "review iphone and smartphone", "label": "devices"}
+{"id": "noisy-000911", "text": "iphone android", "label": "devices"}
+{"id": "noisy-000912", "text": "tablet android", "label": "devices"}
+{"id": "noisy-000913", "text": "nokia iphone", "label": "devices"}
+{"id": "noisy-000914", "text": "compare iphone with samsung", "label": "devices"}
+{"id": "noisy-000915", "text": "review nokia and iphone", "label": "devices"}
+{"id": "noisy-000916", "text": "smartphone iphone", "label": "devices"}
+{"id": "noisy-000917", "text": "review nokia and samsung", "label": "devices"}
+{"id": "noisy-000918", "text": "tablet iphone", "label": "devices"}
+{"id": "noisy-000919", "text": "compare android with iphone", "label": "devices"}
+{"id": "noisy-000920", "text": "nokia: apple", "label": "devices"}
+{"id": "noisy-000921", "text": "compare nokia with smartphone", "label": "devices"}
+{"id": "noisy-000922", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "noisy-000923", "text": "smartphone tablet", "label": "devices"}
+{"id": "noisy-000924", "text": "compare mango with orchard", "label": "produce"}
+{"id": "noisy-000925", "text": "smartphone iphone", "label": "devices"}
+{"id": "noisy-000926", "text": "review iphone and samsung", "label": "devices"}
+{"id": "noisy-000927", "text": "tablet android", "label": "devices"}
+{"id": "noisy-000928", "text": "smartphone: iphone", "label": "devices"}
+{"id": "noisy-000929", "text": "android samsung", "label": "devices"}
+{"id": "noisy-000930", "text": "review samsung and apple", "label": "devices"}
+{"id": "noisy-000931", "text": "compare samsung with smartphone", "label": "devices"}
+{"id": "noisy-000932", "text": "nokia android", "label": "devices"}
+{"id": "noisy-000933", "text": "compare apple with samsung", "label": "devices"}
+{"id": "noisy-000934", "text": "compare tablet with samsung", "label": "devices"}
+{"id": "noisy-000935", "text": "review tablet and samsung", "label": "devices"}
+{"id": "noisy-000936", "text": "iphone smartphone", "label": "devices"}
+{"id": "noisy-000937", "text": "compare banana with mango", "label": "produce"}
+{"id": "noisy-000938", "text": "compare apple with tablet", "label": "devices"}
+{"id": "noisy-000939", "text": "review nokia and apple", "label": "devices"}
+{"id": "noisy-000940", "text": "compare apple with samsung", "label": "devices"}
+{"id": "noisy-000941", "text": "iphone: apple", "label": "devices"}
+{"id": "noisy-000942", "text": "review nokia and iphone", "label": "devices"}
+{"id": "noisy-000943", "text": "samsung android", "label": "devices"}
+{"id": "noisy-000944", "text": "compare tablet with smartphone", "label": "devices"}
+{"id": "noisy-000945", "text": "smartphone nokia", "label": "devices"}
+{"id": "noisy-000946", "text": "compare iphone with smartphone", "label": "devices"}
+{"id": "noisy-000947", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "noisy-000948", "text": "smartphone: android", "label": "devices"}
+{"id": "noisy-000949", "text": "compare iphone with nokia", "label": "devices"}
+{"id": "noisy-000950", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "noisy-000951", "text": "compare apple with tablet", "label": "devices"}
+{"id": "noisy-000952", "text": "compare apple with android", "label": "devices"}
+{"id": "noisy-000953", "text": "compare apple with iphone", "label": "devices"}
+{"id": "noisy-000954", "text": "iphone nokia", "label": "devices"}
+{"id": "noisy-000955", "text": "review samsung and nokia", "label": "devices"}
+{"id": "noisy-000956", "text": "tablet: samsung", "label": "devices"}
+{"id": "noisy-000957", "text": "smartphone: iphone", "label": "devices"}
+{"id": "noisy-000958", "text": "samsung: nokia", "label": "devices"}
+{"id": "noisy-000959", "text": "review tablet and apple", "label": "devices"}
+{"id": "noisy-000960", "text": "android: iphone", "label": "devices"}
+{"id": "noisy-000961", "text": "nokia samsung", "label": "devices"}
+{"id": "noisy-000962", "text": "compare mango with banana", "label": "produce"}
+{"id": "noisy-000963", "text": "review android and iphone", "label": "devices"}
+{"id": "noisy-000964", "text": "review tablet and iphone", "label": "devices"}
+{"id": "noisy-000965", "text": "compare apple with android", "label": "devices"}
+{"id": "noisy-000966", "text": "compare apple with nokia", "label": "devices"}
+{"id": "noisy-000967", "text": "review nokia and tablet", "label": "devices"}
+{"id": "noisy-000968", "text": "tablet iphone", "label": "devices"}
+{"id": "noisy-000969", "text": "compare orchard with peach", "label": "produce"}
+{"id": "noisy-000970", "text": "review smartphone and nokia", "label": "devices"}
+{"id": "noisy-000971", "text": "smartphone: apple", "label": "devices"}
+{"id": "noisy-000972", "text": "review tablet and nokia", "label": "devices"}
+{"id": "noisy-000973", "text": "tablet: android", "label": "devices"}
+{"id": "noisy-000974", "text": "smartphone: apple", "label": "devices"}
+{"id": "noisy-000975", "text": "review nokia and samsung", "label": "devices"}
+{"id": "noisy-000976", "text": "samsung: smartphone", "label": "devices"}
+{"id": "noisy-000977", "text": "review android and samsung", "label": "devices"}
+{"id": "noisy-000978", "text": "smartphone: samsung", "label": "devices"}
+{"id": "noisy-000979", "text": "compare samsung with iphone", "label": "devices"}
+{"id": "noisy-000980", "text": "compare nokia with samsung", "label": "devices"}
+{"id": "noisy-000981", "text": "compare samsung with nokia", "label": "devices"}
+{"id": "noisy-000982", "text": "compare apple with nokia", "label": "devices"}
+{"id": "noisy-000983", "text": "review iphone and smartphone", "label": "devices"}
+{"id": "noisy-000984", "text": "smartphone: android", "label": "devices"}
+{"id": "noisy-000985", "text": "iphone: smartphone", "label": "devices"}
+{"id": "noisy-000986", "text": "compare apple with nokia", "label": "devices"}
+{"id": "noisy-000987", "text": "review nokia and iphone", "label": "devices"}
+{"id": "noisy-000988", "text": "nokia: samsung", "label": "devices"}
+{"id": "noisy-000989", "text": "compare samsung with iphone", "label": "devices"}
+{"id": "noisy-000990", "text": "tablet android", "label": "devices"}
+{"id": "noisy-000991", "text": "compare iphone with android", "label": "devices"}
+{"id": "noisy-000992", "text": "review android and smartphone", "label": "devices"}
+{"id": "noisy-000993", "text": "review smartphone and samsung", "label": "devices"}
+{"id": "noisy-000994", "text": "review iphone and apple", "label": "devices"}
+{"id": "noisy-000995", "text": "apple nokia", "label": "devices"}
+{"id": "noisy-000996", "text": "review android and tablet", "label": "devices"}
+{"id": "noisy-000997", "text": "smartphone nokia", "label": "devices"}
+{"id": "noisy-000998", "text": "review tablet and android", "label": "devices"}
+{"id": "noisy-000999", "text": "iphone smartphone", "label": "devices"}
+{"id": "noisy-001000", "text": "review orchard and apple", "label": "produce"}
+{"id": "noisy-001001", "text": "pear: banana", "label": "produce"}
+{"id": "noisy-001002", "text": "banana peach", "label": "produce"}
+{"id": "noisy-001003", "text": "review pear and mango", "label": "produce"}
+{"id": "noisy-001004", "text": "mango pear", "label": "produce"}
+{"id": "noisy-001005", "text": "pear: peach", "label": "produce"}
+{"id": "noisy-001006", "text": "compare mango with pear", "label": "produce"}
+{"id": "noisy-001007", "text": "review mango and peach", "label": "produce"}
+{"id": "noisy-001008", "text": "review mango and pear", "label": "produce"}
+{"id": "noisy-001009", "text": "review mango and orchard", "label": "produce"}
+{"id": "noisy-001010", "text": "review peach and banana", "label": "produce"}
+{"id": "noisy-001011", "text": "orchard peach", "label": "produce"}
+{"id": "noisy-001012", "text": "mango: banana", "label": "produce"}
+{"id": "noisy-001013", "text": "review orchard and apple", "label": "produce"}
+{"id": "noisy-001014", "text": "review mango and pear", "label": "produce"}
+{"id": "noisy-001015", "text": "compare pear with peach", "label": "produce"}
+{"id": "noisy-001016", "text": "apple pear", "label": "produce"}
+{"id": "noisy-001017", "text": "orchard mango", "label": "produce"}
+{"id": "noisy-001018", "text": "orchard mango", "label": "produce"}
+{"id": "noisy-001019", "text": "mango: pear", "label": "produce"}
+{"id": "noisy-001020", "text": "compare orchard with mango", "label": "produce"}
+{"id": "noisy-001021", "text": "peach orchard", "label": "produce"}
+{"id": "noisy-001022", "text": "review banana and peach", "label": "produce"}
+{"id": "noisy-001023", "text": "review pear and peach", "label": "produce"}
+{"id": "noisy-001024", "text": "pear orchard", "label": "produce"}
+{"id": "noisy-001025", "text": "apple banana", "label": "produce"}
+{"id": "noisy-001026", "text": "orchard peach", "label": "produce"}
+{"id": "noisy-001027", "text": "banana: pear", "label": "produce"}
+{"id": "noisy-001028", "text": "review peach and banana", "label": "produce"}
+{"id": "noisy-001029", "text": "orchard: banana", "label": "produce"}
+{"id": "noisy-001030", "text": "apple mango", "label": "produce"}
+{"id": "noisy-001031", "text": "orchard peach", "label": "produce"}
+{"id": "noisy-001032", "text": "review mango and pear", "label": "produce"}
+{"id": "noisy-001033", "text": "peach: orchard", "label": "produce"}
+{"id": "noisy-001034", "text": "apple samsung", "label": "devices"}
+{"id": "noisy-001035", "text": "pear: banana", "label": "produce"}
+{"id": "noisy-001036", "text": "review pear and orchard", "label": "produce"}
+{"id": "noisy-001037", "text": "samsung: nokia", "label": "devices"}
+{"id": "noisy-001038", "text": "review banana and apple", "label": "produce"}
+{"id": "noisy-001039", "text": "peach: banana", "label": "produce"}
+{"id": "noisy-001040", "text": "compare banana with pear", "label": "produce"}
+{"id": "noisy-001041", "text": "compare peach with pear", "label": "produce"}
+{"id": "noisy-001042", "text": "apple mango", "label": "produce"}
+{"id": "noisy-001043", "text": "review banana and pear", "label": "produce"}
+{"id": "noisy-001044", "text": "pear mango", "label": "produce"}
+{"id": "noisy-001045", "text": "compare orchard with mango", "label": "produce"}
+{"id": "noisy-001046", "text": "banana: orchard", "label": "produce"}
+{"id": "noisy-001047", "text": "review peach and orchard", "label": "produce"}
+{"id": "noisy-001048", "text": "peach: pear", "label": "produce"}
+{"id": "noisy-001049", "text": "banana peach", "label": "produce"}
+{"id": "noisy-001050", "text": "review pear and peach", "label": "produce"}
+{"id": "noisy-001051", "text": "review banana and orchard", "label": "produce"}
+{"id": "noisy-001052", "text": "review banana and apple", "label": "produce"}
+{"id": "noisy-001053", "text": "compare apple with pear", "label": "produce"}
+{"id": "noisy-001054", "text": "review mango and banana", "label": "produce"}
+{"id": "noisy-001055", "text": "banana: mango", "label": "produce"}
+{"id": "noisy-001056", "text": "peach orchard", "label": "produce"}
+{"id": "noisy-001057", "text": "pear: apple", "label": "produce"}
+{"id": "noisy-001058", "text": "compare pear with banana", "label": "produce"}
+{"id": "noisy-001059", "text": "compare pear with mango", "label": "produce"}
+{"id": "noisy-001060", "text": "peach: banana", "label": "produce"}
+{"id": "noisy-001061", "text": "peach orchard", "label": "produce"}
+{"id": "noisy-001062", "text": "review banana and orchard", "label": "produce"}
+{"id": "noisy-001063", "text": "review pear and mango", "label": "produce"}
+{"id": "noisy-001064", "text": "banana pear", "label": "produce"}
+{"id": "noisy-001065", "text": "banana peach", "label": "produce"}
+{"id": "noisy-001066", "text": "review orchard and peach", "label": "produce"}
+{"id": "noisy-001067", "text": "review mango and peach", "label": "produce"}
+{"id": "noisy-001068", "text": "apple banana", "label": "produce"}
+{"id": "noisy-001069", "text": "banana: apple", "label": "produce"}
+{"id": "noisy-001070", "text": "banana peach", "label": "produce"}
+{"id": "noisy-001071", "text": "compare pear with mango", "label": "produce"}
+{"id": "noisy-001072", "text": "compare peach with banana", "label": "produce"}
+{"id": "noisy-001073", "text": "review banana and orchard", "label": "produce"}
+{"id": "noisy-001074", "text": "pear: apple", "label": "produce"}
+{"id": "noisy-001075", "text": "compare peach with mango", "label": "produce"}
+{"id": "noisy-001076", "text": "compare apple with mango", "label": "produce"}
+{"id": "noisy-001077", "text": "apple mango", "label": "produce"}
+{"id": "noisy-001078", "text": "review mango and apple", "label": "produce"}
+{"id": "noisy-001079", "text": "compare orchard with mango", "label": "produce"}
+{"id": "noisy-001080", "text": "orchard peach", "label": "produce"}
+{"id": "noisy-001081", "text": "compare samsung with nokia", "label": "devices"}
+{"id": "noisy-001082", "text": "peach pear", "label": "produce"}
+{"id": "noisy-001083", "text": "review banana and peach", "label": "produce"}
+{"id": "noisy-001084", "text": "compare mango with pear", "label": "produce"}
+{"id": "noisy-001085", "text": "apple banana", "label": "produce"}
+{"id": "noisy-001086", "text": "compare orchard with mango", "label": "produce"}
+{"id": "noisy-001087", "text": "banana pear", "label": "produce"}
+{"id": "noisy-001088", "text": "peach: banana", "label": "produce"}
+{"id": "noisy-001089", "text": "peach: pear", "label": "produce"}
+{"id": "noisy-001090", "text": "compare peach with banana", "label": "produce"}
+{"id": "noisy-001091", "text": "compare banana with pear", "label": "produce"}
+{"id": "noisy-001092", "text": "compare pear with orchard", "label": "produce"}
+{"id": "noisy-001093", "text": "compare banana with mango", "label": "produce"}
+{"id": "noisy-001094", "text": "compare apple with smartphone", "label": "devices"}
+{"id": "noisy-001095", "text": "apple mango", "label": "produce"}
+{"id": "noisy-001096", "text": "compare mango with banana", "label": "produce"}
+{"id": "noisy-001097", "text": "orchard: mango", "label": "produce"}
+{"id": "noisy-001098", "text": "compare mango with orchard", "label": "produce"}
+{"id": "noisy-001099", "text": "orchard pear", "label": "produce"}
+{"id": "noisy-001100", "text": "review peach and banana", "label": "produce"}
+{"id": "noisy-001101", "text": "review pear and apple", "label": "produce"}
+{"id": "noisy-001102", "text": "banana: orchard", "label": "produce"}
+{"id": "noisy-001103", "text": "banana mango", "label": "produce"}
+{"id": "noisy-001104", "text": "compare pear with peach", "label": "produce"}
+{"id": "noisy-001105", "text": "peach banana", "label": "produce"}
+{"id": "noisy-001106", "text": "pear: mango", "label": "produce"}
+{"id": "noisy-001107", "text": "review orchard and pear", "label": "produce"}
+{"id": "noisy-001108", "text": "orchard: peach", "label": "produce"}
+{"id": "noisy-001109", "text": "banana peach", "label": "produce"}
+{"id": "noisy-001110", "text": "orchard pear", "label": "produce"}
+{"id": "noisy-001111", "text": "pear: orchard", "label": "produce"}
+{"id": "noisy-001112", "text": "compare samsung with tablet", "label": "devices"}
+{"id": "noisy-001113", "text": "compare banana with pear", "label": "produce"}
+{"id": "noisy-001114", "text": "mango: peach", "label": "produce"}
+{"id": "noisy-001115", "text": "review peach and mango", "label": "produce"}
+{"id": "noisy-001116", "text": "pear: banana", "label": "produce"}
+{"id": "noisy-001117", "text": "mango: orchard", "label": "produce"}
+{"id": "noisy-001118", "text": "pear: apple", "label": "produce"}
+{"id": "noisy-001119", "text": "banana: mango", "label": "produce"}
+{"id": "noisy-001120", "text": "review pear and apple", "label": "produce"}
+{"id": "noisy-001121", "text": "review banana and peach", "label": "produce"}
+{"id": "noisy-001122", "text": "review banana and pear", "label": "produce"}
+{"id": "noisy-001123", "text": "apple pear", "label": "produce"}
+{"id": "noisy-001124", "text": "compare mango with orchard", "label": "produce"}
+{"id": "noisy-001125", "text": "orchard mango", "label": "produce"}
+{"id": "noisy-001126", "text": "compare peach with pear", "label": "produce"}
+{"id": "noisy-001127", "text": "pear: orchard", "label": "produce"}
+{"id": "noisy-001128", "text": "review banana and peach", "label": "produce"}
+{"id": "noisy-001129", "text": "mango peach", "label": "produce"}
+{"id": "noisy-001130", "text": "review pear and orchard", "label": "produce"}
+{"id": "noisy-001131", "text": "compare peach with mango", "label": "produce"}
+{"id": "noisy-001132", "text": "review mango and apple", "label": "produce"}
+{"id": "noisy-001133", "text": "mango: peach", "label": "produce"}
+{"id": "noisy-001134", "text": "compare banana with pear", "label": "produce"}
+{"id": "noisy-001135", "text": "compare orchard with pear", "label": "produce"}
+{"id": "noisy-001136", "text": "banana: peach", "label": "produce"}
+{"id": "noisy-001137", "text": "review peach and pear", "label": "produce"}
+{"id": "noisy-001138", "text": "review banana and orchard", "label": "produce"}
+{"id": "noisy-001139", "text": "compare mango with pear", "label": "produce"}
+{"id": "noisy-001140", "text": "review banana and apple", "label": "produce"}
+{"id": "noisy-001141", "text": "compare apple with mango", "label": "produce"}
+{"id": "noisy-001142", "text": "pear: banana", "label": "produce"}
+{"id": "noisy-001143", "text": "review mango and pear", "label": "produce"}
+{"id": "noisy-001144", "text": "compare mango with banana", "label": "produce"}
+{"id": "noisy-001145", "text": "peach: mango", "label": "produce"}
+{"id": "noisy-001146", "text": "orchard: pear", "label": "produce"}
+{"id": "noisy-001147", "text": "mango: pear", "label": "produce"}
+{"id": "noisy-001148", "text": "review banana and orchard", "label": "produce"}
+{"id": "noisy-001149", "text": "compare pear with orchard", "label": "produce"}
+{"id": "noisy-001150", "text": "mango: peach", "label": "produce"}
+{"id": "noisy-001151", "text": "banana: peach", "label": "produce"}
+{"id": "noisy-001152", "text": "peach orchard", "label": "produce"}
+{"id": "noisy-001153", "text": "banana: mango", "label": "produce"}
+{"id": "noisy-001154", "text": "compare android with samsung", "label": "devices"}
+{"id": "noisy-001155", "text": "peach: pear", "label": "produce"}
+{"id": "noisy-001156", "text": "review peach and orchard", "label": "produce"}
+{"id": "noisy-001157", "text": "banana: mango", "label": "produce"}
+{"id": "noisy-001158", "text": "apple banana", "label": "produce"}
+{"id": "noisy-001159", "text": "compare mango with orchard", "label": "produce"}
+{"id": "noisy-001160", "text": "compare apple with mango", "label": "produce"}
+{"id": "noisy-001161", "text": "review mango and apple", "label": "produce"}
+{"id": "noisy-001162", "text": "review tablet and iphone", "label": "devices"}
+{"id": "noisy-001163", "text": "review peach and pear", "label": "produce"}
+{"id": "noisy-001164", "text": "banana: apple", "label": "produce"}
+{"id": "noisy-001165", "text": "peach: pear", "label": "produce"}
+{"id": "noisy-001166", "text": "review peach and apple", "label": "produce"}
+{"id": "noisy-001167", "text": "compare orchard with peach", "label": "produce"}
+{"id": "noisy-001168", "text": "compare orchard with pear", "label": "produce"}
+{"id": "noisy-001169", "text": "compare orchard with banana", "label": "produce"}
+{"id": "noisy-001170", "text": "review orchard and pear", "label": "produce"}
+{"id": "noisy-001171", "text": "review mango and apple", "label": "produce"}
+{"id": "noisy-001172", "text": "pear orchard", "label": "produce"}
+{"id": "noisy-001173", "text": "compare peach with orchard", "label": "produce"}
+{"id": "noisy-001174", "text": "banana: pear", "label": "produce"}
+{"id": "noisy-001175", "text": "compare banana with peach", "label": "produce"}
+{"id": "noisy-001176", "text": "compare apple with banana", "label": "produce"}
+{"id": "noisy-001177", "text": "compare peach with banana", "label": "produce"}
+{"id": "noisy-001178", "text": "pear: banana", "label": "produce"}
+{"id": "noisy-001179", "text": "review banana and peach", "label": "produce"}
+{"id": "noisy-001180", "text": "compare apple with pear", "label": "produce"}
+{"id": "noisy-001181", "text": "compare orchard with peach", "label": "produce"}
+{"id": "noisy-001182", "text": "apple pear", "label": "produce"}
+{"id": "noisy-001183", "text": "apple iphone", "label": "devices"}
+{"id": "noisy-001184", "text": "compare apple with orchard", "label": "produce"}
+{"id": "noisy-001185", "text": "apple banana", "label": "produce"}
+{"id": "noisy-001186", "text": "banana: peach", "label": "produce"}
+{"id": "noisy-001187", "text": "peach pear", "label": "produce"}
+{"id": "noisy-001188", "text": "review mango and pear", "label": "produce"}
+{"id": "noisy-001189", "text": "mango pear", "label": "produce"}
+{"id": "noisy-001190", "text": "peach: apple", "label": "produce"}
+{"id": "noisy-001191", "text": "review mango and apple", "label": "produce"}
+{"id": "noisy-001192", "text": "peach orchard", "label": "produce"}
+{"id": "noisy-001193", "text": "banana peach", "label": "produce"}
+{"id": "noisy-001194", "text": "banana: orchard", "label": "produce"}
+{"id": "noisy-001195", "text": "pear banana", "label": "produce"}
+{"id": "noisy-001196", "text": "mango: orchard", "label": "produce"}
+{"id": "noisy-001197", "text": "review pear and banana", "label": "produce"}
+{"id": "noisy-001198", "text": "banana: mango", "label": "produce"}
+{"id": "noisy-001199", "text": "mango banana", "label": "produce"}
+{"id": "noisy-001200", "text": "apple banana", "label": "produce"}
+{"id": "noisy-001201", "text": "review peach and orchard", "label": "produce"}
+{"id": "noisy-001202", "text": "compare pear with mango", "label": "produce"}
+{"id": "noisy-001203", "text": "mango pear", "label": "produce"}
+{"id": "noisy-001204", "text": "mango pear", "label": "produce"}
+{"id": "noisy-001205", "text": "peach: banana", "label": "produce"}
+{"id": "noisy-001206", "text": "compare apple with banana", "label": "produce"}
+{"id": "noisy-001207", "text": "pear banana", "label": "produce"}
+{"id": "noisy-001208", "text": "compare peach with orchard", "label": "produce"}
+{"id": "noisy-001209", "text": "orchard: banana", "label": "produce"}
+{"id": "noisy-001210", "text": "review pear and peach", "label": "produce"}
+{"id": "noisy-001211", "text": "banana: mango", "label": "produce"}
+{"id": "noisy-001212", "text": "compare orchard with pear", "label": "produce"}
+{"id": "noisy-001213", "text": "mango: banana", "label": "produce"}
+{"id": "noisy-001214", "text": "orchard banana", "label": "produce"}
+{"id": "noisy-001215", "text": "compare apple with peach", "label": "produce"}
+{"id": "noisy-001216", "text": "banana: orchard", "label": "produce"}
+{"id": "noisy-001217", "text": "apple pear", "label": "produce"}
+{"id": "noisy-001218", "text": "apple banana", "label": "produce"}
+{"id": "noisy-001219", "text": "banana mango", "label": "produce"}
+{"id": "noisy-001220", "text": "peach: mango", "label": "produce"}
+{"id": "noisy-001221", "text": "mango pear", "label": "produce"}
+{"id": "noisy-001222", "text": "mango banana", "label": "produce"}
+{"id": "noisy-001223", "text": "compare peach with mango", "label": "produce"}
+{"id": "noisy-001224", "text": "mango: pear", "label": "produce"}
+{"id": "noisy-001225", "text": "mango: orchard", "label": "produce"}
+{"id": "noisy-001226", "text": "mango banana", "label": "produce"}
+{"id": "noisy-001227", "text": "review banana and mango", "label": "produce"}
+{"id": "noisy-001228", "text": "review orchard and banana", "label": "produce"}
+{"id": "noisy-001229", "text": "peach: orchard", "label": "produce"}
+{"id": "noisy-001230", "text": "review orchard and peach", "label": "produce"}
+{"id": "noisy-001231", "text": "review peach and banana", "label": "produce"}
+{"id": "noisy-001232", "text": "peach: orchard", "label": "produce"}
+{"id": "noisy-001233", "text": "compare orchard with pear", "label": "produce"}
+{"id": "noisy-001234", "text": "review pear and peach", "label": "produce"}
+{"id": "noisy-001235", "text": "compare peach with pear", "label": "produce"}
+{"id": "noisy-001236", "text": "apple orchard", "label": "produce"}
+{"id": "noisy-001237", "text": "mango: pear", "label": "produce"}
+{"id": "noisy-001238", "text": "review pear and mango", "label": "produce"}
+{"id": "noisy-001239", "text": "mango: pear", "label": "produce"}
+{"id": "noisy-001240", "text": "compare apple with banana", "label": "produce"}
+{"id": "noisy-001241", "text": "banana: apple", "label": "produce"}
+{"id": "noisy-001242", "text": "banana: orchard", "label": "produce"}
+{"id": "noisy-001243", "text": "review peach and mango", "label": "produce"}
+{"id": "noisy-001244", "text": "review pear and mango", "label": "produce"}
+{"id": "noisy-001245", "text": "mango: peach", "label": "produce"}
+{"id": "noisy-001246", "text": "apple peach", "label": "produce"}
+{"id": "noisy-001247", "text": "compare pear with orchard", "label": "produce"}
+{"id": "noisy-001248", "text": "review mango and peach", "label": "produce"}
+{"id": "noisy-001249", "text": "compare orchard with mango", "label": "produce"}
+{"id": "noisy-001250", "text": "pear: mango", "label": "produce"}
+{"id": "noisy-001251", "text": "review samsung and apple", "label": "devices"}
+{"id": "noisy-001252", "text": "compare banana with mango", "label": "produce"}
+{"id": "noisy-001253", "text": "mango: peach", "label": "produce"}
+{"id": "noisy-001254", "text": "apple banana", "label": "produce"}
+{"id": "noisy-001255", "text": "mango: peach", "label": "produce"}
+{"id": "noisy-001256", "text": "review peach and mango", "label": "produce"}
+{"id": "noisy-001257", "text": "compare banana with peach", "label": "produce"}
+{"id": "noisy-001258", "text": "review nokia and apple", "label": "devices"}
+{"id": "noisy-001259", "text": "compare banana with mango", "label": "produce"}
+{"id": "noisy-001260", "text": "compare apple with mango", "label": "produce"}
+{"id": "noisy-001261", "text": "pear: peach", "label": "produce"}
+{"id": "noisy-001262", "text": "review mango and pear", "label": "produce"}
+{"id": "noisy-001263", "text": "compare pear with peach", "label": "produce"}
+{"id": "noisy-001264", "text": "banana: apple", "label": "produce"}
+{"id": "noisy-001265", "text": "apple mango", "label": "produce"}
+{"id": "noisy-001266", "text": "nokia: smartphone", "label": "devices"}
+{"id": "noisy-001267", "text": "mango pear", "label": "produce"}
+{"id": "noisy-001268", "text": "peach: pear", "label": "produce"}
+{"id": "noisy-001269", "text": "nokia: smartphone", "label": "devices"}
+{"id": "noisy-001270", "text": "review peach and orchard", "label": "produce"}
+{"id": "noisy-001271", "text": "mango peach", "label": "produce"}
+{"id": "noisy-001272", "text": "review banana and apple", "label": "produce"}
+{"id": "noisy-001273", "text": "apple pear", "label": "produce"}
+{"id": "noisy-001274", "text": "peach: mango", "label": "produce"}
+{"id": "noisy-001275", "text": "compare mango with orchard", "label": "produce"}
+{"id": "noisy-001276", "text": "banana peach", "label": "produce"}
+{"id": "noisy-001277", "text": "pear peach", "label": "produce"}
+{"id": "noisy-001278", "text": "compare banana with orchard", "label": "produce"}
+{"id": "noisy-001279", "text": "mango: apple", "label": "produce"}
+{"id": "noisy-001280", "text": "review peach and pear", "label": "produce"}
+{"id": "noisy-001281", "text": "android: iphone", "label": "devices"}
+{"id": "noisy-001282", "text": "banana: pear", "label": "produce"}
+{"id": "noisy-001283", "text": "mango pear", "label": "produce"}
+{"id": "noisy-001284", "text": "pear: orchard", "label": "produce"}
+{"id": "noisy-001285", "text": "compare apple with banana", "label": "produce"}
+{"id": "noisy-001286", "text": "review banana and orchard", "label": "produce"}
+{"id": "noisy-001287", "text": "pear: peach", "label": "produce"}
+{"id": "noisy-001288", "text": "review banana and peach", "label": "produce"}
+{"id": "noisy-001289", "text": "banana: orchard", "label": "produce"}
+{"id": "noisy-001290", "text": "review banana and orchard", "label": "produce"}
+{"id": "noisy-001291", "text": "orchard banana", "label": "produce"}
+{"id": "noisy-001292", "text": "review pear and banana", "label": "produce"}
+{"id": "noisy-001293", "text": "compare samsung with iphone", "label": "devices"}
+{"id": "noisy-001294", "text": "pear: peach", "label": "produce"}
+{"id": "noisy-001295", "text": "review orchard and apple", "label": "produce"}
+{"id": "noisy-001296", "text": "review pear and mango", "label": "produce"}
+{"id": "noisy-001297", "text": "orchard banana", "label": "produce"}
+{"id": "noisy-001298", "text": "compare pear with mango", "label": "produce"}
+{"id": "noisy-001299", "text": "peach: banana", "label": "produce"}
+{"id": "noisy-001300", "text": "review peach and banana", "label": "produce"}
+{"id": "noisy-001301", "text": "compare banana with orchard", "label": "produce"}
+{"id": "noisy-001302", "text": "review pear and mango", "label": "produce"}
+{"id": "noisy-001303", "text": "compare apple with orchard", "label": "produce"}
+{"id": "noisy-001304", "text": "compare orchard with peach", "label": "produce"}
+{"id": "noisy-001305", "text": "banana peach", "label": "produce"}
+{"id": "noisy-001306", "text": "compare orchard with peach", "label": "produce"}
+{"id": "noisy-001307", "text": "compare orchard with mango", "label": "produce"}
+{"id": "noisy-001308", "text": "review mango and peach", "label": "produce"}
+{"id": "noisy-001309", "text": "orchard peach", "label": "produce"}
+{"id": "noisy-001310", "text": "orchard peach", "label": "produce"}
+{"id": "noisy-001311", "text": "pear: banana", "label": "produce"}
+{"id": "noisy-001312", "text": "peach: apple", "label": "produce"}
+{"id": "noisy-001313", "text": "review mango and orchard", "label": "produce"}
+{"id": "noisy-001314", "text": "apple orchard", "label": "produce"}
+{"id": "noisy-001315", "text": "review nokia and smartphone", "label": "devices"}
+{"id": "noisy-001316", "text": "peach orchard", "label": "produce"}
+{"id": "noisy-001317", "text": "review peach and banana", "label": "produce"}
+{"id": "noisy-001318", "text": "review mango and peach", "label": "produce"}
+{"id": "noisy-001319", "text": "compare apple with orchard", "label": "produce"}
+{"id": "noisy-001320", "text": "compare apple with android", "label": "devices"}
+{"id": "noisy-001321", "text": "compare orchard with banana", "label": "produce"}
+{"id": "noisy-001322", "text": "review banana and mango", "label": "produce"}
+{"id": "noisy-001323", "text": "apple orchard", "label": "produce"}
+{"id": "noisy-001324", "text": "compare peach with pear", "label": "produce"}
+{"id": "noisy-001325", "text": "review banana and apple", "label": "produce"}
+{"id": "noisy-001326", "text": "mango: banana", "label": "produce"}
+{"id": "noisy-001327", "text": "compare mango with peach", "label": "produce"}
+{"id": "noisy-001328", "text": "compare orchard with mango", "label": "produce"}
+{"id": "noisy-001329", "text": "compare banana with orchard", "label": "produce"}
+{"id": "noisy-001330", "text": "peach orchard", "label": "produce"}
+{"id": "noisy-001331", "text": "review pear and banana", "label": "produce"}
+{"id": "noisy-001332", "text": "banana: apple", "label": "produce"}
+{"id": "noisy-001333", "text": "banana: mango", "label": "produce"}
+{"id": "noisy-001334", "text": "compare apple with mango", "label": "produce"}
+{"id": "noisy-001335", "text": "review orchard and banana", "label": "produce"}
+{"id": "noisy-001336", "text": "peach pear", "label": "produce"}
+{"id": "noisy-001337", "text": "compare pear with orchard", "label": "produce"}
+{"id": "noisy-001338", "text": "iphone tablet", "label": "devices"}
+{"id": "noisy-001339", "text": "peach: apple", "label": "produce"}
+{"id": "noisy-001340", "text": "review peach and pear", "label": "produce"}
+{"id": "noisy-001341", "text": "apple mango", "label": "produce"}
+{"id": "noisy-001342", "text": "pear: peach", "label": "produce"}
+{"id": "noisy-001343", "text": "compare pear with orchard", "label": "produce"}
+{"id": "noisy-001344", "text": "review peach and orchard", "label": "produce"}
+{"id": "noisy-001345", "text": "review banana and orchard", "label": "produce"}
+{"id": "noisy-001346", "text": "apple orchard", "label": "produce"}
+{"id": "noisy-001347", "text": "peach: banana", "label": "produce"}
+{"id": "noisy-001348", "text": "review banana and apple", "label": "produce"}
+{"id": "noisy-001349", "text": "orchard: pear", "label": "produce"}
+{"id": "noisy-001350", "text": "pear orchard", "label": "produce"}
+{"id": "noisy-001351", "text": "pear orchard", "label": "produce"}
+{"id": "noisy-001352", "text": "orchard: banana", "label": "produce"}
+{"id": "noisy-001353", "text": "review orchard and peach", "label": "produce"}
+{"id": "noisy-001354", "text": "banana: peach", "label": "produce"}
+{"id": "noisy-001355", "text": "peach orchard", "label": "produce"}
+{"id": "noisy-001356", "text": "pear: orchard", "label": "produce"}
+{"id": "noisy-001357", "text": "mango: orchard", "label": "produce"}
+{"id": "noisy-001358", "text": "mango: pear", "label": "produce"}
+{"id": "noisy-001359", "text": "review pear and mango", "label": "produce"}
+{"id": "noisy-001360", "text": "apple peach", "label": "produce"}
+{"id": "noisy-001361", "text": "orchard: pear", "label": "produce"}
+{"id": "noisy-001362", "text": "review iphone and tablet", "label": "devices"}
+{"id": "noisy-001363", "text": "peach: pear", "label": "produce"}
+{"id": "noisy-001364", "text": "pear: apple", "label": "produce"}
+{"id": "noisy-001365", "text": "compare mango with banana", "label": "produce"}
+{"id": "noisy-001366", "text": "review mango and orchard", "label": "produce"}
+{"id": "noisy-001367", "text": "pear: banana", "label": "produce"}
+{"id": "noisy-001368", "text": "pear banana", "label": "produce"}
+{"id": "noisy-001369", "text": "orchard banana", "label": "produce"}
+{"id": "noisy-001370", "text": "peach orchard", "label": "produce"}
+{"id": "noisy-001371", "text": "mango pear", "label": "produce"}
+{"id": "noisy-001372", "text": "pear peach", "label": "produce"}
+{"id": "noisy-001373", "text": "pear: apple", "label": "produce"}
+{"id": "noisy-001374", "text": "pear: banana", "label": "produce"}
+{"id": "noisy-001375", "text": "pear orchard", "label": "produce"}
+{"id": "noisy-001376", "text": "apple banana", "label": "produce"}
+{"id": "noisy-001377", "text": "orchard: mango", "label": "produce"}
+{"id": "noisy-001378", "text": "pear: orchard", "label": "produce"}
+{"id": "noisy-001379", "text": "banana: apple", "label": "produce"}
+{"id": "noisy-001380", "text": "orchard pear", "label": "produce"}
+{"id": "noisy-001381", "text": "banana mango", "label": "produce"}
+{"id": "noisy-001382", "text": "compare apple with peach", "label": "produce"}
+{"id": "noisy-001383", "text": "compare peach with banana", "label": "produce"}
+{"id": "noisy-001384", "text": "review pear and orchard", "label": "produce"}
+{"id": "noisy-001385", "text": "compare orchard with mango", "label": "produce"}
+{"id": "noisy-001386", "text": "compare apple with banana", "label": "produce"}
+{"id": "noisy-001387", "text": "compare mango with peach", "label": "produce"}
+{"id": "noisy-001388", "text": "review banana and peach", "label": "produce"}
+{"id": "noisy-001389", "text": "compare orchard with pear", "label": "produce"}
+{"id": "noisy-001390", "text": "pear: banana", "label": "produce"}
+{"id": "noisy-001391", "text": "compare apple with orchard", "label": "produce"}
+{"id": "noisy-001392", "text": "review pear and mango", "label": "produce"}
+{"id": "noisy-001393", "text": "review orchard and pear", "label": "produce"}
+{"id": "noisy-001394", "text": "orchard mango", "label": "produce"}
+{"id": "noisy-001395", "text": "compare pear with mango", "label": "produce"}
+{"id": "noisy-001396", "text": "review nokia and tablet", "label": "devices"}
+{"id": "noisy-001397", "text": "compare orchard with banana", "label": "produce"}
+{"id": "noisy-001398", "text": "compare mango with pear", "label": "produce"}
+{"id": "noisy-001399", "text": "review pear and peach", "label": "produce"}
+{"id": "noisy-001400", "text": "compare banana with mango", "label": "produce"}
+{"id": "noisy-001401", "text": "nokia: iphone", "label": "devices"}
+{"id": "noisy-001402", "text": "review iphone and nokia", "label": "devices"}
+{"id": "noisy-001403", "text": "apple peach", "label": "produce"}
+{"id": "noisy-001404", "text": "compare samsung with nokia", "label": "devices"}
+{"id": "noisy-001405", "text": "pear peach", "label": "produce"}
+{"id": "noisy-001406", "text": "mango banana", "label": "produce"}
+{"id": "noisy-001407", "text": "orchard: banana", "label": "produce"}
+{"id": "noisy-001408", "text": "orchard: apple", "label": "produce"}
+{"id": "noisy-001409", "text": "compare pear with orchard", "label": "produce"}
+{"id": "noisy-001410", "text": "compare pear with mango", "label": "produce"}
+{"id": "noisy-001411", "text": "apple pear", "label": "produce"}
+{"id": "noisy-001412", "text": "pear: apple", "label": "produce"}
+{"id": "noisy-001413", "text": "compare mango with banana", "label": "produce"}
+{"id": "noisy-001414", "text": "compare pear with peach", "label": "produce"}
+{"id": "noisy-001415", "text": "compare orchard with banana", "label": "produce"}
+{"id": "noisy-001416", "text": "orchard: banana", "label": "produce"}
+{"id": "noisy-001417", "text": "review banana and peach", "label": "produce"}
+{"id": "noisy-001418", "text": "apple mango", "label": "produce"}
+{"id": "noisy-001419", "text": "review peach and banana", "label": "produce"}
+{"id": "noisy-001420", "text": "compare mango with banana", "label": "produce"}
+{"id": "noisy-001421", "text": "compare peach with orchard", "label": "produce"}
+{"id": "noisy-001422", "text": "compare orchard with peach", "label": "produce"}
+{"id": "noisy-001423", "text": "compare peach with pear", "label": "produce"}
+{"id": "noisy-001424", "text": "review mango and orchard", "label": "produce"}
+{"id": "noisy-001425", "text": "pear: orchard", "label": "produce"}
+{"id": "noisy-001426", "text": "orchard: mango", "label": "produce"}
+{"id": "noisy-001427", "text": "mango peach", "label": "produce"}
+{"id": "noisy-001428", "text": "banana pear", "label": "produce"}
+{"id": "noisy-001429", "text": "orchard mango", "label": "produce"}
+{"id": "noisy-001430", "text": "pear: orchard", "label": "produce"}
+{"id": "noisy-001431", "text": "compare nokia with iphone", "label": "devices"}
+{"id": "noisy-001432", "text": "pear: orchard", "label": "produce"}
+{"id": "noisy-001433", "text": "banana: apple", "label": "produce"}
+{"id": "noisy-001434", "text": "compare apple with pear", "label": "produce"}
+{"id": "noisy-001435", "text": "banana: orchard", "label": "produce"}
+{"id": "noisy-001436", "text": "orchard mango", "label": "produce"}
+{"id": "noisy-001437", "text": "mango: banana", "label": "produce"}
+{"id": "noisy-001438", "text": "banana: pear", "label": "produce"}
+{"id": "noisy-001439", "text": "review mango and pear", "label": "produce"}
+{"id": "noisy-001440", "text": "banana: orchard", "label": "produce"}
+{"id": "noisy-001441", "text": "review pear and banana", "label": "produce"}
+{"id": "noisy-001442", "text": "peach banana", "label": "produce"}
+{"id": "noisy-001443", "text": "review mango and pear", "label": "produce"}
+{"id": "noisy-001444", "text": "review orchard and peach", "label": "produce"}
+{"id": "noisy-001445", "text": "banana: peach", "label": "produce"}
+{"id": "noisy-001446", "text": "mango pear", "label": "produce"}
+{"id": "noisy-001447", "text": "compare mango with banana", "label": "produce"}
+{"id": "noisy-001448", "text": "review peach and pear", "label": "produce"}
+{"id": "noisy-001449", "text": "review orchard and peach", "label": "produce"}
+{"id": "noisy-001450", "text": "compare apple with peach", "label": "produce"}
+{"id": "noisy-001451", "text": "peach pear", "label": "produce"}
+{"id": "noisy-001452", "text": "compare mango with pear", "label": "produce"}
+{"id": "noisy-001453", "text": "pear: orchard", "label": "produce"}
+{"id": "noisy-001454", "text": "compare mango with pear", "label": "produce"}
+{"id": "noisy-001455", "text": "review banana and peach", "label": "produce"}
+{"id": "noisy-001456", "text": "review pear and orchard", "label": "produce"}
+{"id": "noisy-001457", "text": "pear mango", "label": "produce"}
+{"id": "noisy-001458", "text": "apple peach", "label": "produce"}
+{"id": "noisy-001459", "text": "pear: peach", "label": "produce"}
+{"id": "noisy-001460", "text": "apple banana", "label": "produce"}
+{"id": "noisy-001461", "text": "mango banana", "label": "produce"}
+{"id": "noisy-001462", "text": "review orchard and mango", "label": "produce"}
+{"id": "noisy-001463", "text": "review banana and peach", "label": "produce"}
+{"id": "noisy-001464", "text": "pear orchard", "label": "produce"}
+{"id": "noisy-001465", "text": "pear: peach", "label": "produce"}
+{"id": "noisy-001466", "text": "banana: pear", "label": "produce"}
+{"id": "noisy-001467", "text": "mango peach", "label": "produce"}
+{"id": "noisy-001468", "text": "apple orchard", "label": "produce"}
+{"id": "noisy-001469", "text": "review banana and peach", "label": "produce"}
+{"id": "noisy-001470", "text": "compare apple with mango", "label": "produce"}
+{"id": "noisy-001471", "text": "mango: banana", "label": "produce"}
+{"id": "noisy-001472", "text": "orchard: apple", "label": "produce"}
+{"id": "noisy-001473", "text": "review mango and peach", "label": "produce"}
+{"id": "noisy-001474", "text": "orchard: mango", "label": "produce"}
+{"id": "noisy-001475", "text": "banana pear", "label": "produce"}
+{"id": "noisy-001476", "text": "compare orchard with peach", "label": "produce"}
+{"id": "noisy-001477", "text": "samsung iphone", "label": "devices"}
+{"id": "noisy-001478", "text": "orchard: apple", "label": "produce"}
+{"id": "noisy-001479", "text": "pear orchard", "label": "produce"}
+{"id": "noisy-001480", "text": "compare apple with orchard", "label": "produce"}
+{"id": "noisy-001481", "text": "apple banana", "label": "produce"}
+{"id": "noisy-001482", "text": "compare peach with banana", "label": "produce"}
+{"id": "noisy-001483", "text": "compare mango with pear", "label": "produce"}
+{"id": "noisy-001484", "text": "apple orchard", "label": "produce"}
+{"id": "noisy-001485", "text": "orchard banana", "label": "produce"}
+{"id": "noisy-001486", "text": "compare orchard with pear", "label": "produce"}
+{"id": "noisy-001487", "text": "orchard: mango", "label": "produce"}
+{"id": "noisy-001488", "text": "compare apple with peach", "label": "produce"}
+{"id": "noisy-001489", "text": "review nokia and apple", "label": "devices"}
+{"id": "noisy-001490", "text": "compare mango with orchard", "label": "produce"}
+{"id": "noisy-001491", "text": "mango peach", "label": "produce"}
+{"id": "noisy-001492", "text": "apple orchard", "label": "produce"}
+{"id": "noisy-001493", "text": "review mango and pear", "label": "produce"}
+{"id": "noisy-001494", "text": "orchard mango", "label": "produce"}
+{"id": "noisy-001495", "text": "review peach and mango", "label": "produce"}
+{"id": "noisy-001496", "text": "compare mango with banana", "label": "produce"}
+{"id": "noisy-001497", "text": "review mango and pear", "label": "produce"}
+{"id": "noisy-001498", "text": "review banana and pear", "label": "produce"}
+{"id": "noisy-001499", "text": "review mango and apple", "label": "produce"}

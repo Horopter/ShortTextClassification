@@ -1,0 +1,706 @@
+[
+  {
+    "alignment": "aligned",
+    "chunk_size": 25,
+    "checks": 59,
+    "max_score_difference": 2.220446049250313e-16,
+    "detection_windows": {
+      "500": [
+        {
+          "start": 500,
+          "end": 524,
+          "actual_labels": {
+            "devices": 25
+          },
+          "current_centers": [
+            [
+              "devices",
+              25
+            ]
+          ],
+          "previous_centers": [
+            [
+              "produce",
+              25
+            ]
+          ],
+          "center_cosines": [
+            [
+              0.06538703854447413
+            ]
+          ],
+          "best_cosines": [
+            0.06538703854447413
+          ],
+          "score": 0.9346129614555259,
+          "reversed_score": 0.9346129614555259
+        },
+        {
+          "start": 525,
+          "end": 549,
+          "actual_labels": {
+            "devices": 22,
+            "produce": 3
+          },
+          "current_centers": [
+            [
+              "devices",
+              22
+            ],
+            [
+              "produce",
+              3
+            ]
+          ],
+          "previous_centers": [
+            [
+              "devices",
+              25
+            ]
+          ],
+          "center_cosines": [
+            [
+              0.991238505048922
+            ],
+            [
+              0.06517884327668742
+            ]
+          ],
+          "best_cosines": [
+            0.991238505048922,
+            0.06517884327668742
+          ],
+          "score": 0.4717913258371953,
+          "reversed_score": 0.00876149495107803
+        }
+      ],
+      "1000": [
+        {
+          "start": 1000,
+          "end": 1024,
+          "actual_labels": {
+            "produce": 25
+          },
+          "current_centers": [
+            [
+              "produce",
+              25
+            ]
+          ],
+          "previous_centers": [
+            [
+              "devices",
+              25
+            ]
+          ],
+          "center_cosines": [
+            [
+              0.09400524694270536
+            ]
+          ],
+          "best_cosines": [
+            0.09400524694270536
+          ],
+          "score": 0.9059947530572946,
+          "reversed_score": 0.9059947530572946
+        },
+        {
+          "start": 1025,
+          "end": 1049,
+          "actual_labels": {
+            "produce": 23,
+            "devices": 2
+          },
+          "current_centers": [
+            [
+              "devices",
+              1
+            ],
+            [
+              "produce",
+              24
+            ]
+          ],
+          "previous_centers": [
+            [
+              "produce",
+              25
+            ]
+          ],
+          "center_cosines": [
+            [
+              0.0
+            ],
+            [
+              0.9997566121009479
+            ]
+          ],
+          "best_cosines": [
+            0.0,
+            0.9997566121009479
+          ],
+          "score": 0.5001216939495261,
+          "reversed_score": 0.00024338789905209435
+        }
+      ]
+    }
+  },
+  {
+    "alignment": "aligned",
+    "chunk_size": 100,
+    "checks": 14,
+    "max_score_difference": 2.220446049250313e-16,
+    "detection_windows": {
+      "500": [
+        {
+          "start": 500,
+          "end": 599,
+          "actual_labels": {
+            "devices": 93,
+            "produce": 7
+          },
+          "current_centers": [
+            [
+              "devices",
+              84
+            ],
+            [
+              "devices",
+              16
+            ]
+          ],
+          "previous_centers": [
+            [
+              "devices",
+              1
+            ],
+            [
+              "produce",
+              99
+            ]
+          ],
+          "center_cosines": [
+            [
+              0.3214731360158016,
+              0.0
+            ],
+            [
+              0.13051913527365525,
+              0.990591994506417
+            ]
+          ],
+          "best_cosines": [
+            0.3214731360158016,
+            0.990591994506417
+          ],
+          "score": 0.3439674347388907,
+          "reversed_score": 0.3439674347388907
+        },
+        {
+          "start": 600,
+          "end": 699,
+          "actual_labels": {
+            "devices": 97,
+            "produce": 3
+          },
+          "current_centers": [
+            [
+              "devices",
+              26
+            ],
+            [
+              "devices",
+              74
+            ]
+          ],
+          "previous_centers": [
+            [
+              "devices",
+              84
+            ],
+            [
+              "devices",
+              16
+            ]
+          ],
+          "center_cosines": [
+            [
+              0.9661616055180928,
+              0.011205215733389454
+            ],
+            [
+              0.25739758012355546,
+              0.6446511358160572
+            ]
+          ],
+          "best_cosines": [
+            0.9661616055180928,
+            0.6446511358160572
+          ],
+          "score": 0.194593629332925,
+          "reversed_score": 0.194593629332925
+        }
+      ],
+      "1000": [
+        {
+          "start": 1000,
+          "end": 1099,
+          "actual_labels": {
+            "produce": 96,
+            "devices": 4
+          },
+          "current_centers": [
+            [
+              "devices",
+              3
+            ],
+            [
+              "produce",
+              97
+            ]
+          ],
+          "previous_centers": [
+            [
+              "devices",
+              35
+            ],
+            [
+              "devices",
+              65
+            ]
+          ],
+          "center_cosines": [
+            [
+              0.8146463572655712,
+              0.4606218356209229
+            ],
+            [
+              6.8311945018236e-05,
+              0.5662978419520817
+            ]
+          ],
+          "best_cosines": [
+            0.8146463572655712,
+            0.5662978419520817
+          ],
+          "score": 0.3095279003911735,
+          "reversed_score": 0.3095279003911735
+        },
+        {
+          "start": 1100,
+          "end": 1199,
+          "actual_labels": {
+            "produce": 96,
+            "devices": 4
+          },
+          "current_centers": [
+            [
+              "devices",
+              3
+            ],
+            [
+              "produce",
+              97
+            ]
+          ],
+          "previous_centers": [
+            [
+              "devices",
+              3
+            ],
+            [
+              "produce",
+              97
+            ]
+          ],
+          "center_cosines": [
+            [
+              0.4694997846733093,
+              0.0023616460590845474
+            ],
+            [
+              0.00026195335325435463,
+              0.9999914592976509
+            ]
+          ],
+          "best_cosines": [
+            0.4694997846733093,
+            0.9999914592976509
+          ],
+          "score": 0.2652543780145199,
+          "reversed_score": 0.2652543780145199
+        }
+      ]
+    }
+  },
+  {
+    "alignment": "offset",
+    "chunk_size": 25,
+    "checks": 60,
+    "max_score_difference": 3.3306690738754696e-16,
+    "detection_windows": {
+      "513": [
+        {
+          "start": 500,
+          "end": 524,
+          "actual_labels": {
+            "produce": 13,
+            "devices": 12
+          },
+          "current_centers": [
+            [
+              "devices",
+              10
+            ],
+            [
+              "produce",
+              15
+            ]
+          ],
+          "previous_centers": [
+            [
+              "produce",
+              25
+            ]
+          ],
+          "center_cosines": [
+            [
+              0.0
+            ],
+            [
+              0.9994775032824027
+            ]
+          ],
+          "best_cosines": [
+            0.0,
+            0.9994775032824027
+          ],
+          "score": 0.5002612483587987,
+          "reversed_score": 0.0005224967175972983
+        },
+        {
+          "start": 525,
+          "end": 549,
+          "actual_labels": {
+            "devices": 24,
+            "produce": 1
+          },
+          "current_centers": [
+            [
+              "devices",
+              11
+            ],
+            [
+              "devices",
+              14
+            ]
+          ],
+          "previous_centers": [
+            [
+              "devices",
+              10
+            ],
+            [
+              "produce",
+              15
+            ]
+          ],
+          "center_cosines": [
+            [
+              0.9804085751593822,
+              0.0
+            ],
+            [
+              0.22476339957985805,
+              0.28049814536380624
+            ]
+          ],
+          "best_cosines": [
+            0.9804085751593822,
+            0.28049814536380624
+          ],
+          "score": 0.36954663973840574,
+          "reversed_score": 0.36954663973840574
+        }
+      ],
+      "1013": [
+        {
+          "start": 1000,
+          "end": 1024,
+          "actual_labels": {
+            "devices": 13,
+            "produce": 12
+          },
+          "current_centers": [
+            [
+              "devices",
+              11
+            ],
+            [
+              "produce",
+              14
+            ]
+          ],
+          "previous_centers": [
+            [
+              "devices",
+              10
+            ],
+            [
+              "devices",
+              15
+            ]
+          ],
+          "center_cosines": [
+            [
+              0.9789075341882891,
+              0.17141640958994217
+            ],
+            [
+              0.003546775379198229,
+              0.6293313301917174
+            ]
+          ],
+          "best_cosines": [
+            0.9789075341882891,
+            0.6293313301917174
+          ],
+          "score": 0.19588056780999674,
+          "reversed_score": 0.19588056780999674
+        },
+        {
+          "start": 1025,
+          "end": 1049,
+          "actual_labels": {
+            "produce": 24,
+            "devices": 1
+          },
+          "current_centers": [
+            [
+              "devices",
+              1
+            ],
+            [
+              "produce",
+              24
+            ]
+          ],
+          "previous_centers": [
+            [
+              "devices",
+              11
+            ],
+            [
+              "produce",
+              14
+            ]
+          ],
+          "center_cosines": [
+            [
+              0.08715453026146766,
+              0.8376977052116091
+            ],
+            [
+              0.0,
+              0.9991796116788337
+            ]
+          ],
+          "best_cosines": [
+            0.8376977052116091,
+            0.9991796116788337
+          ],
+          "score": 0.08156134155477857,
+          "reversed_score": 0.4568329290298493
+        }
+      ]
+    }
+  },
+  {
+    "alignment": "offset",
+    "chunk_size": 100,
+    "checks": 15,
+    "max_score_difference": 2.220446049250313e-16,
+    "detection_windows": {
+      "513": [
+        {
+          "start": 500,
+          "end": 599,
+          "actual_labels": {
+            "produce": 20,
+            "devices": 80
+          },
+          "current_centers": [
+            [
+              "devices",
+              74
+            ],
+            [
+              "produce",
+              26
+            ]
+          ],
+          "previous_centers": [
+            [
+              "devices",
+              1
+            ],
+            [
+              "produce",
+              99
+            ]
+          ],
+          "center_cosines": [
+            [
+              0.29749525332075266,
+              0.0
+            ],
+            [
+              0.03324785727722874,
+              0.9992530988680968
+            ]
+          ],
+          "best_cosines": [
+            0.29749525332075266,
+            0.9992530988680968
+          ],
+          "score": 0.3516258239055753,
+          "reversed_score": 0.3516258239055753
+        },
+        {
+          "start": 600,
+          "end": 699,
+          "actual_labels": {
+            "devices": 97,
+            "produce": 3
+          },
+          "current_centers": [
+            [
+              "devices",
+              73
+            ],
+            [
+              "devices",
+              27
+            ]
+          ],
+          "previous_centers": [
+            [
+              "devices",
+              74
+            ],
+            [
+              "produce",
+              26
+            ]
+          ],
+          "center_cosines": [
+            [
+              0.9908621633663296,
+              0.0158678801518844
+            ],
+            [
+              0.07842259840318269,
+              0.9642758426814192
+            ]
+          ],
+          "best_cosines": [
+            0.9908621633663296,
+            0.9642758426814192
+          ],
+          "score": 0.022430996976125606,
+          "reversed_score": 0.022430996976125606
+        }
+      ],
+      "1013": [
+        {
+          "start": 1000,
+          "end": 1099,
+          "actual_labels": {
+            "devices": 16,
+            "produce": 84
+          },
+          "current_centers": [
+            [
+              "devices",
+              13
+            ],
+            [
+              "produce",
+              87
+            ]
+          ],
+          "previous_centers": [
+            [
+              "devices",
+              36
+            ],
+            [
+              "devices",
+              64
+            ]
+          ],
+          "center_cosines": [
+            [
+              0.9455912473560367,
+              0.31709974492060716
+            ],
+            [
+              0.0006000829434527034,
+              0.5847304472907273
+            ]
+          ],
+          "best_cosines": [
+            0.9455912473560367,
+            0.5847304472907273
+          ],
+          "score": 0.23483915267661803,
+          "reversed_score": 0.23483915267661803
+        },
+        {
+          "start": 1100,
+          "end": 1199,
+          "actual_labels": {
+            "produce": 95,
+            "devices": 5
+          },
+          "current_centers": [
+            [
+              "devices",
+              4
+            ],
+            [
+              "produce",
+              96
+            ]
+          ],
+          "previous_centers": [
+            [
+              "devices",
+              13
+            ],
+            [
+              "produce",
+              87
+            ]
+          ],
+          "center_cosines": [
+            [
+              0.9896801217873921,
+              0.0032117159255433047
+            ],
+            [
+              0.0004899487436521031,
+              0.9999694707832549
+            ]
+          ],
+          "best_cosines": [
+            0.9896801217873921,
+            0.9999694707832549
+          ],
+          "score": 0.005175203714676502,
+          "reversed_score": 0.005175203714676502
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "scenario": "recurring",
+  "seed": 42,
+  "period": 500,
+  "noise": 0.0,
+  "offset": 0,
+  "noise_per_segment": 0,
+  "labels_by_segment": [
+    "produce",
+    "devices",
+    "produce"
+  ],
+  "boundaries": [
+    500,
+    1000
+  ],
+  "records": 1500
+}

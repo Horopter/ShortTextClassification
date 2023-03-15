@@ -1,0 +1,14 @@
+/.venv/
+/build/
+/dist/
+/local/
+/runs/
+/*.sql
+/*.pdf
+*.sqlite
+*.sqlite-*
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.DS_Store

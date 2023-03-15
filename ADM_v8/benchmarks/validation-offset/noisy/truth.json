@@ -1,0 +1,18 @@
+{
+  "scenario": "noisy",
+  "seed": 42,
+  "period": 500,
+  "noise": 0.05,
+  "offset": 13,
+  "noise_per_segment": 25,
+  "labels_by_segment": [
+    "produce",
+    "devices",
+    "produce"
+  ],
+  "boundaries": [
+    513,
+    1013
+  ],
+  "records": 1513
+}

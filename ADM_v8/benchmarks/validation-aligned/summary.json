@@ -1,0 +1,238 @@
+{
+  "seed": 42,
+  "period": 500,
+  "noise": 0.05,
+  "offset": 0,
+  "results": [
+    {
+      "scenario": "stable",
+      "chunk_size": 25,
+      "repeats": 5,
+      "events_sha256": "4a6c4371422139c004729a25edae3a1cde638699726663b086e141d113bc149d",
+      "mean_replay_seconds": 1.9393231247988296,
+      "incremental_accuracy": 1.0,
+      "alerts": 0,
+      "feature_coverage": 1.0,
+      "drift": {
+        "max_delay_documents": 50,
+        "eligible_boundaries": [],
+        "warmup_boundaries": 0,
+        "non_drift_checks": 59,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "duplicate_alerts": 0,
+        "misses": 0,
+        "miss_rate": null,
+        "matched": [],
+        "mean_delay_documents": null
+      }
+    },
+    {
+      "scenario": "stable",
+      "chunk_size": 100,
+      "repeats": 5,
+      "events_sha256": "22b6617843f886430c65273e7e31449118c97b0484b08d5e70a3775bb692e905",
+      "mean_replay_seconds": 1.9783957332023419,
+      "incremental_accuracy": 1.0,
+      "alerts": 0,
+      "feature_coverage": 1.0,
+      "drift": {
+        "max_delay_documents": 200,
+        "eligible_boundaries": [],
+        "warmup_boundaries": 0,
+        "non_drift_checks": 14,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "duplicate_alerts": 0,
+        "misses": 0,
+        "miss_rate": null,
+        "matched": [],
+        "mean_delay_documents": null
+      }
+    },
+    {
+      "scenario": "abrupt",
+      "chunk_size": 25,
+      "repeats": 5,
+      "events_sha256": "6ecef6bb2bdf7bdfd5430a4f7d535388b20d16fcb293bb40a8da3af652b18558",
+      "mean_replay_seconds": 1.4423485000006622,
+      "incremental_accuracy": 0.8717948717948718,
+      "alerts": 0,
+      "feature_coverage": 1.0,
+      "drift": {
+        "max_delay_documents": 50,
+        "eligible_boundaries": [
+          500
+        ],
+        "warmup_boundaries": 0,
+        "non_drift_checks": 37,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "duplicate_alerts": 0,
+        "misses": 1,
+        "miss_rate": 1.0,
+        "matched": [],
+        "mean_delay_documents": null
+      }
+    },
+    {
+      "scenario": "abrupt",
+      "chunk_size": 100,
+      "repeats": 5,
+      "events_sha256": "873e020dc42771bebabb5e549cd3d2889442065254be4547af14b322934ea048",
+      "mean_replay_seconds": 1.2069693830009782,
+      "incremental_accuracy": 0.8888888888888888,
+      "alerts": 1,
+      "feature_coverage": 1.0,
+      "drift": {
+        "max_delay_documents": 200,
+        "eligible_boundaries": [
+          500
+        ],
+        "warmup_boundaries": 0,
+        "non_drift_checks": 7,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "duplicate_alerts": 0,
+        "misses": 0,
+        "miss_rate": 0.0,
+        "matched": [
+          {
+            "boundary": 500,
+            "delay_documents": 99
+          }
+        ],
+        "mean_delay_documents": 99
+      }
+    },
+    {
+      "scenario": "recurring",
+      "chunk_size": 25,
+      "repeats": 5,
+      "events_sha256": "4e6cdeb2204dcbcf7ebf924f200e39abb5bc5cf5b8eb8d59f25dd7afe94f5a73",
+      "mean_replay_seconds": 2.222869774798164,
+      "incremental_accuracy": 0.8983050847457628,
+      "alerts": 1,
+      "feature_coverage": 1.0,
+      "drift": {
+        "max_delay_documents": 50,
+        "eligible_boundaries": [
+          500,
+          1000
+        ],
+        "warmup_boundaries": 0,
+        "non_drift_checks": 55,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "duplicate_alerts": 0,
+        "misses": 1,
+        "miss_rate": 0.5,
+        "matched": [
+          {
+            "boundary": 1000,
+            "delay_documents": 24
+          }
+        ],
+        "mean_delay_documents": 24
+      }
+    },
+    {
+      "scenario": "recurring",
+      "chunk_size": 100,
+      "repeats": 5,
+      "events_sha256": "8857b82670897ce86121a160d61d7a5087164391e749b44c99f0a5d32b16fa2e",
+      "mean_replay_seconds": 1.9589675833965885,
+      "incremental_accuracy": 0.8571428571428571,
+      "alerts": 2,
+      "feature_coverage": 1.0,
+      "drift": {
+        "max_delay_documents": 200,
+        "eligible_boundaries": [
+          500,
+          1000
+        ],
+        "warmup_boundaries": 0,
+        "non_drift_checks": 10,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "duplicate_alerts": 0,
+        "misses": 0,
+        "miss_rate": 0.0,
+        "matched": [
+          {
+            "boundary": 500,
+            "delay_documents": 99
+          },
+          {
+            "boundary": 1000,
+            "delay_documents": 99
+          }
+        ],
+        "mean_delay_documents": 99
+      }
+    },
+    {
+      "scenario": "noisy",
+      "chunk_size": 25,
+      "repeats": 5,
+      "events_sha256": "df446312ce43767ca783e6c04ffc6bd0e1e2015f3007d7fd79f019917f5edd01",
+      "mean_replay_seconds": 2.1381506415986222,
+      "incremental_accuracy": 0.8738983050847458,
+      "alerts": 2,
+      "feature_coverage": 1.0,
+      "drift": {
+        "max_delay_documents": 50,
+        "eligible_boundaries": [
+          500,
+          1000
+        ],
+        "warmup_boundaries": 0,
+        "non_drift_checks": 55,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "duplicate_alerts": 0,
+        "misses": 0,
+        "miss_rate": 0.0,
+        "matched": [
+          {
+            "boundary": 500,
+            "delay_documents": 24
+          },
+          {
+            "boundary": 1000,
+            "delay_documents": 24
+          }
+        ],
+        "mean_delay_documents": 24
+      }
+    },
+    {
+      "scenario": "noisy",
+      "chunk_size": 100,
+      "repeats": 5,
+      "events_sha256": "d21720fce1d0748dc9d82f4e841cbbb2ff327d38ef4016a328de80feb2288472",
+      "mean_replay_seconds": 2.0714665248000528,
+      "incremental_accuracy": 0.36857142857142855,
+      "alerts": 0,
+      "feature_coverage": 1.0,
+      "drift": {
+        "max_delay_documents": 200,
+        "eligible_boundaries": [
+          500,
+          1000
+        ],
+        "warmup_boundaries": 0,
+        "non_drift_checks": 10,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "duplicate_alerts": 0,
+        "misses": 2,
+        "miss_rate": 1.0,
+        "matched": [],
+        "mean_delay_documents": null
+      }
+    }
+  ],
+  "index_bytes": 313065472,
+  "process_peak_memory_bytes": 106332160
+}

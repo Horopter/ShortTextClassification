@@ -1,0 +1,12 @@
+android
+apple
+banana
+iphone
+mango
+nokia
+orchard
+peach
+pear
+samsung
+smartphone
+tablet
